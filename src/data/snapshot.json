@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-11-29T18:11:56.683Z",
+    "fetchedAt": "2026-11-30T00:30:30.602Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7061,
+    "durationMs": 6537,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
       "remaining": 4799,
-      "resetAt": "2026-11-29T19:11:50.000Z"
+      "resetAt": "2026-11-30T01:30:25.000Z"
     }
   },
   "profile": {
@@ -28,8 +28,8 @@
     "createdAt": "2025-12-22T17:19:29Z"
   },
   "contributions": {
-    "from": "2025-11-22T18:30:00Z",
-    "to": "2026-11-29T18:29:59Z",
+    "from": "2025-11-29T18:30:00Z",
+    "to": "2026-11-30T18:29:59Z",
     "totalCommits": 2550,
     "totalPullRequests": 113,
     "totalIssues": 198,
@@ -1966,6 +1966,11 @@
           "date": "2026-11-29",
           "count": 0,
           "weekday": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "weekday": 1
         }
       ]
     ]
@@ -2124,7 +2129,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36449,
+      "size": 36450,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2150,7 +2155,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-11-29T12:14:13Z",
+      "pushedAt": "2026-11-29T18:11:57Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -4743,20 +4748,20 @@
       "medianDurationMs": 26000,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 46293823228,
+        "id": 46329282270,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 343,
+        "runNumber": 344,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "a1efd9b",
-        "createdAt": "2026-11-29T18:11:43Z",
-        "startedAt": "2026-11-29T18:11:43Z",
-        "updatedAt": "2026-11-29T18:11:46Z",
+        "sha": "f8fddaa",
+        "createdAt": "2026-11-30T00:30:16Z",
+        "startedAt": "2026-11-30T00:30:16Z",
+        "updatedAt": "2026-11-30T00:30:19Z",
         "durationMs": 3000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46293823228"
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46329282270"
       },
       "workflows": [
         "refresh-data.yml",
@@ -5685,8 +5690,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-11-29T12:14:38Z",
-      "pushedAt": "2026-11-29T12:14:13Z"
+      "lastDeployedAt": "2026-11-29T18:12:15Z",
+      "pushedAt": "2026-11-29T18:11:57Z"
     },
     {
       "repo": "learn-ai-engineering",
@@ -6506,10 +6511,37 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-11-29T18:11:46Z",
+      "at": "2026-11-30T00:30:19Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46329282270"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-11-29T18:12:29Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46293849751"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-11-29T18:12:15Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-11-29T18:12:02Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46293823228"
     },
     {
@@ -6775,15 +6807,6 @@
     },
     {
       "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-11-27T12:16:37Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/45997229969"
-    },
-    {
-      "kind": "run",
       "repo": "learn-github-copilot",
       "at": "2026-11-27T09:33:57Z",
       "title": "Copilot code review",
@@ -6808,24 +6831,6 @@
       "detail": "copilot/explore-github-copilot-capabilities",
       "state": "success",
       "url": "https://github.com/dileepadev/learn-github-copilot/actions/runs/23504110563"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-11-27T06:19:23Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/45951047683"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-11-27T06:19:08Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
     },
     {
       "kind": "run",
