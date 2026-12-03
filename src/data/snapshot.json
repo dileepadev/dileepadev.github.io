@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-03T06:25:06.200Z",
+    "fetchedAt": "2026-12-03T12:21:27.613Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 10191,
+    "durationMs": 8054,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
       "remaining": 4799,
-      "resetAt": "2026-12-03T07:24:57.000Z"
+      "resetAt": "2026-12-03T13:21:20.000Z"
     }
   },
   "profile": {
@@ -2144,7 +2144,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36471,
+      "size": 36473,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2170,7 +2170,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-03T00:37:30Z",
+      "pushedAt": "2026-12-03T06:25:07Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -4760,23 +4760,23 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 33500,
+      "medianDurationMs": 35000,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 47049830190,
+        "id": 47104768935,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 357,
+        "runNumber": 358,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "3b796f9",
-        "createdAt": "2026-12-03T06:24:47Z",
-        "startedAt": "2026-12-03T06:24:47Z",
-        "updatedAt": "2026-12-03T06:24:51Z",
+        "sha": "6af3cae",
+        "createdAt": "2026-12-03T12:21:12Z",
+        "startedAt": "2026-12-03T12:21:12Z",
+        "updatedAt": "2026-12-03T12:21:16Z",
         "durationMs": 4000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47049830190"
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47104768935"
       },
       "workflows": [
         "refresh-data.yml",
@@ -5706,8 +5706,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-03T00:37:56Z",
-      "pushedAt": "2026-12-03T00:37:30Z"
+      "lastDeployedAt": "2026-12-03T06:25:31Z",
+      "pushedAt": "2026-12-03T06:25:07Z"
     },
     {
       "repo": "learn-ai-engineering",
@@ -6527,10 +6527,37 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-03T06:24:51Z",
+      "at": "2026-12-03T12:21:16Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47104768935"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-03T06:25:48Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47049881266"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-03T06:25:31Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-03T06:25:14Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47049830190"
     },
     {
@@ -6913,15 +6940,6 @@
     },
     {
       "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-01T00:40:24Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46547059504"
-    },
-    {
-      "kind": "run",
       "repo": "learn-az900",
       "at": "2026-11-30T20:46:27Z",
       "title": "pages build and deployment",
@@ -6955,24 +6973,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/learn-az900/actions/runs/25069706115"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-11-30T18:15:33Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46482191585"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-11-30T18:15:19Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
     },
     {
       "kind": "run",
