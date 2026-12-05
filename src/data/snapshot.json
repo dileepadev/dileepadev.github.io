@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-05T00:27:19.664Z",
+    "fetchedAt": "2026-12-05T06:16:16.076Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7351,
+    "durationMs": 6523,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
       "remaining": 4799,
-      "resetAt": "2026-12-05T01:27:13.000Z"
+      "resetAt": "2026-12-05T07:16:10.000Z"
     }
   },
   "profile": {
@@ -2154,7 +2154,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36481,
+      "size": 36483,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2180,7 +2180,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-04T18:13:12Z",
+      "pushedAt": "2026-12-05T00:27:20Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -4773,20 +4773,20 @@
       "medianDurationMs": 36500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 47454453969,
+        "id": 47488030563,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 364,
+        "runNumber": 365,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "b944df4",
-        "createdAt": "2026-12-05T00:27:07Z",
-        "startedAt": "2026-12-05T00:27:07Z",
-        "updatedAt": "2026-12-05T00:27:09Z",
-        "durationMs": 2000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47454453969"
+        "sha": "3b9d349",
+        "createdAt": "2026-12-05T06:16:04Z",
+        "startedAt": "2026-12-05T06:16:04Z",
+        "updatedAt": "2026-12-05T06:16:07Z",
+        "durationMs": 3000,
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47488030563"
       },
       "workflows": [
         "refresh-data.yml",
@@ -5293,7 +5293,7 @@
       "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop",
       "runs": 8,
       "successRate": 75,
-      "medianDurationMs": 41000,
+      "medianDurationMs": 16950750000,
       "lastRun": {
         "repo": "microsoft-agent-framework-workshop",
         "id": 31955150480,
@@ -5716,8 +5716,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-04T18:13:36Z",
-      "pushedAt": "2026-12-04T18:13:12Z"
+      "lastDeployedAt": "2026-12-05T00:27:47Z",
+      "pushedAt": "2026-12-05T00:27:20Z"
     },
     {
       "repo": "learn-ai-engineering",
@@ -6537,10 +6537,91 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-05T00:27:09Z",
+      "at": "2026-12-05T06:16:07Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47488030563"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2026-12-05T05:38:48Z",
+      "title": "Deploy Docs to GitHub Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/26328768640"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2026-12-05T05:34:54Z",
+      "title": "Deploy Docs to GitHub Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/26325074143"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2026-12-05T05:18:38Z",
+      "title": "Deploy Docs to GitHub Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/26309028712"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2026-12-05T05:05:36Z",
+      "title": "Deploy Docs to GitHub Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/26297864945"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2026-12-05T05:05:17Z",
+      "title": "pages build and deployment",
+      "detail": "main",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/26297617936"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2026-12-05T05:05:16Z",
+      "title": "Deploy Docs to GitHub Pages",
+      "detail": "main",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/26297604288"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-05T00:27:59Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47454485439"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-05T00:27:47Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-05T00:27:25Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47454453969"
     },
     {
@@ -6779,15 +6860,6 @@
     },
     {
       "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-02T18:18:31Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46938158324"
-    },
-    {
-      "kind": "run",
       "repo": "verity-rag",
       "at": "2026-12-02T14:55:42Z",
       "title": "codeql",
@@ -6929,24 +7001,6 @@
       "detail": "ci/5-codeql",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/46894584955"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-02T12:22:00Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/46880248535"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-02T12:21:44Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
     },
     {
       "kind": "run",
@@ -7559,60 +7613,6 @@
       "detail": "feat/v1.1.0",
       "state": "success",
       "url": "https://github.com/dileepadev/gnome-resource-monitor/actions/runs/43734689388"
-    },
-    {
-      "kind": "release",
-      "repo": "learn-ai-engineering",
-      "at": "2026-11-12T18:03:52Z",
-      "title": "v1.0.0-beta.1 — 2026 edition (preview)",
-      "detail": "v1.0.0-beta.1",
-      "state": "prerelease",
-      "url": "https://github.com/dileepadev/learn-ai-engineering/releases/tag/v1.0.0-beta.1"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-engineering",
-      "at": "2026-11-12T17:36:18Z",
-      "title": "Deploy site",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai-engineering/actions/runs/43271018048"
-    },
-    {
-      "kind": "deployment",
-      "repo": "learn-ai-engineering",
-      "at": "2026-11-12T17:36:06Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai",
-      "at": "2026-11-07T14:52:10Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai/actions/runs/42383468612"
-    },
-    {
-      "kind": "deployment",
-      "repo": "learn-ai",
-      "at": "2026-11-07T14:51:47Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "blog-dileepa-dev",
-      "at": "2026-11-04T13:12:46Z",
-      "title": "Sync blog posts to API",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/blog-dileepa-dev/actions/runs/41835995067"
     }
   ]
 }
