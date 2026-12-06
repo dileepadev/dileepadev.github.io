@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-06T06:17:13.908Z",
+    "fetchedAt": "2026-12-06T12:13:29.958Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 6486,
+    "durationMs": 6386,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
       "remaining": 4799,
-      "resetAt": "2026-12-06T07:17:08.000Z"
+      "resetAt": "2026-12-06T13:13:24.000Z"
     }
   },
   "profile": {
@@ -1978,7 +1978,7 @@
     "stars": 1,
     "languages": 21,
     "releases": 56,
-    "workflowRuns": 238,
+    "workflowRuns": 236,
     "deployments": 110,
     "liveSites": 34,
     "reposWithCi": 21
@@ -2113,6 +2113,56 @@
   ],
   "repos": [
     {
+      "name": "dileepadev.github.io",
+      "description": "GitHub Pages site for updates.",
+      "url": "https://github.com/dileepadev/dileepadev.github.io",
+      "homepage": "https://dileepadev.github.io/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 36492,
+      "primaryLanguage": "Astro",
+      "languages": [
+        {
+          "name": "Astro",
+          "bytes": 92852
+        },
+        {
+          "name": "CSS",
+          "bytes": 59088
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 24708
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 9521
+        }
+      ],
+      "topics": [
+        "dileepadev"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2025-12-24T15:24:10Z",
+      "pushedAt": "2026-12-06T06:17:15Z",
+      "updatedAt": "2026-11-12T13:15:56Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
+    },
+    {
       "name": "verity-rag",
       "description": "Evaluation-driven RAG over messy real-world PDFs: hybrid search (keyword + vectors), reranking, page-level citations, calibrated abstention, LLM-as-judge evals gated in CI, OpenTelemetry tracing. Python · FastAPI · PostgreSQL/pgvector · Next.js",
       "url": "https://github.com/dileepadev/verity-rag",
@@ -2124,7 +2174,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 33,
-      "size": 1694,
+      "size": 1699,
       "primaryLanguage": "Makefile",
       "languages": [
         {
@@ -2162,56 +2212,6 @@
       "updatedAt": "2026-11-25T13:58:38Z",
       "hasPages": false,
       "pages": null
-    },
-    {
-      "name": "dileepadev.github.io",
-      "description": "GitHub Pages site for updates.",
-      "url": "https://github.com/dileepadev/dileepadev.github.io",
-      "homepage": "https://dileepadev.github.io/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 36490,
-      "primaryLanguage": "Astro",
-      "languages": [
-        {
-          "name": "Astro",
-          "bytes": 92852
-        },
-        {
-          "name": "CSS",
-          "bytes": 59088
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 24708
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 9521
-        }
-      ],
-      "topics": [
-        "dileepadev"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-06T00:29:01Z",
-      "updatedAt": "2026-11-12T13:15:56Z",
-      "hasPages": true,
-      "pages": {
-        "status": "built",
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "main"
-      }
     },
     {
       "name": "relay-support-agents",
@@ -4740,23 +4740,23 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 32500,
+      "medianDurationMs": 32000,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 47617130681,
+        "id": 47648019179,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 369,
+        "runNumber": 370,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "239e8bf",
-        "createdAt": "2026-12-06T06:17:01Z",
-        "startedAt": "2026-12-06T06:17:01Z",
-        "updatedAt": "2026-12-06T06:17:04Z",
+        "sha": "f4a33ad",
+        "createdAt": "2026-12-06T12:13:17Z",
+        "startedAt": "2026-12-06T12:13:17Z",
+        "updatedAt": "2026-12-06T12:13:20Z",
         "durationMs": 3000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47617130681"
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47648019179"
       },
       "workflows": [
         "refresh-data.yml",
@@ -5097,9 +5097,9 @@
     {
       "repo": "links-dileepa-dev",
       "url": "https://github.com/dileepadev/links-dileepa-dev",
-      "runs": 17,
+      "runs": 15,
       "successRate": 100,
-      "medianDurationMs": 22517166000,
+      "medianDurationMs": 22517009000,
       "lastRun": {
         "repo": "links-dileepa-dev",
         "id": 41496156319,
@@ -5686,8 +5686,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-06T00:29:21Z",
-      "pushedAt": "2026-12-06T00:29:01Z"
+      "lastDeployedAt": "2026-12-06T06:17:38Z",
+      "pushedAt": "2026-12-06T06:17:15Z"
     },
     {
       "repo": "learn-ai-engineering",
@@ -6507,10 +6507,37 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-06T06:17:04Z",
+      "at": "2026-12-06T12:13:20Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47648019179"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-06T06:17:53Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47617154416"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-06T06:17:38Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-06T06:17:20Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47617130681"
     },
     {
@@ -6859,33 +6886,6 @@
       "kind": "deployment",
       "repo": "dileepadev.github.io",
       "at": "2026-12-04T00:40:35Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-04T00:40:01Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47237794616"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-03T18:16:17Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/47171771938"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-03T18:16:01Z",
       "title": "github-pages",
       "detail": "main",
       "state": "deployed",
@@ -7379,24 +7379,6 @@
     },
     {
       "kind": "run",
-      "repo": "links-dileepa-dev",
-      "at": "2026-11-21T09:33:28Z",
-      "title": "Deploy Astro site to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/links-dileepa-dev/actions/runs/21876268375"
-    },
-    {
-      "kind": "run",
-      "repo": "links-dileepa-dev",
-      "at": "2026-11-21T09:33:12Z",
-      "title": "Deploy Astro site to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/links-dileepa-dev/actions/runs/21875146507"
-    },
-    {
-      "kind": "run",
       "repo": "gnome-clipboard-manager",
       "at": "2026-11-15T16:34:32Z",
       "title": "Checks",
@@ -7583,6 +7565,24 @@
       "detail": "feat/v1.1.0",
       "state": "success",
       "url": "https://github.com/dileepadev/gnome-resource-monitor/actions/runs/43734689388"
+    },
+    {
+      "kind": "release",
+      "repo": "learn-ai-engineering",
+      "at": "2026-11-12T18:03:52Z",
+      "title": "v1.0.0-beta.1 — 2026 edition (preview)",
+      "detail": "v1.0.0-beta.1",
+      "state": "prerelease",
+      "url": "https://github.com/dileepadev/learn-ai-engineering/releases/tag/v1.0.0-beta.1"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-ai-engineering",
+      "at": "2026-11-12T17:36:18Z",
+      "title": "Deploy site",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-ai-engineering/actions/runs/43271018048"
     }
   ]
 }
