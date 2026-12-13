@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-13T12:16:49.120Z",
+    "fetchedAt": "2026-12-13T18:14:00.326Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 6987,
+    "durationMs": 6524,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
       "remaining": 4921,
-      "resetAt": "2026-12-13T13:16:43.000Z"
+      "resetAt": "2026-12-13T19:13:55.000Z"
     }
   },
   "profile": {
@@ -30,12 +30,12 @@
   "contributions": {
     "from": "2025-12-06T18:30:00Z",
     "to": "2026-12-13T18:29:59Z",
-    "totalCommits": 2609,
-    "totalPullRequests": 131,
-    "totalIssues": 228,
+    "totalCommits": 2610,
+    "totalPullRequests": 133,
+    "totalIssues": 229,
     "totalRepositories": 62,
     "privateContributions": 224,
-    "calendarTotal": 3277,
+    "calendarTotal": 3282,
     "weeks": [
       [
         {
@@ -1964,7 +1964,7 @@
       [
         {
           "date": "2026-12-13",
-          "count": 43,
+          "count": 48,
           "weekday": 0
         }
       ]
@@ -1988,37 +1988,37 @@
       "name": "TypeScript",
       "bytes": 2607389,
       "repos": 14,
-      "share": 24.8
+      "share": 24.6
     },
     {
       "name": "Python",
-      "bytes": 2041156,
+      "bytes": 2152917,
       "repos": 19,
-      "share": 19.4
+      "share": 20.3
     },
     {
       "name": "MDX",
       "bytes": 1214484,
       "repos": 2,
-      "share": 11.6
+      "share": 11.4
     },
     {
       "name": "Dart",
       "bytes": 1032446,
       "repos": 10,
-      "share": 9.8
+      "share": 9.7
     },
     {
       "name": "Java",
       "bytes": 905206,
       "repos": 5,
-      "share": 8.6
+      "share": 8.5
     },
     {
       "name": "JavaScript",
       "bytes": 699557,
       "repos": 23,
-      "share": 6.7
+      "share": 6.6
     },
     {
       "name": "Astro",
@@ -2030,7 +2030,7 @@
       "name": "CSS",
       "bytes": 449584,
       "repos": 21,
-      "share": 4.3
+      "share": 4.2
     },
     {
       "name": "HTML",
@@ -2048,13 +2048,13 @@
       "name": "C#",
       "bytes": 194409,
       "repos": 2,
-      "share": 1.9
+      "share": 1.8
     },
     {
       "name": "C++",
       "bytes": 141904,
       "repos": 6,
-      "share": 1.4
+      "share": 1.3
     },
     {
       "name": "CMake",
@@ -2114,7 +2114,7 @@
   "repos": [
     {
       "name": "devpilot",
-      "description": null,
+      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
       "url": "https://github.com/dileepadev/devpilot",
       "homepage": null,
       "isFork": false,
@@ -2123,21 +2123,34 @@
       "stars": 0,
       "forks": 0,
       "watchers": null,
-      "openIssues": 20,
-      "size": 202,
+      "openIssues": 9,
+      "size": 215,
       "primaryLanguage": "Python",
       "languages": [
         {
           "name": "Python",
-          "bytes": 118536
+          "bytes": 230297
         }
       ],
-      "topics": [],
+      "topics": [
+        "ai-agent",
+        "cli",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "devops",
+        "github-actions",
+        "llm",
+        "python",
+        "supabase",
+        "terminal",
+        "vercel"
+      ],
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-12-13T07:51:27Z",
-      "pushedAt": "2026-12-13T08:53:40Z",
-      "updatedAt": "2026-12-13T08:19:11Z",
+      "pushedAt": "2026-12-13T15:21:45Z",
+      "updatedAt": "2026-12-13T15:23:18Z",
       "hasPages": false,
       "pages": null
     },
@@ -2153,7 +2166,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36518,
+      "size": 36520,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2179,7 +2192,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-13T06:19:42Z",
+      "pushedAt": "2026-12-13T12:16:50Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -4772,20 +4785,20 @@
       "medianDurationMs": 32000,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 49108418300,
+        "id": 49145448872,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 398,
+        "runNumber": 399,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "13f73c4",
-        "createdAt": "2026-12-13T12:16:36Z",
-        "startedAt": "2026-12-13T12:16:36Z",
-        "updatedAt": "2026-12-13T12:16:39Z",
+        "sha": "7574574",
+        "createdAt": "2026-12-13T18:13:45Z",
+        "startedAt": "2026-12-13T18:13:45Z",
+        "updatedAt": "2026-12-13T18:13:48Z",
         "durationMs": 3000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/49108418300"
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/49145448872"
       },
       "workflows": [
         "refresh-data.yml",
@@ -4797,27 +4810,28 @@
       "url": "https://github.com/dileepadev/devpilot",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 34500,
+      "medianDurationMs": 31000,
       "lastRun": {
         "repo": "devpilot",
-        "id": 49089604279,
-        "name": "tests",
-        "workflow": "tests.yml",
-        "runNumber": 20,
+        "id": 49127204805,
+        "name": "codeql",
+        "workflow": "codeql.yml",
+        "runNumber": 25,
         "event": "pull_request",
         "status": "completed",
         "conclusion": "success",
-        "branch": "dev",
-        "sha": "1926c30",
-        "createdAt": "2026-12-13T08:54:08Z",
-        "startedAt": "2026-12-13T08:54:08Z",
-        "updatedAt": "2026-12-13T08:54:31Z",
-        "durationMs": 23000,
-        "url": "https://github.com/dileepadev/devpilot/actions/runs/49089604279"
+        "branch": "fix/37-python3-test-command",
+        "sha": "762c3cf",
+        "createdAt": "2026-12-13T15:21:52Z",
+        "startedAt": "2026-12-13T15:21:52Z",
+        "updatedAt": "2026-12-13T15:22:35Z",
+        "durationMs": 43000,
+        "url": "https://github.com/dileepadev/devpilot/actions/runs/49127204805"
       },
       "workflows": [
+        "codeql.yml",
         "tests.yml",
-        "codeql.yml"
+        "dynamic/dependabot/dependabot-updates"
       ]
     },
     {
@@ -5706,8 +5720,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-13T06:20:07Z",
-      "pushedAt": "2026-12-13T06:19:42Z"
+      "lastDeployedAt": "2026-12-13T12:17:20Z",
+      "pushedAt": "2026-12-13T12:16:50Z"
     },
     {
       "repo": "blog-dileepa-dev",
@@ -6527,10 +6541,163 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-13T12:16:39Z",
+      "at": "2026-12-13T18:13:48Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/49145448872"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T15:22:35Z",
+      "title": "codeql",
+      "detail": "fix/37-python3-test-command",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49127204805"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T15:22:12Z",
+      "title": "tests",
+      "detail": "fix/37-python3-test-command",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49127204770"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T15:22:01Z",
+      "title": "codeql",
+      "detail": "fix/9-safety-gaps",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49127141420"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T15:21:35Z",
+      "title": "tests",
+      "detail": "fix/9-safety-gaps",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49127141402"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T15:21:27Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49127072531"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T15:20:58Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49127072524"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:05:27Z",
+      "title": "codeql",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119119774"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:05:18Z",
+      "title": "github_actions in / for actions/setup-python - Update #1785234211",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119144896"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:05:17Z",
+      "title": "github_actions in / for actions/checkout - Update #1785234229",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119146930"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:04:58Z",
+      "title": "tests",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119119716"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:04:31Z",
+      "title": "pip in /. - Update #1785233265",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119018309"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:04:17Z",
+      "title": "codeql",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119014467"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:04:04Z",
+      "title": "github_actions in /. - Update #1785233267",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119018202"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-13T14:03:54Z",
+      "title": "tests",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/49119014457"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-13T12:17:35Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/49108441791"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-13T12:17:20Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-13T12:16:55Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/49108418300"
     },
     {
@@ -6581,15 +6748,6 @@
     {
       "kind": "run",
       "repo": "devpilot",
-      "at": "2026-12-13T08:52:17Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49089354800"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
       "at": "2026-12-13T08:52:16Z",
       "title": "codeql",
       "detail": "docs/17-readme",
@@ -6604,123 +6762,6 @@
       "detail": "docs/17-readme",
       "state": "success",
       "url": "https://github.com/dileepadev/devpilot/actions/runs/49089366148"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:51:46Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49089354748"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:50:35Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49089195472"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:50:31Z",
-      "title": "codeql",
-      "detail": "feat/22-deploy-watch",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49089204882"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:50:12Z",
-      "title": "tests",
-      "detail": "feat/22-deploy-watch",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49089204898"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:50:04Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49089195424"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:48:14Z",
-      "title": "codeql",
-      "detail": "feat/21-pr-review",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088985815"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:47:43Z",
-      "title": "tests",
-      "detail": "feat/21-pr-review",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088985850"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:47:26Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088921110"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:47:08Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088921105"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:44:15Z",
-      "title": "codeql",
-      "detail": "feat/23-netlify-sentry",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088609142"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:43:59Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088597073"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:43:46Z",
-      "title": "tests",
-      "detail": "feat/23-netlify-sentry",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088609123"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-13T08:43:37Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/49088597031"
     },
     {
       "kind": "run",
@@ -7077,33 +7118,6 @@
       "kind": "deployment",
       "repo": "dileepadev.github.io",
       "at": "2026-12-11T06:22:14Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-11T06:21:56Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/48727670126"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-11T00:31:45Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/48682246630"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-11T00:31:30Z",
       "title": "github-pages",
       "detail": "main",
       "state": "deployed",
