@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-22T18:11:15.802Z",
+    "fetchedAt": "2026-12-23T00:24:23.582Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 6894,
+    "durationMs": 6962,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4903,
-      "resetAt": "2026-12-22T18:39:20.000Z"
+      "remaining": 4922,
+      "resetAt": "2026-12-23T01:24:20.000Z"
     }
   },
   "profile": {
@@ -29,13 +29,13 @@
   },
   "contributions": {
     "from": "2025-12-20T18:30:00Z",
-    "to": "2026-12-22T18:29:59Z",
+    "to": "2026-12-23T18:29:59Z",
     "totalCommits": 2651,
-    "totalPullRequests": 176,
+    "totalPullRequests": 179,
     "totalIssues": 234,
     "totalRepositories": 62,
     "privateContributions": 224,
-    "calendarTotal": 3407,
+    "calendarTotal": 3410,
     "weeks": [
       [
         {
@@ -1974,8 +1974,13 @@
         },
         {
           "date": "2026-12-22",
-          "count": 42,
+          "count": 44,
           "weekday": 2
+        },
+        {
+          "date": "2026-12-23",
+          "count": 1,
+          "weekday": 3
         }
       ]
     ]
@@ -1996,51 +2001,51 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 2757872,
+      "bytes": 2997784,
       "repos": 20,
-      "share": 24.6
+      "share": 26.1
     },
     {
       "name": "TypeScript",
       "bytes": 2607389,
       "repos": 14,
-      "share": 23.2
+      "share": 22.7
     },
     {
       "name": "MDX",
       "bytes": 1214484,
       "repos": 2,
-      "share": 10.8
+      "share": 10.6
     },
     {
       "name": "Dart",
       "bytes": 1032446,
       "repos": 10,
-      "share": 9.2
+      "share": 9
     },
     {
       "name": "Java",
       "bytes": 905206,
       "repos": 5,
-      "share": 8.1
+      "share": 7.9
     },
     {
       "name": "JavaScript",
       "bytes": 699557,
       "repos": 23,
-      "share": 6.2
+      "share": 6.1
     },
     {
       "name": "Astro",
       "bytes": 486003,
       "repos": 8,
-      "share": 4.3
+      "share": 4.2
     },
     {
       "name": "CSS",
       "bytes": 449584,
       "repos": 21,
-      "share": 4
+      "share": 3.9
     },
     {
       "name": "HTML",
@@ -2064,7 +2069,7 @@
       "name": "C++",
       "bytes": 141904,
       "repos": 6,
-      "share": 1.3
+      "share": 1.2
     },
     {
       "name": "CMake",
@@ -2092,15 +2097,15 @@
     },
     {
       "name": "Makefile",
-      "bytes": 5863,
+      "bytes": 6237,
       "repos": 5,
       "share": 0.1
     },
     {
       "name": "PLpgSQL",
-      "bytes": 2535,
+      "bytes": 5844,
       "repos": 1,
-      "share": 0
+      "share": 0.1
     },
     {
       "name": "Kotlin",
@@ -2145,21 +2150,21 @@
       "stars": 0,
       "forks": 0,
       "watchers": null,
-      "openIssues": 45,
-      "size": 371,
+      "openIssues": 48,
+      "size": 712,
       "primaryLanguage": "Python",
       "languages": [
         {
           "name": "Python",
-          "bytes": 200439
+          "bytes": 440351
         },
         {
           "name": "PLpgSQL",
-          "bytes": 2535
+          "bytes": 5844
         },
         {
           "name": "Makefile",
-          "bytes": 1986
+          "bytes": 2360
         },
         {
           "name": "Mako",
@@ -2190,7 +2195,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-11-08T16:05:05Z",
-      "pushedAt": "2026-12-22T17:59:30Z",
+      "pushedAt": "2026-12-22T18:31:20Z",
       "updatedAt": "2026-12-22T15:11:20Z",
       "hasPages": false,
       "pages": null
@@ -2207,7 +2212,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36585,
+      "size": 36425,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2233,7 +2238,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-22T12:13:44Z",
+      "pushedAt": "2026-12-22T18:11:17Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -4828,20 +4833,20 @@
       "medianDurationMs": 39500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 51132501386,
+        "id": 51207655790,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 435,
+        "runNumber": 436,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "a9823e4",
-        "createdAt": "2026-12-22T18:10:59Z",
-        "startedAt": "2026-12-22T18:10:59Z",
-        "updatedAt": "2026-12-22T18:11:06Z",
-        "durationMs": 7000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51132501386"
+        "sha": "c3f7d23",
+        "createdAt": "2026-12-23T00:23:47Z",
+        "startedAt": "2026-12-23T00:23:47Z",
+        "updatedAt": "2026-12-23T00:24:09Z",
+        "durationMs": 22000,
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51207655790"
       },
       "workflows": [
         "refresh-data.yml",
@@ -4849,31 +4854,58 @@
       ]
     },
     {
+      "repo": "mender",
+      "url": "https://github.com/dileepadev/mender",
+      "runs": 1,
+      "successRate": 100,
+      "medianDurationMs": 9260018000,
+      "lastRun": {
+        "repo": "mender",
+        "id": 34049196238,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 1,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "bda055e",
+        "createdAt": "2026-09-06T17:37:44Z",
+        "startedAt": "2026-09-06T17:37:44Z",
+        "updatedAt": "2026-12-22T21:51:22Z",
+        "durationMs": 9260018000,
+        "url": "https://github.com/dileepadev/mender/actions/runs/34049196238"
+      },
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    {
       "repo": "relay-support-agents",
       "url": "https://github.com/dileepadev/relay-support-agents",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 69000,
+      "medianDurationMs": 135000,
       "lastRun": {
         "repo": "relay-support-agents",
-        "id": 51130093707,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 23,
-        "event": "pull_request",
+        "id": 51137113368,
+        "name": "PR #89",
+        "workflow": "dynamic/github-code-scanning/codeql",
+        "runNumber": 19,
+        "event": "dynamic",
         "status": "completed",
         "conclusion": "success",
-        "branch": "feat/22-agent-tokens",
-        "sha": "e82683d",
-        "createdAt": "2026-12-22T18:00:05Z",
-        "startedAt": "2026-12-22T18:00:05Z",
-        "updatedAt": "2026-12-22T18:03:19Z",
-        "durationMs": 194000,
-        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51130093707"
+        "branch": "refs/pull/89/head",
+        "sha": "d87dd20",
+        "createdAt": "2026-12-22T18:32:11Z",
+        "startedAt": "2026-12-22T18:32:11Z",
+        "updatedAt": "2026-12-22T18:33:16Z",
+        "durationMs": 65000,
+        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51137113368"
       },
       "workflows": [
-        "ci.yml",
         "dynamic/github-code-scanning/codeql",
+        "ci.yml",
         "dynamic/dependabot/update-graph"
       ]
     },
@@ -5350,33 +5382,6 @@
       ]
     },
     {
-      "repo": "mender",
-      "url": "https://github.com/dileepadev/mender",
-      "runs": 1,
-      "successRate": 100,
-      "medianDurationMs": 49000,
-      "lastRun": {
-        "repo": "mender",
-        "id": 34049196238,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 1,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "bda055e",
-        "createdAt": "2026-09-06T17:37:44Z",
-        "startedAt": "2026-09-06T17:37:44Z",
-        "updatedAt": "2026-09-06T17:38:33Z",
-        "durationMs": 49000,
-        "url": "https://github.com/dileepadev/mender/actions/runs/34049196238"
-      },
-      "workflows": [
-        "ci.yml"
-      ]
-    },
-    {
       "repo": "admin-dileepa-dev",
       "url": "https://github.com/dileepadev/admin-dileepa-dev",
       "runs": 0,
@@ -5764,8 +5769,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-22T12:14:10Z",
-      "pushedAt": "2026-12-22T12:13:44Z"
+      "lastDeployedAt": "2026-12-22T18:12:37Z",
+      "pushedAt": "2026-12-22T18:11:17Z"
     },
     {
       "repo": "blog-dileepa-dev",
@@ -6593,10 +6598,100 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-22T18:11:06Z",
+      "at": "2026-12-23T00:24:09Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51207655790"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-22T21:51:22Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender/actions/runs/34049196238"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-22T18:35:42Z",
+      "title": "CI",
+      "detail": "feat/24-input-output-guards",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51137041545"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-22T18:33:16Z",
+      "title": "PR #89",
+      "detail": "refs/pull/89/head",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51137113368"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-22T18:33:15Z",
+      "title": "PR #88",
+      "detail": "refs/pull/88/head",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51137112969"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-22T18:33:11Z",
+      "title": "PR #87",
+      "detail": "refs/pull/87/head",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51137113098"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-22T18:26:19Z",
+      "title": "CI",
+      "detail": "feat/23-tool-guard",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51134806211"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-22T18:16:34Z",
+      "title": "CI",
+      "detail": "feat/26-handoff-guard",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51133129564"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-22T18:12:56Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51132571150"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-22T18:12:37Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-22T18:11:21Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51132501386"
     },
     {
@@ -6724,60 +6819,6 @@
       "detail": "refs/pull/82/head",
       "state": "success",
       "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51122808438"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-22T17:26:34Z",
-      "title": "PR #80",
-      "detail": "refs/pull/80/head",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51122631774"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-22T16:12:18Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51105666064"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-22T16:11:49Z",
-      "title": "Push on main",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51105664242"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-22T16:11:31Z",
-      "title": "Configured Graph Update: uv in /. #1813189079",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51105671313"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-22T16:11:01Z",
-      "title": "Push on main",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51105450933"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-22T16:10:43Z",
-      "title": "Configured Graph Update: uv in /. #1813187596",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51105462120"
     },
     {
       "kind": "run",
@@ -7366,33 +7407,6 @@
     },
     {
       "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-20T12:12:07Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/50623437029"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-20T06:15:43Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/50590054492"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-20T06:15:16Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
       "repo": "gauntlet",
       "at": "2026-12-20T03:45:35Z",
       "title": "CI",
@@ -7660,15 +7674,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/learn-ai-engineering/actions/runs/31501554720"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-engineering",
-      "at": "2026-12-17T21:01:12Z",
-      "title": "Deploy site",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai-engineering/actions/runs/31500732128"
     }
   ]
 }
