@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-26T13:20:51.389Z",
+    "fetchedAt": "2026-12-26T18:10:22.627Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 6133,
+    "durationMs": 7125,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4920,
-      "resetAt": "2026-12-26T14:18:48.000Z"
+      "remaining": 4921,
+      "resetAt": "2026-12-26T19:10:20.000Z"
     }
   },
   "profile": {
@@ -22,7 +22,7 @@
     "blog": "https://dileepa.dev",
     "avatarUrl": "https://avatars.githubusercontent.com/u/251038784?v=4",
     "htmlUrl": "https://github.com/dileepadev",
-    "publicRepos": 62,
+    "publicRepos": 63,
     "followers": 3,
     "following": 0,
     "createdAt": "2025-12-22T17:19:29Z"
@@ -30,12 +30,12 @@
   "contributions": {
     "from": "2025-12-20T18:30:00Z",
     "to": "2026-12-26T18:29:59Z",
-    "totalCommits": 2733,
-    "totalPullRequests": 257,
+    "totalCommits": 2753,
+    "totalPullRequests": 262,
     "totalIssues": 244,
-    "totalRepositories": 62,
+    "totalRepositories": 63,
     "privateContributions": 224,
-    "calendarTotal": 3586,
+    "calendarTotal": 3613,
     "weeks": [
       [
         {
@@ -1994,30 +1994,30 @@
         },
         {
           "date": "2026-12-26",
-          "count": 40,
+          "count": 67,
           "weekday": 6
         }
       ]
     ]
   },
   "totals": {
-    "repos": 62,
-    "ownedRepos": 62,
+    "repos": 63,
+    "ownedRepos": 63,
     "forks": 0,
     "archived": 0,
-    "stars": 1,
+    "stars": 2,
     "languages": 25,
-    "releases": 59,
-    "workflowRuns": 249,
+    "releases": 60,
+    "workflowRuns": 261,
     "deployments": 110,
     "liveSites": 35,
-    "reposWithCi": 20
+    "reposWithCi": 21
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 3933195,
-      "repos": 20,
+      "bytes": 3940571,
+      "repos": 21,
       "share": 30.9
     },
     {
@@ -2167,9 +2167,9 @@
   ],
   "repos": [
     {
-      "name": "relay-support-agents",
-      "description": "Multi-agent AI customer-support system that takes real actions safely: router, support, actions and escalation agents with separated privileges and typed handoffs, an MCP tool server with per-agent scopes, LangGraph orchestration, human-in-the-loop approvals, a deterministic policy engine, τ-bench-style simulated-user evals and red-teaming",
-      "url": "https://github.com/dileepadev/relay-support-agents",
+      "name": "mender-experiment",
+      "description": null,
+      "url": "https://github.com/dileepadev/mender-experiment",
       "homepage": null,
       "isFork": false,
       "isArchived": false,
@@ -2177,13 +2177,71 @@
       "stars": 0,
       "forks": 0,
       "watchers": null,
-      "openIssues": 8,
-      "size": 5274,
+      "openIssues": 0,
+      "size": 10,
       "primaryLanguage": "Python",
       "languages": [
         {
           "name": "Python",
-          "bytes": 1175862
+          "bytes": 4115
+        }
+      ],
+      "topics": [],
+      "license": null,
+      "defaultBranch": "main",
+      "createdAt": "2026-12-26T16:31:40Z",
+      "pushedAt": "2026-12-26T17:29:43Z",
+      "updatedAt": "2026-12-26T16:37:53Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "mender",
+      "description": "CI that fixes itself, and proves the fix",
+      "url": "https://github.com/dileepadev/mender",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 2,
+      "size": 454,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 303437
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-08-18T16:48:43Z",
+      "pushedAt": "2026-12-26T17:28:16Z",
+      "updatedAt": "2026-09-06T17:37:45Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "relay-support-agents",
+      "description": "Multi-agent AI customer-support system that takes real actions safely: router, support, actions and escalation agents with separated privileges and typed handoffs, an MCP tool server with per-agent scopes, LangGraph orchestration, human-in-the-loop approvals, a deterministic policy engine, τ-bench-style simulated-user evals and red-teaming",
+      "url": "https://github.com/dileepadev/relay-support-agents",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 1,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 1,
+      "size": 5463,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1179123
         },
         {
           "name": "TypeScript",
@@ -2242,8 +2300,8 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-11-08T16:05:05Z",
-      "pushedAt": "2026-12-26T09:54:46Z",
-      "updatedAt": "2026-12-22T15:11:20Z",
+      "pushedAt": "2026-12-26T15:37:57Z",
+      "updatedAt": "2026-12-26T13:56:22Z",
       "hasPages": false,
       "pages": null
     },
@@ -2259,7 +2317,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36459,
+      "size": 36461,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2285,7 +2343,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-26T06:14:42Z",
+      "pushedAt": "2026-12-26T13:20:52Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -3122,35 +3180,6 @@
         "httpsEnforced": true,
         "sourceBranch": "main"
       }
-    },
-    {
-      "name": "mender",
-      "description": "CI that fixes itself, and proves the fix",
-      "url": "https://github.com/dileepadev/mender",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 1,
-      "size": 232,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 303437
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-08-18T16:48:43Z",
-      "pushedAt": "2026-09-06T17:37:39Z",
-      "updatedAt": "2026-09-06T17:37:45Z",
-      "hasPages": false,
-      "pages": null
     },
     {
       "name": "ml-dataset-health-api",
@@ -4897,23 +4926,23 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 43500,
+      "medianDurationMs": 46500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 51945930066,
+        "id": 51987644566,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 450,
+        "runNumber": 451,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "2dc1afe",
-        "createdAt": "2026-12-26T12:12:13Z",
-        "startedAt": "2026-12-26T12:12:13Z",
-        "updatedAt": "2026-12-26T13:20:41Z",
-        "durationMs": 4108000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51945930066"
+        "sha": "377d9c4",
+        "createdAt": "2026-12-26T18:10:03Z",
+        "startedAt": "2026-12-26T18:10:03Z",
+        "updatedAt": "2026-12-26T18:10:12Z",
+        "durationMs": 9000,
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51987644566"
       },
       "workflows": [
         "refresh-data.yml",
@@ -4921,36 +4950,90 @@
       ]
     },
     {
-      "repo": "relay-support-agents",
-      "url": "https://github.com/dileepadev/relay-support-agents",
-      "runs": 20,
-      "successRate": 82,
-      "medianDurationMs": 743000,
+      "repo": "mender",
+      "url": "https://github.com/dileepadev/mender",
+      "runs": 7,
+      "successRate": 71,
+      "medianDurationMs": 72000,
       "lastRun": {
-        "repo": "relay-support-agents",
-        "id": 51931065780,
+        "repo": "mender",
+        "id": 51982621533,
         "name": "CI",
         "workflow": "ci.yml",
-        "runNumber": 118,
+        "runNumber": 7,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "fix/teardown-on-stop",
+        "sha": "cda906b",
+        "createdAt": "2026-12-26T17:28:20Z",
+        "startedAt": "2026-12-26T17:28:20Z",
+        "updatedAt": "2026-12-26T17:29:32Z",
+        "durationMs": 72000,
+        "url": "https://github.com/dileepadev/mender/actions/runs/51982621533"
+      },
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "mender-experiment",
+      "url": "https://github.com/dileepadev/mender-experiment",
+      "runs": 6,
+      "successRate": 67,
+      "medianDurationMs": 18000,
+      "lastRun": {
+        "repo": "mender-experiment",
+        "id": 51982670538,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 6,
         "event": "push",
         "status": "completed",
         "conclusion": "success",
         "branch": "main",
-        "sha": "3d92e59",
-        "createdAt": "2026-12-26T09:54:47Z",
-        "startedAt": "2026-12-26T09:54:47Z",
-        "updatedAt": "2026-12-26T10:07:09Z",
-        "durationMs": 742000,
-        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51931065780"
+        "sha": "bf57b52",
+        "createdAt": "2026-12-26T17:28:46Z",
+        "startedAt": "2026-12-26T17:28:46Z",
+        "updatedAt": "2026-12-26T17:29:16Z",
+        "durationMs": 30000,
+        "url": "https://github.com/dileepadev/mender-experiment/actions/runs/51982670538"
       },
       "workflows": [
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "relay-support-agents",
+      "url": "https://github.com/dileepadev/relay-support-agents",
+      "runs": 20,
+      "successRate": 90,
+      "medianDurationMs": 70500,
+      "lastRun": {
+        "repo": "relay-support-agents",
+        "id": 51968950573,
+        "name": "Release SBOM",
+        "workflow": "sbom.yml",
+        "runNumber": 2,
+        "event": "release",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "v1.0.0",
+        "sha": "0faa682",
+        "createdAt": "2026-12-26T15:34:30Z",
+        "startedAt": "2026-12-26T15:34:30Z",
+        "updatedAt": "2026-12-26T15:35:22Z",
+        "durationMs": 52000,
+        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51968950573"
+      },
+      "workflows": [
+        "sbom.yml",
+        "dynamic/dependabot/update-graph",
         "ci.yml",
+        "deploy.yml",
         "security.yml",
-        "evals.yml",
         "dynamic/github-code-scanning/codeql",
-        "nightly.yml",
-        "terraform.yml",
-        "deploy.yml"
+        "evals.yml"
       ]
     },
     {
@@ -4982,33 +5065,6 @@
         "ci.yml",
         "security.yml",
         "evals.yml"
-      ]
-    },
-    {
-      "repo": "mender",
-      "url": "https://github.com/dileepadev/mender",
-      "runs": 1,
-      "successRate": 100,
-      "medianDurationMs": 9260018000,
-      "lastRun": {
-        "repo": "mender",
-        "id": 34049196238,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 1,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "bda055e",
-        "createdAt": "2026-09-06T17:37:44Z",
-        "startedAt": "2026-09-06T17:37:44Z",
-        "updatedAt": "2026-12-22T21:51:22Z",
-        "durationMs": 9260018000,
-        "url": "https://github.com/dileepadev/mender/actions/runs/34049196238"
-      },
-      "workflows": [
-        "ci.yml"
       ]
     },
     {
@@ -5842,8 +5898,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-26T06:15:10Z",
-      "pushedAt": "2026-12-26T06:14:42Z"
+      "lastDeployedAt": "2026-12-26T13:43:36Z",
+      "pushedAt": "2026-12-26T13:20:52Z"
     },
     {
       "repo": "verity-rag",
@@ -6221,6 +6277,14 @@
     }
   ],
   "releases": [
+    {
+      "repo": "relay-support-agents",
+      "tag": "v1.0.0",
+      "name": "v1.0.0",
+      "publishedAt": "2026-12-26T15:34:29Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/relay-support-agents/releases/tag/v1.0.0"
+    },
     {
       "repo": "relay-support-agents",
       "tag": "v0.5.0",
@@ -6698,191 +6762,335 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-26T13:20:41Z",
+      "at": "2026-12-26T18:10:12Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51945930066"
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51987644566"
     },
     {
       "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T13:16:29Z",
-      "title": "Scheduled evals",
-      "detail": "ablation/e6-e9",
+      "repo": "mender",
+      "at": "2026-12-26T17:29:32Z",
+      "title": "CI",
+      "detail": "fix/teardown-on-stop",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51925868569"
+      "url": "https://github.com/dileepadev/mender/actions/runs/51982621533"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-26T17:29:16Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/51982670538"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-26T17:28:26Z",
+      "title": "CI",
+      "detail": "fix/teardown-on-stop",
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/mender/actions/runs/51982516798"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-26T17:28:21Z",
+      "title": "CI",
+      "detail": "fix/teardown-on-stop",
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/mender/actions/runs/51982602751"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-26T17:25:27Z",
+      "title": "CI",
+      "detail": "demo/rename",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/51982247782"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-26T17:22:38Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender/actions/runs/51981804470"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-26T17:20:47Z",
+      "title": "CI",
+      "detail": "feat/stage-0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender/actions/runs/51981601776"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-26T17:03:08Z",
+      "title": "CI",
+      "detail": "demo/rename",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/51976607240"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-26T16:57:50Z",
+      "title": "CI",
+      "detail": "feat/stage-0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender/actions/runs/51978785545"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-26T16:46:23Z",
+      "title": "CI",
+      "detail": "mender/fix-format-price-was-renamed-to-format-currency-in-invoicing-mon-e80120d",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/51977533505"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-26T16:38:43Z",
+      "title": "CI",
+      "detail": "demo/discount",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/51976607647"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-26T16:38:11Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/51976544975"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-26T11:35:12Z",
+      "at": "2026-12-26T15:38:48Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51968853185"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:35:22Z",
+      "title": "Release SBOM",
+      "detail": "v1.0.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51968950573"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:35:01Z",
       "title": "Push on main",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51931065031"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51968852795"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-26T11:32:32Z",
-      "title": "Evals",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51931065733"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T11:25:42Z",
-      "title": "Scheduled evals",
-      "detail": "ablation/e8",
-      "state": "in_progress",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51925871718"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T10:09:57Z",
+      "at": "2026-12-26T15:34:37Z",
       "title": "Security",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51931065743"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51968853100"
+    },
+    {
+      "kind": "release",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:34:29Z",
+      "title": "v1.0.0",
+      "detail": "v1.0.0",
+      "state": "released",
+      "url": "https://github.com/dileepadev/relay-support-agents/releases/tag/v1.0.0"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-26T10:07:09Z",
-      "title": "CI",
+      "at": "2026-12-26T15:34:29Z",
+      "title": "Configured Graph Update: uv in /. #1825507063",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51931065780"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51968860478"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-26T10:05:35Z",
-      "title": "Security",
-      "detail": "fix/146-actions-handoff-evidence",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51929664324"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T10:04:09Z",
-      "title": "Scheduled evals",
-      "detail": "ablation/e12-attacks",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51930502620"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T09:54:55Z",
-      "title": "PR #147",
-      "detail": "refs/pull/147/head",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51929660966"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T09:53:55Z",
-      "title": "CI",
-      "detail": "fix/146-actions-handoff-evidence",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51929664327"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T09:51:48Z",
-      "title": "Scheduled evals",
-      "detail": "ablation/e12-attacks",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51927486797"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T09:42:08Z",
-      "title": "Evals",
-      "detail": "fix/146-actions-handoff-evidence",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51929664399"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T08:00:43Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51918177517"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T07:55:19Z",
-      "title": "Push on main",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51918176935"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T07:55:08Z",
-      "title": "Terraform",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51918177559"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T07:54:42Z",
-      "title": "Security",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51918177499"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-26T07:53:39Z",
+      "at": "2026-12-26T15:33:42Z",
       "title": "Deploy",
       "detail": "main",
       "state": "skipped",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51918177479"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51968853114"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-26T07:52:38Z",
+      "at": "2026-12-26T15:33:07Z",
       "title": "CI",
-      "detail": "fix/143-staff-login-rate-limit",
+      "detail": "chore/release-v1.0.0",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51916965582"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51967775302"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-26T07:44:59Z",
+      "at": "2026-12-26T15:25:33Z",
+      "title": "PR #150",
+      "detail": "refs/pull/150/head",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51967772999"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:25:32Z",
       "title": "Security",
-      "detail": "fix/143-staff-login-rate-limit",
+      "detail": "chore/release-v1.0.0",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51916965713"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51967775319"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-26T07:44:37Z",
-      "title": "Terraform",
-      "detail": "fix/143-staff-login-rate-limit",
+      "at": "2026-12-26T15:12:21Z",
+      "title": "CI",
+      "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51916965770"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51965276394"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:05:51Z",
+      "title": "Evals",
+      "detail": "main",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51962120087"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:05:02Z",
+      "title": "Push on main",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51965277551"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:04:42Z",
+      "title": "Security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51965276356"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T15:03:10Z",
+      "title": "CI",
+      "detail": "docs/60-write-ups",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51964607473"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T14:58:56Z",
+      "title": "PR #149",
+      "detail": "refs/pull/149/head",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51964604401"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T14:58:53Z",
+      "title": "Security",
+      "detail": "docs/60-write-ups",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51964607477"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T14:41:22Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51962120095"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T14:37:33Z",
+      "title": "Push on main",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51962119820"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T14:37:13Z",
+      "title": "Security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51962120094"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-26T14:31:25Z",
+      "title": "Security",
+      "detail": "eval/58-ablation-results",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/51961449116"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-26T13:43:52Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51953597116"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-26T13:43:36Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-26T13:20:56Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51945930066"
     },
     {
       "kind": "run",
@@ -7308,33 +7516,6 @@
       "url": null
     },
     {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-24T06:16:44Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51524973959"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-24T00:24:59Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51472627329"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-24T00:24:41Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
       "kind": "release",
       "repo": "verity-rag",
       "at": "2026-12-23T14:33:36Z",
@@ -7657,123 +7838,6 @@
       "detail": "feat/v2.0.0",
       "state": "success",
       "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/33431782404"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-20T02:14:50Z",
-      "title": "codeql",
-      "detail": "dependabot/github_actions/dev/github/codeql-action-4.39.7",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/50569187759"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-20T02:14:26Z",
-      "title": "tests",
-      "detail": "dependabot/github_actions/dev/github/codeql-action-4.39.7",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/50569187815"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-20T02:13:58Z",
-      "title": "pip in /. - Update #1803565093",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/50569109703"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-20T02:13:57Z",
-      "title": "github_actions in /. - Update #1803565097",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/50569109705"
-    },
-    {
-      "kind": "run",
-      "repo": "blog-dileepa-dev",
-      "at": "2026-12-20T01:58:36Z",
-      "title": "Sync blog posts to API",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/blog-dileepa-dev/actions/runs/33427823590"
-    },
-    {
-      "kind": "run",
-      "repo": "links-dileepa-dev",
-      "at": "2026-12-20T01:41:22Z",
-      "title": "Deploy Astro site to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/links-dileepa-dev/actions/runs/33641864737"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-901",
-      "at": "2026-12-19T20:46:12Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/34017777723"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-901",
-      "at": "2026-12-19T19:40:18Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/33982469124"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-901",
-      "at": "2026-12-19T19:39:31Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/33982019803"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-901",
-      "at": "2026-12-19T19:38:12Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/33981268862"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-901",
-      "at": "2026-12-19T19:37:46Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/33980926619"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai-901",
-      "at": "2026-12-19T19:37:32Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "failure",
-      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/33980755441"
-    },
-    {
-      "kind": "run",
-      "repo": "gauntlet",
-      "at": "2026-12-19T18:12:33Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/gauntlet/actions/runs/32395202985"
     }
   ]
 }
