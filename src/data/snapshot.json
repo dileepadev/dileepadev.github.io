@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-27T12:12:55.923Z",
+    "fetchedAt": "2026-12-27T18:10:34.628Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7544,
+    "durationMs": 6463,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4896,
-      "resetAt": "2026-12-27T12:26:48.000Z"
+      "remaining": 4916,
+      "resetAt": "2026-12-27T18:49:46.000Z"
     }
   },
   "profile": {
@@ -30,12 +30,12 @@
   "contributions": {
     "from": "2025-12-20T18:30:00Z",
     "to": "2026-12-27T18:29:59Z",
-    "totalCommits": 2772,
-    "totalPullRequests": 273,
-    "totalIssues": 247,
+    "totalCommits": 2820,
+    "totalPullRequests": 282,
+    "totalIssues": 248,
     "totalRepositories": 63,
     "privateContributions": 224,
-    "calendarTotal": 3646,
+    "calendarTotal": 3711,
     "weeks": [
       [
         {
@@ -1964,7 +1964,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 29,
+          "count": 94,
           "weekday": 0
         }
       ]
@@ -1978,23 +1978,23 @@
     "stars": 2,
     "languages": 25,
     "releases": 59,
-    "workflowRuns": 273,
+    "workflowRuns": 293,
     "deployments": 111,
     "liveSites": 37,
-    "reposWithCi": 21
+    "reposWithCi": 22
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 4252667,
+      "bytes": 4268425,
       "repos": 21,
-      "share": 32.6
+      "share": 32.7
     },
     {
       "name": "TypeScript",
-      "bytes": 2815704,
+      "bytes": 2815987,
       "repos": 16,
-      "share": 21.6
+      "share": 21.5
     },
     {
       "name": "MDX",
@@ -2064,13 +2064,13 @@
     },
     {
       "name": "HCL",
-      "bytes": 78559,
+      "bytes": 79414,
       "repos": 1,
       "share": 0.6
     },
     {
       "name": "Makefile",
-      "bytes": 19769,
+      "bytes": 19928,
       "repos": 5,
       "share": 0.2
     },
@@ -2137,87 +2137,6 @@
   ],
   "repos": [
     {
-      "name": "relay-support-agents",
-      "description": "Multi-agent AI customer-support system that takes real actions safely: router, support, actions and escalation agents with separated privileges and typed handoffs, an MCP tool server with per-agent scopes, LangGraph orchestration, human-in-the-loop approvals, a deterministic policy engine, τ-bench-style simulated-user evals and red-teaming",
-      "url": "https://github.com/dileepadev/relay-support-agents",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 1,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 8,
-      "size": 6128,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 1202315
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 106648
-        },
-        {
-          "name": "HCL",
-          "bytes": 78559
-        },
-        {
-          "name": "Makefile",
-          "bytes": 14694
-        },
-        {
-          "name": "PLpgSQL",
-          "bytes": 11146
-        },
-        {
-          "name": "CSS",
-          "bytes": 4414
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 3094
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1995
-        },
-        {
-          "name": "Mako",
-          "bytes": 354
-        }
-      ],
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "aws",
-        "customer-support",
-        "evals",
-        "fastapi",
-        "guardrails",
-        "human-in-the-loop",
-        "langgraph",
-        "llm-security",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent-systems",
-        "nextjs",
-        "opentelemetry",
-        "prompt-injection",
-        "python",
-        "red-teaming",
-        "terraform"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-11-08T16:05:05Z",
-      "pushedAt": "2026-12-27T12:00:32Z",
-      "updatedAt": "2026-12-26T13:56:22Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
       "name": "verity-rag",
       "description": "Evaluation-driven RAG over messy real-world PDFs: hybrid search (keyword + vectors), reranking, page-level citations, calibrated abstention, LLM-as-judge evals gated in CI, OpenTelemetry tracing. Python · FastAPI · PostgreSQL/pgvector · Next.js",
       "url": "https://github.com/dileepadev/verity-rag",
@@ -2228,13 +2147,13 @@
       "stars": 0,
       "forks": 0,
       "watchers": null,
-      "openIssues": 12,
-      "size": 6109,
+      "openIssues": 9,
+      "size": 6729,
       "primaryLanguage": "Python",
       "languages": [
         {
           "name": "Python",
-          "bytes": 606002
+          "bytes": 611379
         },
         {
           "name": "TypeScript",
@@ -2287,8 +2206,160 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-11-07T10:36:19Z",
-      "pushedAt": "2026-12-27T10:39:43Z",
+      "pushedAt": "2026-12-27T18:07:23Z",
       "updatedAt": "2026-12-24T17:29:23Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "foreman",
+      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
+      "url": "https://github.com/dileepadev/foreman",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 7,
+      "size": 2613,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 20453
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-12T11:11:27Z",
+      "pushedAt": "2026-12-27T17:49:25Z",
+      "updatedAt": "2026-09-13T07:57:02Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "devpilot",
+      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
+      "url": "https://github.com/dileepadev/devpilot",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 7,
+      "size": 259,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 230297
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "cli",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "devops",
+        "github-actions",
+        "llm",
+        "python",
+        "supabase",
+        "terminal",
+        "vercel"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-12-13T07:51:27Z",
+      "pushedAt": "2026-12-27T17:31:19Z",
+      "updatedAt": "2026-12-13T15:23:18Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "relay-support-agents",
+      "description": "Multi-agent AI customer-support system that takes real actions safely: router, support, actions and escalation agents with separated privileges and typed handoffs, an MCP tool server with per-agent scopes, LangGraph orchestration, human-in-the-loop approvals, a deterministic policy engine, τ-bench-style simulated-user evals and red-teaming",
+      "url": "https://github.com/dileepadev/relay-support-agents",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 1,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 4,
+      "size": 6127,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1212696
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 106931
+        },
+        {
+          "name": "HCL",
+          "bytes": 79414
+        },
+        {
+          "name": "Makefile",
+          "bytes": 14853
+        },
+        {
+          "name": "PLpgSQL",
+          "bytes": 11146
+        },
+        {
+          "name": "CSS",
+          "bytes": 4414
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 3094
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1995
+        },
+        {
+          "name": "Mako",
+          "bytes": 354
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "aws",
+        "customer-support",
+        "evals",
+        "fastapi",
+        "guardrails",
+        "human-in-the-loop",
+        "langgraph",
+        "llm-security",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "nextjs",
+        "opentelemetry",
+        "prompt-injection",
+        "python",
+        "red-teaming",
+        "terraform"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-11-08T16:05:05Z",
+      "pushedAt": "2026-12-27T14:41:51Z",
+      "updatedAt": "2026-12-26T13:56:22Z",
       "hasPages": false,
       "pages": null
     },
@@ -2304,7 +2375,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36471,
+      "size": 36474,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2330,7 +2401,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-27T06:15:17Z",
+      "pushedAt": "2026-12-27T12:12:57Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -2431,48 +2502,6 @@
       "createdAt": "2026-12-26T16:31:40Z",
       "pushedAt": "2026-12-27T03:26:41Z",
       "updatedAt": "2026-12-27T03:25:49Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "devpilot",
-      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
-      "url": "https://github.com/dileepadev/devpilot",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 10,
-      "size": 195,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 230297
-        }
-      ],
-      "topics": [
-        "ai-agent",
-        "cli",
-        "code-review",
-        "coding-agent",
-        "developer-tools",
-        "devops",
-        "github-actions",
-        "llm",
-        "python",
-        "supabase",
-        "terminal",
-        "vercel"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-12-13T07:51:27Z",
-      "pushedAt": "2026-12-20T02:13:53Z",
-      "updatedAt": "2026-12-13T15:23:18Z",
       "hasPages": false,
       "pages": null
     },
@@ -3101,35 +3130,6 @@
       "createdAt": "2026-09-21T05:55:19Z",
       "pushedAt": "2026-09-29T15:51:34Z",
       "updatedAt": "2026-09-29T16:06:46Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "foreman",
-      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
-      "url": "https://github.com/dileepadev/foreman",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 7,
-      "size": 545,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 20453
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-09-12T11:11:27Z",
-      "pushedAt": "2026-09-13T07:56:58Z",
-      "updatedAt": "2026-09-13T07:57:02Z",
       "hasPages": false,
       "pages": null
     },
@@ -4930,23 +4930,23 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 41500,
+      "medianDurationMs": 40500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 52106701781,
+        "id": 52150241936,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 454,
+        "runNumber": 455,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "612e593",
-        "createdAt": "2026-12-27T12:12:39Z",
-        "startedAt": "2026-12-27T12:12:39Z",
-        "updatedAt": "2026-12-27T12:12:46Z",
+        "sha": "6cf3725",
+        "createdAt": "2026-12-27T18:10:18Z",
+        "startedAt": "2026-12-27T18:10:18Z",
+        "updatedAt": "2026-12-27T18:10:25Z",
         "durationMs": 7000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52106701781"
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52150241936"
       },
       "workflows": [
         "refresh-data.yml",
@@ -4954,68 +4954,123 @@
       ]
     },
     {
-      "repo": "relay-support-agents",
-      "url": "https://github.com/dileepadev/relay-support-agents",
-      "runs": 20,
-      "successRate": 84,
-      "medianDurationMs": 64500,
-      "lastRun": {
-        "repo": "relay-support-agents",
-        "id": 52105298480,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 141,
-        "event": "pull_request",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "dependabot/uv/openai-3.76.1",
-        "sha": "69078ec",
-        "createdAt": "2026-12-27T12:00:37Z",
-        "startedAt": "2026-12-27T12:00:37Z",
-        "updatedAt": "2026-12-27T12:09:53Z",
-        "durationMs": 556000,
-        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52105298480"
-      },
-      "workflows": [
-        "ci.yml",
-        "security.yml",
-        "dynamic/dependabot/dependabot-updates",
-        "dynamic/dependabot/update-graph",
-        "terraform.yml",
-        "deploy.yml",
-        "evals.yml",
-        "dynamic/github-code-scanning/codeql"
-      ]
-    },
-    {
       "repo": "verity-rag",
       "url": "https://github.com/dileepadev/verity-rag",
       "runs": 20,
-      "successRate": 95,
-      "medianDurationMs": 66000,
+      "successRate": 84,
+      "medianDurationMs": 53000,
       "lastRun": {
         "repo": "verity-rag",
-        "id": 52096386330,
+        "id": 52150057606,
         "name": "deploy",
         "workflow": "deploy.yml",
-        "runNumber": 21,
+        "runNumber": 29,
         "event": "workflow_run",
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": null,
         "branch": "main",
-        "sha": "b69e5cb",
-        "createdAt": "2026-12-27T10:41:02Z",
-        "startedAt": "2026-12-27T10:41:02Z",
-        "updatedAt": "2026-12-27T10:45:43Z",
-        "durationMs": 281000,
-        "url": "https://github.com/dileepadev/verity-rag/actions/runs/52096386330"
+        "sha": "26ed615",
+        "createdAt": "2026-12-27T18:08:50Z",
+        "startedAt": "2026-12-27T18:08:50Z",
+        "updatedAt": "2026-12-27T18:08:56Z",
+        "durationMs": 6000,
+        "url": "https://github.com/dileepadev/verity-rag/actions/runs/52150057606"
       },
       "workflows": [
         "deploy.yml",
-        "security.yml",
         "codeql.yml",
+        "security.yml",
         "ci.yml",
-        "evals.yml"
+        "evals.yml",
+        "dynamic/dependabot/update-graph"
+      ]
+    },
+    {
+      "repo": "foreman",
+      "url": "https://github.com/dileepadev/foreman",
+      "runs": 20,
+      "successRate": 75,
+      "medianDurationMs": 163000,
+      "lastRun": {
+        "repo": "foreman",
+        "id": 52147690170,
+        "name": "ci",
+        "workflow": "ci.yml",
+        "runNumber": 19,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "failure",
+        "branch": "dependabot/uv/python-81c437523e",
+        "sha": "69897e3",
+        "createdAt": "2026-12-27T17:49:29Z",
+        "startedAt": "2026-12-27T17:49:29Z",
+        "updatedAt": "2026-12-27T17:52:12Z",
+        "durationMs": 163000,
+        "url": "https://github.com/dileepadev/foreman/actions/runs/52147690170"
+      },
+      "workflows": [
+        "ci.yml",
+        "dynamic/dependabot/dependabot-updates",
+        "eval.yml"
+      ]
+    },
+    {
+      "repo": "devpilot",
+      "url": "https://github.com/dileepadev/devpilot",
+      "runs": 20,
+      "successRate": 100,
+      "medianDurationMs": 42500,
+      "lastRun": {
+        "repo": "devpilot",
+        "id": 52145499407,
+        "name": "codeql",
+        "workflow": "codeql.yml",
+        "runNumber": 43,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "dev",
+        "sha": "f19b55b",
+        "createdAt": "2026-12-27T17:31:22Z",
+        "startedAt": "2026-12-27T17:31:22Z",
+        "updatedAt": "2026-12-27T17:32:07Z",
+        "durationMs": 45000,
+        "url": "https://github.com/dileepadev/devpilot/actions/runs/52145499407"
+      },
+      "workflows": [
+        "codeql.yml",
+        "tests.yml"
+      ]
+    },
+    {
+      "repo": "relay-support-agents",
+      "url": "https://github.com/dileepadev/relay-support-agents",
+      "runs": 20,
+      "successRate": 60,
+      "medianDurationMs": 48500,
+      "lastRun": {
+        "repo": "relay-support-agents",
+        "id": 52124486020,
+        "name": "Configured Graph Update: uv in /. #1826906415",
+        "workflow": "dynamic/dependabot/update-graph",
+        "runNumber": 16,
+        "event": "dynamic",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "3417901",
+        "createdAt": "2026-12-27T14:41:54Z",
+        "startedAt": "2026-12-27T14:41:54Z",
+        "updatedAt": "2026-12-27T14:42:36Z",
+        "durationMs": 42000,
+        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124486020"
+      },
+      "workflows": [
+        "dynamic/dependabot/update-graph",
+        "ci.yml",
+        "security.yml",
+        "deploy.yml",
+        "dynamic/github-code-scanning/codeql"
       ]
     },
     {
@@ -5071,35 +5126,6 @@
       },
       "workflows": [
         "ci.yml"
-      ]
-    },
-    {
-      "repo": "devpilot",
-      "url": "https://github.com/dileepadev/devpilot",
-      "runs": 20,
-      "successRate": 100,
-      "medianDurationMs": 41500,
-      "lastRun": {
-        "repo": "devpilot",
-        "id": 52042756132,
-        "name": "github_actions in /. - Update #1826224510",
-        "workflow": "dynamic/dependabot/dependabot-updates",
-        "runNumber": 9,
-        "event": "dynamic",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "dev",
-        "sha": "335b4c5",
-        "createdAt": "2026-12-27T02:12:22Z",
-        "startedAt": "2026-12-27T02:12:22Z",
-        "updatedAt": "2026-12-27T02:13:01Z",
-        "durationMs": 39000,
-        "url": "https://github.com/dileepadev/devpilot/actions/runs/52042756132"
-      },
-      "workflows": [
-        "dynamic/dependabot/dependabot-updates",
-        "codeql.yml",
-        "tests.yml"
       ]
     },
     {
@@ -5688,15 +5714,6 @@
       "workflows": []
     },
     {
-      "repo": "foreman",
-      "url": "https://github.com/dileepadev/foreman",
-      "runs": 0,
-      "successRate": null,
-      "medianDurationMs": null,
-      "lastRun": null,
-      "workflows": []
-    },
-    {
       "repo": "ggez",
       "url": "https://github.com/dileepadev/ggez",
       "runs": 0,
@@ -5905,7 +5922,7 @@
       "status": null,
       "buildType": null,
       "lastDeployedAt": null,
-      "pushedAt": "2026-12-27T10:39:43Z"
+      "pushedAt": "2026-12-27T18:07:23Z"
     },
     {
       "repo": "dileepadev.github.io",
@@ -5915,8 +5932,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-27T06:16:04Z",
-      "pushedAt": "2026-12-27T06:15:17Z"
+      "lastDeployedAt": "2026-12-27T12:13:26Z",
+      "pushedAt": "2026-12-27T12:12:57Z"
     },
     {
       "repo": "mender",
@@ -6782,335 +6799,758 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-27T12:12:46Z",
+      "at": "2026-12-27T18:10:25Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52106701781"
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52150241936"
     },
     {
       "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T12:09:53Z",
-      "title": "CI",
-      "detail": "dependabot/uv/openai-3.76.1",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:08:56Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "in_progress",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52150057606"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:08:48Z",
+      "title": "ci",
+      "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52105298480"
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52149876294"
     },
     {
       "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T12:02:35Z",
-      "title": "CI",
-      "detail": "dependabot/uv/anthropic-2.25.0",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:08:33Z",
+      "title": "codeql",
+      "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104516377"
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52149876382"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:07:39Z",
+      "title": "security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52149876307"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:07:04Z",
+      "title": "ci",
+      "detail": "eval/31-final-test",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52149671490"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:06:37Z",
+      "title": "codeql",
+      "detail": "eval/31-final-test",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52149671431"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:06:10Z",
+      "title": "security",
+      "detail": "eval/31-final-test",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52149671419"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T18:05:56Z",
+      "title": "evals",
+      "detail": "eval/31-final-test",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52149671548"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:52:12Z",
+      "title": "ci",
+      "detail": "dependabot/uv/python-81c437523e",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147690170"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:51:13Z",
+      "title": "ci",
+      "detail": "dependabot/docker_compose/services-fc43674075",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147483327"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:49:29Z",
+      "title": "ci",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147369713"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:49:28Z",
+      "title": "uv in / for pydantic, pydantic-settings, httpx, typer, pytest, pytest-asyncio, hypothesis, ruff, mypy, import-linter, pre-commit, fastapi, neo4j, openai, ollama, numpy, pdfplumber, pgvector - Update #1827072460",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147377788"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:49:23Z",
+      "title": "eval",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146664578"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:47:48Z",
+      "title": "docker_compose in / for pgvector/pgvector, ollama/ollama, postgres, clickhouse/clickhouse-server, redis, chainguard/minio - Update #1827072473",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147379253"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:47:44Z",
+      "title": "uv in /. - Update #1827072448",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147375566"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:47:41Z",
+      "title": "docker_compose in /. - Update #1827072461",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147376757"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:47:41Z",
+      "title": "github_actions in /. - Update #1827072453",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147375458"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:47:31Z",
+      "title": "docker in / for python - Update #1827072472",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147378879"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:47:29Z",
+      "title": "docker in /. - Update #1827072458",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52147376893"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:46:52Z",
+      "title": "ci",
+      "detail": "dependabot/uv/google-genai-3.12.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146827992"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:46:28Z",
+      "title": "ci",
+      "detail": "dependabot/uv/pyarrow-26.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146814450"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:46:22Z",
+      "title": "ci",
+      "detail": "dependabot/uv/duckdb-2.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146837412"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:46:17Z",
+      "title": "ci",
+      "detail": "fix/dependency-updates",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146807442"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:44:46Z",
+      "title": "ci",
+      "detail": "dependabot/uv/uvicorn-standard--gte-0.58.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146792427"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:44:37Z",
+      "title": "ci",
+      "detail": "dependabot/uv/python-81c437523e",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146778851"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:42:48Z",
+      "title": "ci",
+      "detail": "dependabot/docker_compose/services-ff8cd4bdab",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146486226"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:41:15Z",
+      "title": "ci",
+      "detail": "dependabot/docker/images-5e9a996020",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146477595"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-27T17:39:20Z",
+      "title": "docker in /. - Update #1827064992",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52146389338"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:32:07Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145499407"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:31:52Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145499349"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:31:13Z",
+      "title": "codeql",
+      "detail": "fix/11-deploy-lookups",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145344748"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:30:57Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145309151"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:30:43Z",
+      "title": "tests",
+      "detail": "fix/11-deploy-lookups",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145344750"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:30:38Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145309110"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:29:48Z",
+      "title": "codeql",
+      "detail": "fix/16-commands-and-edits",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145190511"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:29:42Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145160781"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:29:27Z",
+      "title": "tests",
+      "detail": "fix/16-commands-and-edits",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145190522"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:29:10Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145160767"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:28:33Z",
+      "title": "codeql",
+      "detail": "fix/16-model-connection",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145049423"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:28:23Z",
+      "title": "tests",
+      "detail": "fix/16-model-connection",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145049421"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:28:19Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145007441"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:27:57Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145007458"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:27:13Z",
+      "title": "codeql",
+      "detail": "fix/9-secret-leaks",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52144904738"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:27:04Z",
+      "title": "tests",
+      "detail": "fix/9-secret-leaks",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52144904655"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:27:02Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52144872711"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:26:37Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52144872773"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:24:35Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52144556623"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-27T17:24:04Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52144556615"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:57:36Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52133365648"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:53:39Z",
+      "title": "codeql",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52133209109"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:53:37Z",
+      "title": "ci",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52133209160"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:52:39Z",
+      "title": "security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52133209115"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:51:43Z",
+      "title": "ci",
+      "detail": "fix/166-security-review",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52132970077"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:51:27Z",
+      "title": "codeql",
+      "detail": "fix/166-security-review",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52132970085"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:50:52Z",
+      "title": "evals",
+      "detail": "fix/166-security-review",
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52132970102"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:50:43Z",
+      "title": "security",
+      "detail": "fix/166-security-review",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52132970218"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:48:55Z",
+      "title": "Configured Graph Update: uv in /. #1826961751",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52132689288"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:44:25Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52131461483"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:38:06Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52131429860"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-27T15:37:50Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52131366468"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-27T12:01:44Z",
+      "at": "2026-12-27T14:47:02Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124481351"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:43:16Z",
       "title": "Security",
-      "detail": "dependabot/uv/openai-3.76.1",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52105298286"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T12:00:34Z",
-      "title": "uv in / for openai - Update #1826752828",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52105168170"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124481328"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-27T11:58:13Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104251553"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:55:09Z",
-      "title": "Security",
-      "detail": "dependabot/uv/anthropic-2.25.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104516427"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:53:28Z",
-      "title": "uv in / for anthropic - Update #1826749515",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104401999"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:52:39Z",
+      "at": "2026-12-27T14:43:12Z",
       "title": "Push on main",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104251252"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124480930"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-27T11:52:19Z",
+      "at": "2026-12-27T14:42:52Z",
+      "title": "Push on main",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124421958"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:42:36Z",
+      "title": "Configured Graph Update: uv in /. #1826906415",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124486020"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:42:14Z",
+      "title": "Push on main",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124357138"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:42:09Z",
+      "title": "Configured Graph Update: uv in /. #1826904637",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124426314"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:42:07Z",
       "title": "Security",
       "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104251514"
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124422115"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-27T11:52:09Z",
-      "title": "Configured Graph Update: uv in /. #1826745772",
+      "at": "2026-12-27T14:41:56Z",
+      "title": "CI",
       "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104257917"
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124422149"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-27T11:51:54Z",
-      "title": "Terraform",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104251607"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:51:35Z",
-      "title": "Evals",
-      "detail": "main",
-      "state": "in_progress",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104251548"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:51:14Z",
+      "at": "2026-12-27T14:41:52Z",
       "title": "Deploy",
       "detail": "main",
       "state": "skipped",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52104251559"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124481284"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-27T11:46:50Z",
-      "title": "Evals",
-      "detail": "feat/155-es256-tokens",
-      "state": "failure",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52098902789"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:23:54Z",
-      "title": "Evals",
+      "at": "2026-12-27T14:41:46Z",
+      "title": "Configured Graph Update: uv in /. #1826902812",
       "detail": "main",
-      "state": "failure",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52098108111"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:09:18Z",
-      "title": "CI",
-      "detail": "feat/155-es256-tokens",
       "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52098902779"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124367699"
     },
     {
       "kind": "run",
       "repo": "relay-support-agents",
-      "at": "2026-12-27T11:04:58Z",
-      "title": "PR #162",
-      "detail": "refs/pull/162/head",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52098899822"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:04:48Z",
-      "title": "Security",
-      "detail": "feat/155-es256-tokens",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52098902867"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T11:04:45Z",
-      "title": "Terraform",
-      "detail": "feat/155-es256-tokens",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52098902792"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T10:57:40Z",
+      "at": "2026-12-27T14:41:38Z",
       "title": "Security",
       "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52098108077"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:45:43Z",
-      "title": "deploy",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52096386330"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:41:00Z",
-      "title": "ci",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52096214058"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:40:54Z",
-      "title": "codeql",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52096214074"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:39:50Z",
-      "title": "security",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52096214112"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:38:43Z",
-      "title": "ci",
-      "detail": "fix/33-agent-retries",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095990753"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:38:22Z",
-      "title": "codeql",
-      "detail": "fix/33-agent-retries",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095990755"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:38:08Z",
-      "title": "evals",
-      "detail": "fix/33-agent-retries",
       "state": "cancelled",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095990865"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124358000"
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:37:42Z",
-      "title": "security",
-      "detail": "fix/33-agent-retries",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095990735"
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:41:37Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124358005"
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:37:04Z",
-      "title": "deploy",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:41:23Z",
+      "title": "Deploy",
+      "detail": "main",
+      "state": "skipped",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124422248"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T14:40:52Z",
+      "title": "Deploy",
+      "detail": "main",
+      "state": "skipped",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124357913"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T12:59:49Z",
+      "title": "CI",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095510116"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52111149013"
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:33:07Z",
-      "title": "ci",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T12:52:00Z",
+      "title": "Push on main",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095304966"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52111148471"
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:32:48Z",
-      "title": "codeql",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T12:51:36Z",
+      "title": "Security",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095304991"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52111148998"
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:31:50Z",
-      "title": "security",
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T12:51:33Z",
+      "title": "Configured Graph Update: uv in /. #1826805425",
       "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52095305074"
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52111152689"
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:29:42Z",
-      "title": "ci",
-      "detail": "eval/106-output-limit",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52094972891"
+      "repo": "relay-support-agents",
+      "at": "2026-12-27T12:50:51Z",
+      "title": "Deploy",
+      "detail": "main",
+      "state": "skipped",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52111149000"
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:29:28Z",
-      "title": "codeql",
-      "detail": "eval/106-output-limit",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-27T12:15:11Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52094972889"
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52106740054"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-27T12:13:26Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:28:49Z",
-      "title": "evals",
-      "detail": "eval/106-output-limit",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-27T12:13:03Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
       "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52094972904"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T10:28:48Z",
-      "title": "security",
-      "detail": "eval/106-output-limit",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52094972888"
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52106701781"
     },
     {
       "kind": "run",
@@ -7138,42 +7578,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52067533212"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T05:54:51Z",
-      "title": "ci",
-      "detail": "dependabot/uv/types-pyyaml-6.0.12.20261223",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52065326406"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T05:54:22Z",
-      "title": "codeql",
-      "detail": "dependabot/uv/types-pyyaml-6.0.12.20261223",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52065326367"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T05:53:54Z",
-      "title": "security",
-      "detail": "dependabot/uv/types-pyyaml-6.0.12.20261223",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52065326348"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T05:53:22Z",
-      "title": "evals",
-      "detail": "dependabot/uv/types-pyyaml-6.0.12.20261223",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52065326329"
     },
     {
       "kind": "run",
@@ -7300,24 +7704,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/mender/actions/runs/52045709752"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T02:13:11Z",
-      "title": "pip in /. - Update #1826224488",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52042756069"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T02:13:01Z",
-      "title": "github_actions in /. - Update #1826224510",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52042756132"
     },
     {
       "kind": "run",
@@ -7489,375 +7875,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51953597116"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T13:43:36Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T13:20:56Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51945930066"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T06:15:27Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51907829681"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T06:15:10Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T06:14:49Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51907789103"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T00:25:27Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51870496851"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T00:25:10Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-26T00:24:51Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51870451416"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T18:11:53Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51827153806"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T18:11:37Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T18:11:18Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51827112990"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T14:11:42Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51796372039"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T14:09:07Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T14:01:18Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51783244114"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T06:34:57Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51740433281"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T06:34:26Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T06:34:06Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51738075508"
-    },
-    {
-      "kind": "release",
-      "repo": "relay-support-agents",
-      "at": "2026-12-25T04:57:48Z",
-      "title": "v0.5.0",
-      "detail": "v0.5.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/relay-support-agents/releases/tag/v0.5.0"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T00:25:39Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/51693614761"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-25T00:25:22Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "release",
-      "repo": "verity-rag",
-      "at": "2026-12-23T14:33:36Z",
-      "title": "v0.5.0",
-      "detail": "v0.5.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/verity-rag/releases/tag/v0.5.0"
-    },
-    {
-      "kind": "run",
-      "repo": "mender",
-      "at": "2026-12-22T21:51:22Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/mender/actions/runs/34049196238"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-21T21:44:16Z",
-      "title": "CI",
-      "detail": "feat/complete-curriculum",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34677222829"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-21T21:44:13Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34677222840"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-21T21:42:26Z",
-      "title": "CI",
-      "detail": "feat/complete-curriculum",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34676395920"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-21T21:42:22Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34676393398"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-21T21:41:13Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34675807113"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-21T21:40:59Z",
-      "title": "CI",
-      "detail": "feat/complete-curriculum",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34675686114"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-21T21:40:53Z",
-      "title": "CI",
-      "detail": "feat/complete-curriculum",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34675667463"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai",
-      "at": "2026-12-21T04:47:11Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai/actions/runs/33979644423"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai",
-      "at": "2026-12-21T04:43:08Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai/actions/runs/33977899148"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-21T04:23:48Z",
-      "title": "codeql",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/50727688919"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T23:51:47Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34371913173"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T23:50:25Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34371529979"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T23:50:24Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34371535857"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T23:47:39Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34370781559"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T23:47:27Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34370775823"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T23:42:58Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34370136442"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T23:42:56Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34370130504"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T22:57:43Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34366648256"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-python-ai",
-      "at": "2026-12-20T22:53:21Z",
-      "title": "CI",
-      "detail": "feat/interactive-learning-platform",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34365278212"
     }
   ]
 }
