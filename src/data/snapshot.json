@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-28T06:23:29.710Z",
+    "fetchedAt": "2026-12-28T12:14:00.839Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 6838,
+    "durationMs": 6879,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4912,
-      "resetAt": "2026-12-28T07:19:46.000Z"
+      "remaining": 4907,
+      "resetAt": "2026-12-28T12:18:01.000Z"
     }
   },
   "profile": {
@@ -30,12 +30,12 @@
   "contributions": {
     "from": "2025-12-27T18:30:00Z",
     "to": "2026-12-28T18:29:59Z",
-    "totalCommits": 2803,
-    "totalPullRequests": 308,
+    "totalCommits": 2815,
+    "totalPullRequests": 309,
     "totalIssues": 268,
     "totalRepositories": 48,
     "privateContributions": 224,
-    "calendarTotal": 3724,
+    "calendarTotal": 3737,
     "weeks": [
       [
         {
@@ -1969,7 +1969,7 @@
         },
         {
           "date": "2026-12-28",
-          "count": 57,
+          "count": 70,
           "weekday": 1
         }
       ]
@@ -1983,7 +1983,7 @@
     "stars": 2,
     "languages": 25,
     "releases": 59,
-    "workflowRuns": 319,
+    "workflowRuns": 320,
     "deployments": 111,
     "liveSites": 37,
     "reposWithCi": 23
@@ -1991,38 +1991,38 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 5732626,
-      "repos": 21,
-      "share": 39.4
+      "bytes": 5855657,
+      "repos": 22,
+      "share": 39.8
     },
     {
       "name": "TypeScript",
-      "bytes": 2816539,
-      "repos": 16,
-      "share": 19.4
+      "bytes": 2867869,
+      "repos": 17,
+      "share": 19.5
     },
     {
       "name": "MDX",
       "bytes": 1214484,
       "repos": 2,
-      "share": 8.4
+      "share": 8.2
     },
     {
       "name": "Dart",
       "bytes": 1032446,
       "repos": 10,
-      "share": 7.1
+      "share": 7
     },
     {
       "name": "Java",
       "bytes": 905206,
       "repos": 5,
-      "share": 6.2
+      "share": 6.1
     },
     {
       "name": "JavaScript",
-      "bytes": 703116,
-      "repos": 25,
+      "bytes": 703497,
+      "repos": 26,
       "share": 4.8
     },
     {
@@ -2033,8 +2033,8 @@
     },
     {
       "name": "CSS",
-      "bytes": 463196,
-      "repos": 23,
+      "bytes": 464888,
+      "repos": 24,
       "share": 3.2
     },
     {
@@ -2075,14 +2075,14 @@
     },
     {
       "name": "Makefile",
-      "bytes": 19928,
+      "bytes": 19950,
       "repos": 5,
       "share": 0.1
     },
     {
       "name": "Shell",
-      "bytes": 17278,
-      "repos": 5,
+      "bytes": 19132,
+      "repos": 6,
       "share": 0.1
     },
     {
@@ -2105,8 +2105,8 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 4934,
-      "repos": 3,
+      "bytes": 6881,
+      "repos": 4,
       "share": 0
     },
     {
@@ -2142,337 +2142,6 @@
   ],
   "repos": [
     {
-      "name": "context-reader",
-      "description": "A full-stack app where users upload documents and have a natural language conversation with them.",
-      "url": "https://github.com/dileepadev/context-reader",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 32,
-      "size": 579,
-      "primaryLanguage": null,
-      "languages": [],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-03-24T17:44:33Z",
-      "pushedAt": "2026-12-28T06:21:58Z",
-      "updatedAt": "2026-03-30T17:14:44Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "foreman",
-      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
-      "url": "https://github.com/dileepadev/foreman",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 7,
-      "size": 2613,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 1484078
-        },
-        {
-          "name": "Shell",
-          "bytes": 5040
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1730
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-09-12T11:11:27Z",
-      "pushedAt": "2026-12-28T06:21:43Z",
-      "updatedAt": "2026-09-13T07:57:02Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "devpilot",
-      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
-      "url": "https://github.com/dileepadev/devpilot",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 9,
-      "size": 298,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 230297
-        }
-      ],
-      "topics": [
-        "ai-agent",
-        "cli",
-        "code-review",
-        "coding-agent",
-        "developer-tools",
-        "devops",
-        "github-actions",
-        "llm",
-        "python",
-        "supabase",
-        "terminal",
-        "vercel"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-12-13T07:51:27Z",
-      "pushedAt": "2026-12-28T06:19:02Z",
-      "updatedAt": "2026-12-13T15:23:18Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "verity-rag",
-      "description": "Evaluation-driven RAG over messy real-world PDFs: hybrid search (keyword + vectors), reranking, page-level citations, calibrated abstention, LLM-as-judge evals gated in CI, OpenTelemetry tracing. Python · FastAPI · PostgreSQL/pgvector · Next.js",
-      "url": "https://github.com/dileepadev/verity-rag",
-      "homepage": "https://verity-rag-web.vercel.app",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 8,
-      "size": 7601,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 611955
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 102219
-        },
-        {
-          "name": "CSS",
-          "bytes": 9198
-        },
-        {
-          "name": "Shell",
-          "bytes": 5143
-        },
-        {
-          "name": "Makefile",
-          "bytes": 4629
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1209
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 465
-        },
-        {
-          "name": "Mako",
-          "bytes": 415
-        }
-      ],
-      "topics": [
-        "ai-engineering",
-        "docling",
-        "evals",
-        "fastapi",
-        "generative-ai",
-        "hybrid-search",
-        "langfuse",
-        "llm",
-        "llm-evaluation",
-        "nextjs",
-        "opentelemetry",
-        "pgvector",
-        "python",
-        "rag",
-        "reranking",
-        "retrieval-augmented-generation",
-        "typescript"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-11-07T10:36:19Z",
-      "pushedAt": "2026-12-28T06:10:12Z",
-      "updatedAt": "2026-12-24T17:29:23Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "mender",
-      "description": "CI that fixes itself, and proves the fix",
-      "url": "https://github.com/dileepadev/mender",
-      "homepage": "https://dileepadev.github.io/mender/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 3,
-      "size": 573,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 590561
-        }
-      ],
-      "topics": [
-        "ai-agents",
-        "automated-program-repair",
-        "continuous-integration",
-        "developer-tools",
-        "devops",
-        "docker",
-        "github-actions",
-        "github-app",
-        "llm",
-        "python",
-        "sandbox",
-        "self-healing",
-        "testing"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-08-18T16:48:43Z",
-      "pushedAt": "2026-12-28T05:45:14Z",
-      "updatedAt": "2026-12-27T03:48:10Z",
-      "hasPages": true,
-      "pages": {
-        "status": "built",
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/mender/",
-        "buildType": "legacy",
-        "httpsEnforced": true,
-        "sourceBranch": "gh-pages"
-      }
-    },
-    {
-      "name": "gauntlet",
-      "description": "Prove whether your agent setup can actually be exploited",
-      "url": "https://github.com/dileepadev/gauntlet",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 3,
-      "size": 344,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 431838
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-08-18T16:46:58Z",
-      "pushedAt": "2026-12-28T05:38:25Z",
-      "updatedAt": "2026-08-23T12:44:45Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "ai-snippets",
-      "description": "Official code snippets for AI model APIs, agent SDKs, and frameworks, covering LLMs, SLMs, vision, speech, embeddings, image generation, and more.",
-      "url": "https://github.com/dileepadev/ai-snippets",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 8,
-      "size": 171,
-      "primaryLanguage": null,
-      "languages": [],
-      "topics": [],
-      "license": "NOASSERTION",
-      "defaultBranch": "main",
-      "createdAt": "2026-09-21T05:55:19Z",
-      "pushedAt": "2026-12-28T05:26:21Z",
-      "updatedAt": "2026-09-29T16:06:46Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "dileepadev.github.io",
-      "description": "GitHub Pages site for updates.",
-      "url": "https://github.com/dileepadev/dileepadev.github.io",
-      "homepage": "https://dileepadev.github.io/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 36481,
-      "primaryLanguage": "Astro",
-      "languages": [
-        {
-          "name": "Astro",
-          "bytes": 92852
-        },
-        {
-          "name": "CSS",
-          "bytes": 59088
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 24708
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 9521
-        }
-      ],
-      "topics": [
-        "dileepadev"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-28T00:27:35Z",
-      "updatedAt": "2026-11-12T13:15:56Z",
-      "hasPages": true,
-      "pages": {
-        "status": "built",
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "main"
-      }
-    },
-    {
       "name": "relay-support-agents",
       "description": "Multi-agent AI customer-support system that takes real actions safely: router, support, actions and escalation agents with separated privileges and typed handoffs, an MCP tool server with per-agent scopes, LangGraph orchestration, human-in-the-loop approvals, a deterministic policy engine, τ-bench-style simulated-user evals and red-teaming",
       "url": "https://github.com/dileepadev/relay-support-agents",
@@ -2484,7 +2153,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 4,
-      "size": 6127,
+      "size": 6130,
       "primaryLanguage": "Python",
       "languages": [
         {
@@ -2548,8 +2217,364 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-11-08T16:05:05Z",
-      "pushedAt": "2026-12-27T14:41:51Z",
+      "pushedAt": "2026-12-28T08:50:05Z",
       "updatedAt": "2026-12-26T13:56:22Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "context-reader",
+      "description": "A full-stack app where users upload documents and have a natural language conversation with them.",
+      "url": "https://github.com/dileepadev/context-reader",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 8,
+      "size": 724,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 120848
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 51330
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1947
+        },
+        {
+          "name": "Shell",
+          "bytes": 1854
+        },
+        {
+          "name": "CSS",
+          "bytes": 1692
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 381
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-03-24T17:44:33Z",
+      "pushedAt": "2026-12-28T07:08:09Z",
+      "updatedAt": "2026-12-28T06:28:12Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "foreman",
+      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
+      "url": "https://github.com/dileepadev/foreman",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 3,
+      "size": 1889,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1484693
+        },
+        {
+          "name": "Shell",
+          "bytes": 5040
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1730
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-12T11:11:27Z",
+      "pushedAt": "2026-12-28T06:38:00Z",
+      "updatedAt": "2026-09-13T07:57:02Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "devpilot",
+      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
+      "url": "https://github.com/dileepadev/devpilot",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 8,
+      "size": 379,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 230297
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "cli",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "devops",
+        "github-actions",
+        "llm",
+        "python",
+        "supabase",
+        "terminal",
+        "vercel"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-12-13T07:51:27Z",
+      "pushedAt": "2026-12-28T06:36:25Z",
+      "updatedAt": "2026-12-13T15:23:18Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "dileepadev.github.io",
+      "description": "GitHub Pages site for updates.",
+      "url": "https://github.com/dileepadev/dileepadev.github.io",
+      "homepage": "https://dileepadev.github.io/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 36486,
+      "primaryLanguage": "Astro",
+      "languages": [
+        {
+          "name": "Astro",
+          "bytes": 92852
+        },
+        {
+          "name": "CSS",
+          "bytes": 59088
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 24708
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 9521
+        }
+      ],
+      "topics": [
+        "dileepadev"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2025-12-24T15:24:10Z",
+      "pushedAt": "2026-12-28T06:23:30Z",
+      "updatedAt": "2026-11-12T13:15:56Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
+    },
+    {
+      "name": "verity-rag",
+      "description": "Evaluation-driven RAG over messy real-world PDFs: hybrid search (keyword + vectors), reranking, page-level citations, calibrated abstention, LLM-as-judge evals gated in CI, OpenTelemetry tracing. Python · FastAPI · PostgreSQL/pgvector · Next.js",
+      "url": "https://github.com/dileepadev/verity-rag",
+      "homepage": "https://verity-rag-web.vercel.app",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 8,
+      "size": 7601,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 613523
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 102219
+        },
+        {
+          "name": "CSS",
+          "bytes": 9198
+        },
+        {
+          "name": "Shell",
+          "bytes": 5143
+        },
+        {
+          "name": "Makefile",
+          "bytes": 4651
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1209
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 465
+        },
+        {
+          "name": "Mako",
+          "bytes": 415
+        }
+      ],
+      "topics": [
+        "ai-engineering",
+        "docling",
+        "evals",
+        "fastapi",
+        "generative-ai",
+        "hybrid-search",
+        "langfuse",
+        "llm",
+        "llm-evaluation",
+        "nextjs",
+        "opentelemetry",
+        "pgvector",
+        "python",
+        "rag",
+        "reranking",
+        "retrieval-augmented-generation",
+        "typescript"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-11-07T10:36:19Z",
+      "pushedAt": "2026-12-28T06:10:12Z",
+      "updatedAt": "2026-12-24T17:29:23Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "mender",
+      "description": "CI that fixes itself, and proves the fix",
+      "url": "https://github.com/dileepadev/mender",
+      "homepage": "https://dileepadev.github.io/mender/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 3,
+      "size": 663,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 590561
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "automated-program-repair",
+        "continuous-integration",
+        "developer-tools",
+        "devops",
+        "docker",
+        "github-actions",
+        "github-app",
+        "llm",
+        "python",
+        "sandbox",
+        "self-healing",
+        "testing"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-08-18T16:48:43Z",
+      "pushedAt": "2026-12-28T05:45:14Z",
+      "updatedAt": "2026-12-27T03:48:10Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/mender/",
+        "buildType": "legacy",
+        "httpsEnforced": true,
+        "sourceBranch": "gh-pages"
+      }
+    },
+    {
+      "name": "gauntlet",
+      "description": "Prove whether your agent setup can actually be exploited",
+      "url": "https://github.com/dileepadev/gauntlet",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 3,
+      "size": 743,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 431838
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-08-18T16:46:58Z",
+      "pushedAt": "2026-12-28T05:38:25Z",
+      "updatedAt": "2026-08-23T12:44:45Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "ai-snippets",
+      "description": "Official code snippets for AI model APIs, agent SDKs, and frameworks, covering LLMs, SLMs, vision, speech, embeddings, image generation, and more.",
+      "url": "https://github.com/dileepadev/ai-snippets",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 8,
+      "size": 236,
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "license": "NOASSERTION",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-21T05:55:19Z",
+      "pushedAt": "2026-12-28T05:26:21Z",
+      "updatedAt": "2026-09-29T16:06:46Z",
       "hasPages": false,
       "pages": null
     },
@@ -4943,23 +4968,23 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 39500,
+      "medianDurationMs": 40500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 52238933528,
+        "id": 52292579523,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 457,
+        "runNumber": 458,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "976f415",
-        "createdAt": "2026-12-28T06:23:11Z",
-        "startedAt": "2026-12-28T06:23:11Z",
-        "updatedAt": "2026-12-28T06:23:20Z",
-        "durationMs": 9000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52238933528"
+        "sha": "7e1d87a",
+        "createdAt": "2026-12-28T12:13:44Z",
+        "startedAt": "2026-12-28T12:13:44Z",
+        "updatedAt": "2026-12-28T12:13:51Z",
+        "durationMs": 7000,
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52292579523"
       },
       "workflows": [
         "refresh-data.yml",
@@ -4967,61 +4992,89 @@
       ]
     },
     {
+      "repo": "context-reader",
+      "url": "https://github.com/dileepadev/context-reader",
+      "runs": 20,
+      "successRate": 95,
+      "medianDurationMs": 102500,
+      "lastRun": {
+        "repo": "context-reader",
+        "id": 52250129218,
+        "name": "pip in /backend - Update #1829229312",
+        "workflow": "dynamic/dependabot/dependabot-updates",
+        "runNumber": 13,
+        "event": "dynamic",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "4f44e29",
+        "createdAt": "2026-12-28T07:42:43Z",
+        "startedAt": "2026-12-28T07:42:43Z",
+        "updatedAt": "2026-12-28T07:44:00Z",
+        "durationMs": 77000,
+        "url": "https://github.com/dileepadev/context-reader/actions/runs/52250129218"
+      },
+      "workflows": [
+        "dynamic/dependabot/dependabot-updates",
+        "ci.yml"
+      ]
+    },
+    {
       "repo": "foreman",
       "url": "https://github.com/dileepadev/foreman",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 0,
+      "medianDurationMs": 863000,
       "lastRun": {
         "repo": "foreman",
-        "id": 52238797053,
-        "name": "uv in / for duckdb - Update #1828842600",
-        "workflow": "dynamic/dependabot/dependabot-updates",
-        "runNumber": 26,
-        "event": "dynamic",
-        "status": "queued",
-        "conclusion": null,
-        "branch": "main",
-        "sha": "3a04a22",
-        "createdAt": "2026-12-28T06:22:11Z",
-        "startedAt": "2026-12-28T06:22:11Z",
-        "updatedAt": "2026-12-28T06:22:11Z",
-        "durationMs": 0,
-        "url": "https://github.com/dileepadev/foreman/actions/runs/52238797053"
+        "id": 52240499085,
+        "name": "ci",
+        "workflow": "ci.yml",
+        "runNumber": 25,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "dependabot/docker_compose/services-134cef40ce",
+        "sha": "8bf1e1f",
+        "createdAt": "2026-12-28T06:34:28Z",
+        "startedAt": "2026-12-28T06:34:28Z",
+        "updatedAt": "2026-12-28T06:43:47Z",
+        "durationMs": 559000,
+        "url": "https://github.com/dileepadev/foreman/actions/runs/52240499085"
       },
       "workflows": [
+        "ci.yml",
         "dynamic/dependabot/dependabot-updates",
         "release.yml",
-        "ci.yml",
         "eval.yml"
       ]
     },
     {
-      "repo": "context-reader",
-      "url": "https://github.com/dileepadev/context-reader",
-      "runs": 19,
-      "successRate": 88,
-      "medianDurationMs": 7542000,
+      "repo": "devpilot",
+      "url": "https://github.com/dileepadev/devpilot",
+      "runs": 20,
+      "successRate": 100,
+      "medianDurationMs": 511500,
       "lastRun": {
-        "repo": "context-reader",
-        "id": 52238782243,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 18,
+        "repo": "devpilot",
+        "id": 52240787143,
+        "name": "tests",
+        "workflow": "tests.yml",
+        "runNumber": 51,
         "event": "pull_request",
-        "status": "queued",
-        "conclusion": null,
-        "branch": "chore/4-backend-scaffold",
-        "sha": "72171fd",
-        "createdAt": "2026-12-28T06:22:04Z",
-        "startedAt": "2026-12-28T06:22:04Z",
-        "updatedAt": "2026-12-28T06:22:04Z",
-        "durationMs": 0,
-        "url": "https://github.com/dileepadev/context-reader/actions/runs/52238782243"
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "chore/5-release-v0.1.0",
+        "sha": "d34020c",
+        "createdAt": "2026-12-28T06:36:31Z",
+        "startedAt": "2026-12-28T06:36:31Z",
+        "updatedAt": "2026-12-28T06:40:06Z",
+        "durationMs": 215000,
+        "url": "https://github.com/dileepadev/devpilot/actions/runs/52240787143"
       },
       "workflows": [
-        "ci.yml",
-        "dynamic/dependabot/dependabot-updates"
+        "tests.yml",
+        "codeql.yml"
       ]
     },
     {
@@ -5029,7 +5082,7 @@
       "url": "https://github.com/dileepadev/verity-rag",
       "runs": 20,
       "successRate": 95,
-      "medianDurationMs": 269000,
+      "medianDurationMs": 293000,
       "lastRun": {
         "repo": "verity-rag",
         "id": 52238327610,
@@ -5037,14 +5090,14 @@
         "workflow": "deploy.yml",
         "runNumber": 32,
         "event": "workflow_run",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "branch": "main",
         "sha": "195bdcd",
         "createdAt": "2026-12-28T06:18:39Z",
         "startedAt": "2026-12-28T06:18:39Z",
-        "updatedAt": "2026-12-28T06:20:01Z",
-        "durationMs": 82000,
+        "updatedAt": "2026-12-28T06:24:03Z",
+        "durationMs": 324000,
         "url": "https://github.com/dileepadev/verity-rag/actions/runs/52238327610"
       },
       "workflows": [
@@ -5053,34 +5106,6 @@
         "security.yml",
         "codeql.yml",
         "evals.yml"
-      ]
-    },
-    {
-      "repo": "devpilot",
-      "url": "https://github.com/dileepadev/devpilot",
-      "runs": 20,
-      "successRate": 100,
-      "medianDurationMs": 52500,
-      "lastRun": {
-        "repo": "devpilot",
-        "id": 52238381855,
-        "name": "tests",
-        "workflow": "tests.yml",
-        "runNumber": 47,
-        "event": "pull_request",
-        "status": "queued",
-        "conclusion": null,
-        "branch": "fix/18-live-test-findings",
-        "sha": "df2c443",
-        "createdAt": "2026-12-28T06:19:05Z",
-        "startedAt": "2026-12-28T06:19:05Z",
-        "updatedAt": "2026-12-28T06:19:05Z",
-        "durationMs": 0,
-        "url": "https://github.com/dileepadev/devpilot/actions/runs/52238381855"
-      },
-      "workflows": [
-        "tests.yml",
-        "codeql.yml"
       ]
     },
     {
@@ -5114,8 +5139,8 @@
       "repo": "relay-support-agents",
       "url": "https://github.com/dileepadev/relay-support-agents",
       "runs": 20,
-      "successRate": 58,
-      "medianDurationMs": 46500,
+      "successRate": 55,
+      "medianDurationMs": 48500,
       "lastRun": {
         "repo": "relay-support-agents",
         "id": 52229744122,
@@ -5947,6 +5972,17 @@
   ],
   "live": [
     {
+      "repo": "dileepadev.github.io",
+      "url": "https://dileepadev.github.io/",
+      "homepage": "https://dileepadev.github.io/",
+      "hasPages": true,
+      "cname": null,
+      "status": "built",
+      "buildType": "workflow",
+      "lastDeployedAt": "2026-12-28T06:26:31Z",
+      "pushedAt": "2026-12-28T06:23:30Z"
+    },
+    {
       "repo": "verity-rag",
       "url": "https://verity-rag-web.vercel.app",
       "homepage": "https://verity-rag-web.vercel.app",
@@ -5967,17 +6003,6 @@
       "buildType": "legacy",
       "lastDeployedAt": "2026-12-27T03:48:22Z",
       "pushedAt": "2026-12-28T05:45:14Z"
-    },
-    {
-      "repo": "dileepadev.github.io",
-      "url": "https://dileepadev.github.io/",
-      "homepage": "https://dileepadev.github.io/",
-      "hasPages": true,
-      "cname": null,
-      "status": "built",
-      "buildType": "workflow",
-      "lastDeployedAt": "2026-12-28T00:28:20Z",
-      "pushedAt": "2026-12-28T00:27:35Z"
     },
     {
       "repo": "mender-experiment",
@@ -6832,10 +6857,487 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-28T06:23:20Z",
+      "at": "2026-12-28T12:13:51Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52292579523"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2026-12-28T08:50:09Z",
+      "title": "Scheduled evals",
+      "detail": "main",
+      "state": "cancelled",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52214616264"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:44:00Z",
+      "title": "pip in /backend - Update #1829229312",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52250129218"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:43:36Z",
+      "title": "github_actions in /. - Update #1829229304",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52250129155"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:10:54Z",
+      "title": "CI",
+      "detail": "chore/19-release-v0-1-0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52245202208"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:09:32Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52245082920"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:08:51Z",
+      "title": "CI",
+      "detail": "dependabot/npm_and_yarn/frontend/types/node-26.6.12",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52245017300"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:07:01Z",
+      "title": "CI",
+      "detail": "docs/18-release-docs",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244647210"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:06:51Z",
+      "title": "npm_and_yarn in /frontend for @types/node - Update #1829058072",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244788503"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:06:26Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244605262"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:05:05Z",
+      "title": "CI",
+      "detail": "dependabot/docker/frontend/node-26-alpine",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244380200"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:04:37Z",
+      "title": "CI",
+      "detail": "dependabot/docker/backend/python-3.15-slim",
+      "state": "failure",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244372210"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:03:36Z",
+      "title": "CI",
+      "detail": "test/17-browser-tests",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244171390"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:02:21Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244123008"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:02:19Z",
+      "title": "docker in /backend, /frontend - Update #1829038071",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244133400"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:02:17Z",
+      "title": "npm_and_yarn in /frontend - Update #1829038048",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244133456"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:02:02Z",
+      "title": "pip in /backend - Update #1829038027",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244132124"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:01:16Z",
+      "title": "github_actions in /. - Update #1829038008",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244131512"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T07:00:12Z",
+      "title": "CI",
+      "detail": "feat/16-docker-compose",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52243820101"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T06:59:17Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52243776628"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T06:58:07Z",
+      "title": "CI",
+      "detail": "dependabot/npm_and_yarn/frontend/types/node-26.6.12",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52243562818"
+    },
+    {
+      "kind": "run",
+      "repo": "context-reader",
+      "at": "2026-12-28T06:57:21Z",
+      "title": "CI",
+      "detail": "feat/14-chat-interface",
+      "state": "success",
+      "url": "https://github.com/dileepadev/context-reader/actions/runs/52243353465"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:44:01Z",
+      "title": "ci",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238735840"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:43:56Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240648464"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:43:47Z",
+      "title": "ci",
+      "detail": "dependabot/docker_compose/services-134cef40ce",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52240499085"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:41:20Z",
+      "title": "release",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238773638"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:40:06Z",
+      "title": "tests",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240787143"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:38:57Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240648541"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:38:40Z",
+      "title": "codeql",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240787122"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:38:00Z",
+      "title": "uv in / for duckdb - Update #1828842600",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238797053"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:37:15Z",
+      "title": "uv in / for pyarrow - Update #1828842465",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238791949"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:36:35Z",
+      "title": "uv in / for google-genai - Update #1828842417",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238790511"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:36:10Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239738178"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:35:45Z",
+      "title": "uv in / for uvicorn[standard] - Update #1828842241",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238785814"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:35:25Z",
+      "title": "ci",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238616666"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:35:21Z",
+      "title": "docker_compose in / for ollama/ollama, clickhouse/clickhouse-server, chainguard/minio - Update #1828838130",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238626054"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:35:11Z",
+      "title": "uv in / for pydantic, pydantic-settings, httpx, typer, pytest, pytest-asyncio, hypothesis, ruff, mypy, import-linter, pre-commit, fastapi, neo4j, openai, ollama, numpy, pdfplumber, pgvector - Update #1828838082",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238625077"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:35:01Z",
+      "title": "codeql",
+      "detail": "fix/18-current-deploy-apis",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239803454"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:34:24Z",
+      "title": "docker_compose in /. - Update #1828838068",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238624306"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:34:10Z",
+      "title": "tests",
+      "detail": "fix/18-current-deploy-apis",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239803467"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:32:35Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239738312"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:30:16Z",
+      "title": "uv in /. - Update #1828838010",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238623295"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:28:35Z",
+      "title": "tests",
+      "detail": "fix/18-live-test-findings",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238381855"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:28:30Z",
+      "title": "docker in /. - Update #1828838047",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238623153"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:28:09Z",
+      "title": "codeql",
+      "detail": "fix/18-live-test-findings",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238381839"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:28:00Z",
+      "title": "ci",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52234356847"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-28T06:27:56Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52238979445"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:27:42Z",
+      "title": "tests",
+      "detail": "fix/18-current-deploy-apis",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238379331"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:27:34Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238263205"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-28T06:26:54Z",
+      "title": "codeql",
+      "detail": "fix/18-current-deploy-apis",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238379373"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-28T06:26:31Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-28T06:24:29Z",
+      "title": "github_actions in /. - Update #1828838037",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52238623226"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2026-12-28T06:24:03Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52238327610"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-28T06:23:35Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52238933528"
     },
     {
@@ -6849,174 +7351,12 @@
     },
     {
       "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:22:19Z",
-      "title": "github_actions in /. - Update #1828834146",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52238428099"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:22:11Z",
-      "title": "uv in / for duckdb - Update #1828842600",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238797053"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:22:09Z",
-      "title": "uv in / for pyarrow - Update #1828842465",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238791949"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:22:08Z",
-      "title": "uv in / for google-genai - Update #1828842417",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238790511"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:22:06Z",
-      "title": "uv in / for uvicorn[standard] - Update #1828842241",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238785814"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:22:04Z",
-      "title": "CI",
-      "detail": "chore/4-backend-scaffold",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52238782243"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:22:01Z",
-      "title": "release",
-      "detail": "chore/release-v0.1.0",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238773638"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:21:44Z",
-      "title": "ci",
-      "detail": "main",
-      "state": "pending",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238735840"
-    },
-    {
-      "kind": "run",
       "repo": "foreman",
       "at": "2026-12-28T06:21:04Z",
       "title": "ci",
       "detail": "chore/release-ready",
       "state": "success",
       "url": "https://github.com/dileepadev/foreman/actions/runs/52234344866"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:20:53Z",
-      "title": "docker_compose in / for ollama/ollama, clickhouse/clickhouse-server, chainguard/minio - Update #1828838130",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238626054"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:20:52Z",
-      "title": "uv in / for pydantic, pydantic-settings, httpx, typer, pytest, pytest-asyncio, hypothesis, ruff, mypy, import-linter, pre-commit, fastapi, neo4j, openai, ollama, numpy, pdfplumber, pgvector - Update #1828838082",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238625077"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:20:52Z",
-      "title": "docker_compose in /. - Update #1828838068",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238624306"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:20:52Z",
-      "title": "uv in /. - Update #1828838010",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238623295"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:20:52Z",
-      "title": "github_actions in /. - Update #1828838037",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238623226"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:20:52Z",
-      "title": "docker in /. - Update #1828838047",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238623153"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:20:48Z",
-      "title": "CI",
-      "detail": "chore/19-release-v0-1-0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52231799957"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:20:48Z",
-      "title": "ci",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238616666"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-28T06:20:01Z",
-      "title": "deploy",
-      "detail": "main",
-      "state": "in_progress",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52238327610"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:19:22Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52238420889"
     },
     {
       "kind": "run",
@@ -7029,75 +7369,12 @@
     },
     {
       "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:19:05Z",
-      "title": "tests",
-      "detail": "fix/18-live-test-findings",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238381855"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:19:05Z",
-      "title": "codeql",
-      "detail": "fix/18-live-test-findings",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238381839"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:19:04Z",
-      "title": "codeql",
-      "detail": "fix/18-current-deploy-apis",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238379373"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:19:04Z",
-      "title": "tests",
-      "detail": "fix/18-current-deploy-apis",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238379331"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:18:44Z",
-      "title": "CI",
-      "detail": "feat/7-retrieval",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52218424260"
-    },
-    {
-      "kind": "run",
       "repo": "verity-rag",
       "at": "2026-12-28T06:18:37Z",
       "title": "ci",
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/52237140160"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:18:25Z",
-      "title": "CI",
-      "detail": "test/17-browser-tests",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52223164138"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:18:10Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238263205"
     },
     {
       "kind": "run",
@@ -7110,39 +7387,12 @@
     },
     {
       "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:17:10Z",
-      "title": "CI",
-      "detail": "chore/4-backend-scaffold",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52217020419"
-    },
-    {
-      "kind": "run",
       "repo": "devpilot",
       "at": "2026-12-28T06:16:51Z",
       "title": "tests",
       "detail": "fix/18-live-test-findings",
       "state": "success",
       "url": "https://github.com/dileepadev/devpilot/actions/runs/52234400072"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:16:35Z",
-      "title": "CI",
-      "detail": "feat/16-docker-compose",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52222696273"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:16:20Z",
-      "title": "CI",
-      "detail": "docs/18-release-docs",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52224135429"
     },
     {
       "kind": "run",
@@ -7161,15 +7411,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/52237140082"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:12:50Z",
-      "title": "CI",
-      "detail": "feat/13-web-scaffold",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52220232322"
     },
     {
       "kind": "run",
@@ -7206,24 +7447,6 @@
       "detail": "test/166-new-injection-attacks",
       "state": "cancelled",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/52237079207"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:09:05Z",
-      "title": "CI",
-      "detail": "feat/9-prompt-injection",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52218810635"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:08:36Z",
-      "title": "CI",
-      "detail": "feat/5-model-client",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52217623532"
     },
     {
       "kind": "run",
@@ -7272,15 +7495,6 @@
     },
     {
       "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:03:58Z",
-      "title": "CI",
-      "detail": "feat/14-chat-interface",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52220671855"
-    },
-    {
-      "kind": "run",
       "repo": "devpilot",
       "at": "2026-12-28T06:03:46Z",
       "title": "codeql",
@@ -7290,30 +7504,12 @@
     },
     {
       "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:03:35Z",
-      "title": "CI",
-      "detail": "feat/10-cost-and-quality",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52219003658"
-    },
-    {
-      "kind": "run",
       "repo": "verity-rag",
       "at": "2026-12-28T06:02:54Z",
       "title": "security",
       "detail": "test/166-new-injection-attacks",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/52215624543"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T06:02:40Z",
-      "title": "CI",
-      "detail": "feat/11-chat-streaming",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52219688222"
     },
     {
       "kind": "run",
@@ -7335,15 +7531,6 @@
     },
     {
       "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T05:58:28Z",
-      "title": "CI",
-      "detail": "chore/3-repo-workflow",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52216663657"
-    },
-    {
-      "kind": "run",
       "repo": "verity-rag",
       "at": "2026-12-28T05:56:14Z",
       "title": "codeql",
@@ -7362,39 +7549,12 @@
     },
     {
       "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T05:52:43Z",
-      "title": "CI",
-      "detail": "feat/6-upload-ingest",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52218191569"
-    },
-    {
-      "kind": "run",
       "repo": "verity-rag",
       "at": "2026-12-28T05:51:31Z",
       "title": "evals",
       "detail": "test/166-new-injection-attacks",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/52215624697"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T05:50:56Z",
-      "title": "codeql",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52223949792"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T05:47:54Z",
-      "title": "ci",
-      "detail": "chore/release-v0.1.0",
-      "state": "queued",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52234356847"
     },
     {
       "kind": "run",
@@ -7422,33 +7582,6 @@
       "detail": "feat/guard-and-full-corpus",
       "state": "cancelled",
       "url": "https://github.com/dileepadev/gauntlet/actions/runs/52231969169"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T04:26:21Z",
-      "title": "CI",
-      "detail": "docs/18-release-docs",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52223730638"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T03:39:12Z",
-      "title": "CI",
-      "detail": "feat/7-retrieval",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52218285310"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-28T03:09:21Z",
-      "title": "Scheduled evals",
-      "detail": "main",
-      "state": "in_progress",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52214616264"
     },
     {
       "kind": "run",
@@ -7587,15 +7720,6 @@
     },
     {
       "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-27T18:22:37Z",
-      "title": "docker in /. - Update #1827111516",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52151704637"
-    },
-    {
-      "kind": "run",
       "repo": "dileepadev.github.io",
       "at": "2026-12-27T18:11:22Z",
       "title": "Deploy to Pages",
@@ -7620,69 +7744,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52150241936"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T17:32:07Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145499407"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T17:31:52Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145499349"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T17:31:13Z",
-      "title": "codeql",
-      "detail": "fix/11-deploy-lookups",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145344748"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T17:30:57Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145309151"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T17:30:43Z",
-      "title": "tests",
-      "detail": "fix/11-deploy-lookups",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145344750"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T17:30:38Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145309110"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-27T17:29:27Z",
-      "title": "tests",
-      "detail": "fix/16-commands-and-edits",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52145190522"
     },
     {
       "kind": "run",
@@ -7872,42 +7933,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52106701781"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-27T06:16:20Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52067580447"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-27T06:16:04Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-27T06:15:21Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52067533212"
-    },
-    {
-      "kind": "run",
-      "repo": "learn-ai",
-      "at": "2026-12-27T05:20:11Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/learn-ai/actions/runs/36165835704"
     }
   ]
 }
