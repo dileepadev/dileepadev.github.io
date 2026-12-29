@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-29T06:16:25.214Z",
+    "fetchedAt": "2026-12-29T12:13:54.872Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7353,
+    "durationMs": 8109,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4920,
-      "resetAt": "2026-12-29T07:16:22.000Z"
+      "remaining": 4917,
+      "resetAt": "2026-12-29T13:06:24.000Z"
     }
   },
   "profile": {
@@ -30,12 +30,12 @@
   "contributions": {
     "from": "2025-12-27T18:30:00Z",
     "to": "2026-12-29T18:29:59Z",
-    "totalCommits": 2817,
-    "totalPullRequests": 312,
+    "totalCommits": 2828,
+    "totalPullRequests": 321,
     "totalIssues": 268,
     "totalRepositories": 48,
     "privateContributions": 224,
-    "calendarTotal": 3745,
+    "calendarTotal": 3765,
     "weeks": [
       [
         {
@@ -1969,12 +1969,12 @@
         },
         {
           "date": "2026-12-28",
-          "count": 78,
+          "count": 87,
           "weekday": 1
         },
         {
           "date": "2026-12-29",
-          "count": 0,
+          "count": 11,
           "weekday": 2
         }
       ]
@@ -1988,15 +1988,15 @@
     "stars": 2,
     "languages": 25,
     "releases": 59,
-    "workflowRuns": 320,
+    "workflowRuns": 331,
     "deployments": 111,
-    "liveSites": 37,
-    "reposWithCi": 23
+    "liveSites": 38,
+    "reposWithCi": 24
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 5855657,
+      "bytes": 5861892,
       "repos": 22,
       "share": 39.8
     },
@@ -2147,6 +2147,366 @@
   ],
   "repos": [
     {
+      "name": "gauntlet",
+      "description": "Prove whether your agent setup can actually be exploited",
+      "url": "https://github.com/dileepadev/gauntlet",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 2,
+      "size": 743,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 431838
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-08-18T16:46:58Z",
+      "pushedAt": "2026-12-29T12:11:44Z",
+      "updatedAt": "2026-08-23T12:44:45Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "learn-python-ai",
+      "description": "This repository contains code examples and exercises for learning Python.",
+      "url": "https://github.com/dileepadev/learn-python-ai",
+      "homepage": "https://dileepadev.github.io/learn-python-ai/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 2,
+      "size": 576,
+      "primaryLanguage": "MDX",
+      "languages": [
+        {
+          "name": "MDX",
+          "bytes": 1072226
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 61916
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 46845
+        },
+        {
+          "name": "Astro",
+          "bytes": 42102
+        },
+        {
+          "name": "CSS",
+          "bytes": 8071
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-01-21T17:49:40Z",
+      "pushedAt": "2026-12-29T11:31:58Z",
+      "updatedAt": "2026-09-12T06:05:20Z",
+      "hasPages": true,
+      "pages": {
+        "status": null,
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/learn-python-ai/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
+    },
+    {
+      "name": "learn-ai",
+      "description": "This repository contains a collection of concepts and resources related to Artificial Intelligence (AI).",
+      "url": "https://github.com/dileepadev/learn-ai",
+      "homepage": "https://dileepadev.github.io/learn-ai/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 1,
+      "size": 4314,
+      "primaryLanguage": "Astro",
+      "languages": [
+        {
+          "name": "Astro",
+          "bytes": 37008
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 3743
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 2371
+        },
+        {
+          "name": "CSS",
+          "bytes": 346
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-01-21T17:49:01Z",
+      "pushedAt": "2026-12-29T11:17:57Z",
+      "updatedAt": "2026-11-07T14:50:32Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/learn-ai/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "copilot/prepare-astro-project-for-deployment"
+      }
+    },
+    {
+      "name": "ai-snippets",
+      "description": "Official code snippets for AI model APIs, agent SDKs, and frameworks, covering LLMs, SLMs, vision, speech, embeddings, image generation, and more.",
+      "url": "https://github.com/dileepadev/ai-snippets",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 7,
+      "size": 236,
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "license": "NOASSERTION",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-21T05:55:19Z",
+      "pushedAt": "2026-12-29T11:16:30Z",
+      "updatedAt": "2026-09-29T16:06:46Z",
+      "hasPages": true,
+      "pages": {
+        "status": null,
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/ai-snippets/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
+    },
+    {
+      "name": "devpilot",
+      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
+      "url": "https://github.com/dileepadev/devpilot",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 7,
+      "size": 655,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 230297
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "cli",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "devops",
+        "github-actions",
+        "llm",
+        "python",
+        "supabase",
+        "terminal",
+        "vercel"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-12-13T07:51:27Z",
+      "pushedAt": "2026-12-29T11:11:24Z",
+      "updatedAt": "2026-12-13T15:23:18Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "learn-typescript",
+      "description": "This repository contains code examples and exercises for learning TypeScript.",
+      "url": "https://github.com/dileepadev/learn-typescript",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 1,
+      "size": 71,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 1302
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-01-21T17:50:15Z",
+      "pushedAt": "2026-12-29T11:09:52Z",
+      "updatedAt": "2026-01-23T14:22:19Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "mender-experiment",
+      "description": "A small Python invoicing library that exists to be broken, so Mender can prove its fixes on a real GitHub repository",
+      "url": "https://github.com/dileepadev/mender-experiment",
+      "homepage": "https://github.com/dileepadev/mender",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 1,
+      "size": 15,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 4562
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "automated-program-repair",
+        "continuous-integration",
+        "github-actions",
+        "github-app",
+        "mender",
+        "pytest",
+        "python",
+        "ruff",
+        "self-healing",
+        "test-repository",
+        "uv"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-12-26T16:31:40Z",
+      "pushedAt": "2026-12-29T11:05:02Z",
+      "updatedAt": "2026-12-27T03:25:49Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "mender",
+      "description": "CI that fixes itself, and proves the fix",
+      "url": "https://github.com/dileepadev/mender",
+      "homepage": "https://dileepadev.github.io/mender/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 2,
+      "size": 758,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 596796
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "automated-program-repair",
+        "continuous-integration",
+        "developer-tools",
+        "devops",
+        "docker",
+        "github-actions",
+        "github-app",
+        "llm",
+        "python",
+        "sandbox",
+        "self-healing",
+        "testing"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-08-18T16:48:43Z",
+      "pushedAt": "2026-12-29T11:05:01Z",
+      "updatedAt": "2026-12-27T03:48:10Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/mender/",
+        "buildType": "legacy",
+        "httpsEnforced": true,
+        "sourceBranch": "gh-pages"
+      }
+    },
+    {
+      "name": "foreman",
+      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
+      "url": "https://github.com/dileepadev/foreman",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 2,
+      "size": 1902,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1484693
+        },
+        {
+          "name": "Shell",
+          "bytes": 5040
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1730
+        }
+      ],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-12T11:11:27Z",
+      "pushedAt": "2026-12-29T11:03:59Z",
+      "updatedAt": "2026-09-13T07:57:02Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
       "name": "dileepadev.github.io",
       "description": "GitHub Pages site for updates.",
       "url": "https://github.com/dileepadev/dileepadev.github.io",
@@ -2158,7 +2518,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36494,
+      "size": 36495,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2184,7 +2544,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-29T00:28:52Z",
+      "pushedAt": "2026-12-29T06:16:26Z",
       "updatedAt": "2026-11-12T13:15:56Z",
       "hasPages": true,
       "pages": {
@@ -2195,85 +2555,6 @@
         "httpsEnforced": true,
         "sourceBranch": "main"
       }
-    },
-    {
-      "name": "devpilot",
-      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
-      "url": "https://github.com/dileepadev/devpilot",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 8,
-      "size": 537,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 230297
-        }
-      ],
-      "topics": [
-        "ai-agent",
-        "cli",
-        "code-review",
-        "coding-agent",
-        "developer-tools",
-        "devops",
-        "github-actions",
-        "llm",
-        "python",
-        "supabase",
-        "terminal",
-        "vercel"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-12-13T07:51:27Z",
-      "pushedAt": "2026-12-28T18:21:49Z",
-      "updatedAt": "2026-12-13T15:23:18Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "foreman",
-      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
-      "url": "https://github.com/dileepadev/foreman",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 2,
-      "size": 1889,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 1484693
-        },
-        {
-          "name": "Shell",
-          "bytes": 5040
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1730
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-09-12T11:11:27Z",
-      "pushedAt": "2026-12-28T17:53:42Z",
-      "updatedAt": "2026-09-13T07:57:02Z",
-      "hasPages": false,
-      "pages": null
     },
     {
       "name": "context-reader",
@@ -2481,151 +2762,6 @@
       "pages": null
     },
     {
-      "name": "mender",
-      "description": "CI that fixes itself, and proves the fix",
-      "url": "https://github.com/dileepadev/mender",
-      "homepage": "https://dileepadev.github.io/mender/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 3,
-      "size": 663,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 590561
-        }
-      ],
-      "topics": [
-        "ai-agents",
-        "automated-program-repair",
-        "continuous-integration",
-        "developer-tools",
-        "devops",
-        "docker",
-        "github-actions",
-        "github-app",
-        "llm",
-        "python",
-        "sandbox",
-        "self-healing",
-        "testing"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-08-18T16:48:43Z",
-      "pushedAt": "2026-12-28T05:45:14Z",
-      "updatedAt": "2026-12-27T03:48:10Z",
-      "hasPages": true,
-      "pages": {
-        "status": "built",
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/mender/",
-        "buildType": "legacy",
-        "httpsEnforced": true,
-        "sourceBranch": "gh-pages"
-      }
-    },
-    {
-      "name": "gauntlet",
-      "description": "Prove whether your agent setup can actually be exploited",
-      "url": "https://github.com/dileepadev/gauntlet",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 3,
-      "size": 743,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 431838
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-08-18T16:46:58Z",
-      "pushedAt": "2026-12-28T05:38:25Z",
-      "updatedAt": "2026-08-23T12:44:45Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "ai-snippets",
-      "description": "Official code snippets for AI model APIs, agent SDKs, and frameworks, covering LLMs, SLMs, vision, speech, embeddings, image generation, and more.",
-      "url": "https://github.com/dileepadev/ai-snippets",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 8,
-      "size": 236,
-      "primaryLanguage": null,
-      "languages": [],
-      "topics": [],
-      "license": "NOASSERTION",
-      "defaultBranch": "main",
-      "createdAt": "2026-09-21T05:55:19Z",
-      "pushedAt": "2026-12-28T05:26:21Z",
-      "updatedAt": "2026-09-29T16:06:46Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "mender-experiment",
-      "description": "A small Python invoicing library that exists to be broken, so Mender can prove its fixes on a real GitHub repository",
-      "url": "https://github.com/dileepadev/mender-experiment",
-      "homepage": "https://github.com/dileepadev/mender",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 13,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 4562
-        }
-      ],
-      "topics": [
-        "ai-agents",
-        "automated-program-repair",
-        "continuous-integration",
-        "github-actions",
-        "github-app",
-        "mender",
-        "pytest",
-        "python",
-        "ruff",
-        "self-healing",
-        "test-repository",
-        "uv"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-12-26T16:31:40Z",
-      "pushedAt": "2026-12-27T03:26:41Z",
-      "updatedAt": "2026-12-27T03:25:49Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
       "name": "blog-dileepa-dev",
       "description": "This is my blog.",
       "url": "https://github.com/dileepadev/blog-dileepa-dev",
@@ -2661,54 +2797,6 @@
       "updatedAt": "2026-11-04T13:12:33Z",
       "hasPages": false,
       "pages": null
-    },
-    {
-      "name": "learn-ai",
-      "description": "This repository contains a collection of concepts and resources related to Artificial Intelligence (AI).",
-      "url": "https://github.com/dileepadev/learn-ai",
-      "homepage": "https://dileepadev.github.io/learn-ai/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 4314,
-      "primaryLanguage": "Astro",
-      "languages": [
-        {
-          "name": "Astro",
-          "bytes": 37008
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 3743
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 2371
-        },
-        {
-          "name": "CSS",
-          "bytes": 346
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-01-21T17:49:01Z",
-      "pushedAt": "2026-12-08T17:27:40Z",
-      "updatedAt": "2026-11-07T14:50:32Z",
-      "hasPages": true,
-      "pages": {
-        "status": "built",
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/learn-ai/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "copilot/prepare-astro-project-for-deployment"
-      }
     },
     {
       "name": "gnome-clipboard-manager",
@@ -3224,58 +3312,6 @@
         "status": null,
         "cname": null,
         "htmlUrl": "https://dileepadev.github.io/learn-ai-901/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "main"
-      }
-    },
-    {
-      "name": "learn-python-ai",
-      "description": "This repository contains code examples and exercises for learning Python.",
-      "url": "https://github.com/dileepadev/learn-python-ai",
-      "homepage": "https://dileepadev.github.io/learn-python-ai/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 1,
-      "size": 576,
-      "primaryLanguage": "MDX",
-      "languages": [
-        {
-          "name": "MDX",
-          "bytes": 1072226
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 61916
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 46845
-        },
-        {
-          "name": "Astro",
-          "bytes": 42102
-        },
-        {
-          "name": "CSS",
-          "bytes": 8071
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-01-21T17:49:40Z",
-      "pushedAt": "2026-09-12T06:05:21Z",
-      "updatedAt": "2026-09-12T06:05:20Z",
-      "hasPages": true,
-      "pages": {
-        "status": null,
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/learn-python-ai/",
         "buildType": "workflow",
         "httpsEnforced": true,
         "sourceBranch": "main"
@@ -3901,35 +3937,6 @@
       "createdAt": "2026-01-03T17:42:58Z",
       "pushedAt": "2026-01-25T15:15:34Z",
       "updatedAt": "2026-01-25T15:15:38Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "learn-typescript",
-      "description": "This repository contains code examples and exercises for learning TypeScript.",
-      "url": "https://github.com/dileepadev/learn-typescript",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 21,
-      "primaryLanguage": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "bytes": 1302
-        }
-      ],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-01-21T17:50:15Z",
-      "pushedAt": "2026-01-23T14:21:45Z",
-      "updatedAt": "2026-01-23T14:22:19Z",
       "hasPages": false,
       "pages": null
     },
@@ -4973,23 +4980,23 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 40500,
+      "medianDurationMs": 33500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 52462934032,
+        "id": 52518145417,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 461,
+        "runNumber": 462,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "d237092",
-        "createdAt": "2026-12-29T06:16:08Z",
-        "startedAt": "2026-12-29T06:16:08Z",
-        "updatedAt": "2026-12-29T06:16:14Z",
-        "durationMs": 6000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52462934032"
+        "sha": "4d2b408",
+        "createdAt": "2026-12-29T12:13:35Z",
+        "startedAt": "2026-12-29T12:13:35Z",
+        "updatedAt": "2026-12-29T12:13:43Z",
+        "durationMs": 8000,
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52518145417"
       },
       "workflows": [
         "refresh-data.yml",
@@ -4997,33 +5004,141 @@
       ]
     },
     {
-      "repo": "foreman",
-      "url": "https://github.com/dileepadev/foreman",
-      "runs": 20,
-      "successRate": 100,
-      "medianDurationMs": 863000,
+      "repo": "gauntlet",
+      "url": "https://github.com/dileepadev/gauntlet",
+      "runs": 9,
+      "successRate": 67,
+      "medianDurationMs": 396000,
       "lastRun": {
-        "repo": "foreman",
-        "id": 52434546271,
-        "name": "eval",
-        "workflow": "eval.yml",
-        "runNumber": 3,
-        "event": "schedule",
+        "repo": "gauntlet",
+        "id": 52517855973,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 9,
+        "event": "pull_request",
         "status": "completed",
         "conclusion": "success",
-        "branch": "main",
-        "sha": "5ebabaf",
-        "createdAt": "2026-12-29T02:37:47Z",
-        "startedAt": "2026-12-29T02:37:47Z",
-        "updatedAt": "2026-12-29T02:45:27Z",
-        "durationMs": 460000,
-        "url": "https://github.com/dileepadev/foreman/actions/runs/52434546271"
+        "branch": "chore/release-v0.1.0",
+        "sha": "a685b8a",
+        "createdAt": "2026-12-29T12:11:50Z",
+        "startedAt": "2026-12-29T12:11:50Z",
+        "updatedAt": "2026-12-29T12:12:53Z",
+        "durationMs": 63000,
+        "url": "https://github.com/dileepadev/gauntlet/actions/runs/52517855973"
       },
       "workflows": [
-        "eval.yml",
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "learn-python-ai",
+      "url": "https://github.com/dileepadev/learn-python-ai",
+      "runs": 18,
+      "successRate": 100,
+      "medianDurationMs": 8770089500,
+      "lastRun": {
+        "repo": "learn-python-ai",
+        "id": 52511482010,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 14,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "feat/stable-release",
+        "sha": "2fac77d",
+        "createdAt": "2026-12-29T11:32:04Z",
+        "startedAt": "2026-12-29T11:32:04Z",
+        "updatedAt": "2026-12-29T11:33:12Z",
+        "durationMs": 68000,
+        "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/52511482010"
+      },
+      "workflows": [
         "ci.yml",
-        "dynamic/dependabot/dependabot-updates",
-        "release.yml"
+        "deploy.yml"
+      ]
+    },
+    {
+      "repo": "learn-ai",
+      "url": "https://github.com/dileepadev/learn-ai",
+      "runs": 20,
+      "successRate": 80,
+      "medianDurationMs": 10718749500,
+      "lastRun": {
+        "repo": "learn-ai",
+        "id": 52509235468,
+        "name": "Checks",
+        "workflow": "ci.yml",
+        "runNumber": 1,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "chore/release-v1.0.0",
+        "sha": "8009143",
+        "createdAt": "2026-12-29T11:18:14Z",
+        "startedAt": "2026-12-29T11:18:14Z",
+        "updatedAt": "2026-12-29T11:19:00Z",
+        "durationMs": 46000,
+        "url": "https://github.com/dileepadev/learn-ai/actions/runs/52509235468"
+      },
+      "workflows": [
+        "ci.yml",
+        "deploy.yml"
+      ]
+    },
+    {
+      "repo": "ai-snippets",
+      "url": "https://github.com/dileepadev/ai-snippets",
+      "runs": 8,
+      "successRate": 100,
+      "medianDurationMs": 31000,
+      "lastRun": {
+        "repo": "ai-snippets",
+        "id": 52508969667,
+        "name": "Checks",
+        "workflow": "ci.yml",
+        "runNumber": 6,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "feat/snippet-library",
+        "sha": "350799b",
+        "createdAt": "2026-12-29T11:16:35Z",
+        "startedAt": "2026-12-29T11:16:35Z",
+        "updatedAt": "2026-12-29T11:16:59Z",
+        "durationMs": 24000,
+        "url": "https://github.com/dileepadev/ai-snippets/actions/runs/52508969667"
+      },
+      "workflows": [
+        "ci.yml",
+        "dynamic/agents/copilot-pull-request-reviewer"
+      ]
+    },
+    {
+      "repo": "learn-typescript",
+      "url": "https://github.com/dileepadev/learn-typescript",
+      "runs": 1,
+      "successRate": 100,
+      "medianDurationMs": 43000,
+      "lastRun": {
+        "repo": "learn-typescript",
+        "id": 52507872568,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 1,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "feat/complete-curriculum",
+        "sha": "1e98a36",
+        "createdAt": "2026-12-29T11:10:01Z",
+        "startedAt": "2026-12-29T11:10:01Z",
+        "updatedAt": "2026-12-29T11:10:44Z",
+        "durationMs": 43000,
+        "url": "https://github.com/dileepadev/learn-typescript/actions/runs/52507872568"
+      },
+      "workflows": [
+        "ci.yml"
       ]
     },
     {
@@ -5031,27 +5146,112 @@
       "url": "https://github.com/dileepadev/devpilot",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 211000,
+      "medianDurationMs": 44500,
       "lastRun": {
         "repo": "devpilot",
-        "id": 52356903779,
+        "id": 52507867004,
         "name": "codeql",
         "workflow": "codeql.yml",
-        "runNumber": 57,
+        "runNumber": 73,
         "event": "pull_request",
         "status": "completed",
         "conclusion": "success",
         "branch": "chore/5-release-v0.1.0",
-        "sha": "c84dd81",
-        "createdAt": "2026-12-28T18:20:49Z",
-        "startedAt": "2026-12-28T18:20:49Z",
-        "updatedAt": "2026-12-28T18:21:39Z",
-        "durationMs": 50000,
-        "url": "https://github.com/dileepadev/devpilot/actions/runs/52356903779"
+        "sha": "ce4b902",
+        "createdAt": "2026-12-29T11:09:59Z",
+        "startedAt": "2026-12-29T11:09:59Z",
+        "updatedAt": "2026-12-29T11:10:43Z",
+        "durationMs": 44000,
+        "url": "https://github.com/dileepadev/devpilot/actions/runs/52507867004"
       },
       "workflows": [
         "codeql.yml",
         "tests.yml"
+      ]
+    },
+    {
+      "repo": "foreman",
+      "url": "https://github.com/dileepadev/foreman",
+      "runs": 20,
+      "successRate": 100,
+      "medianDurationMs": 839000,
+      "lastRun": {
+        "repo": "foreman",
+        "id": 52506874320,
+        "name": "ci",
+        "workflow": "ci.yml",
+        "runNumber": 27,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "chore/release-v0.1.0",
+        "sha": "11337e9",
+        "createdAt": "2026-12-29T11:04:05Z",
+        "startedAt": "2026-12-29T11:04:05Z",
+        "updatedAt": "2026-12-29T11:06:39Z",
+        "durationMs": 154000,
+        "url": "https://github.com/dileepadev/foreman/actions/runs/52506874320"
+      },
+      "workflows": [
+        "ci.yml",
+        "release.yml",
+        "eval.yml",
+        "dynamic/dependabot/dependabot-updates"
+      ]
+    },
+    {
+      "repo": "mender",
+      "url": "https://github.com/dileepadev/mender",
+      "runs": 20,
+      "successRate": 80,
+      "medianDurationMs": 70500,
+      "lastRun": {
+        "repo": "mender",
+        "id": 52507047899,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 21,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "chore/release-v0.1.0",
+        "sha": "8cd5706",
+        "createdAt": "2026-12-29T11:05:07Z",
+        "startedAt": "2026-12-29T11:05:07Z",
+        "updatedAt": "2026-12-29T11:06:20Z",
+        "durationMs": 73000,
+        "url": "https://github.com/dileepadev/mender/actions/runs/52507047899"
+      },
+      "workflows": [
+        "ci.yml",
+        "dynamic/pages/pages-build-deployment"
+      ]
+    },
+    {
+      "repo": "mender-experiment",
+      "url": "https://github.com/dileepadev/mender-experiment",
+      "runs": 10,
+      "successRate": 80,
+      "medianDurationMs": 18000,
+      "lastRun": {
+        "repo": "mender-experiment",
+        "id": 52507052323,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 10,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "chore/release-v0.1.0",
+        "sha": "58b3ab0",
+        "createdAt": "2026-12-29T11:05:09Z",
+        "startedAt": "2026-12-29T11:05:09Z",
+        "updatedAt": "2026-12-29T11:05:25Z",
+        "durationMs": 16000,
+        "url": "https://github.com/dileepadev/mender-experiment/actions/runs/52507052323"
+      },
+      "workflows": [
+        "ci.yml"
       ]
     },
     {
@@ -5114,33 +5314,6 @@
       ]
     },
     {
-      "repo": "gauntlet",
-      "url": "https://github.com/dileepadev/gauntlet",
-      "runs": 5,
-      "successRate": 40,
-      "medianDurationMs": 2092000,
-      "lastRun": {
-        "repo": "gauntlet",
-        "id": 52233145696,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 5,
-        "event": "pull_request",
-        "status": "completed",
-        "conclusion": "failure",
-        "branch": "chore/release-v0.1.0",
-        "sha": "6810af6",
-        "createdAt": "2026-12-28T05:38:30Z",
-        "startedAt": "2026-12-28T05:38:30Z",
-        "updatedAt": "2026-12-28T06:12:17Z",
-        "durationMs": 2027000,
-        "url": "https://github.com/dileepadev/gauntlet/actions/runs/52233145696"
-      },
-      "workflows": [
-        "ci.yml"
-      ]
-    },
-    {
       "repo": "relay-support-agents",
       "url": "https://github.com/dileepadev/relay-support-agents",
       "runs": 20,
@@ -5170,117 +5343,6 @@
         "ci.yml",
         "deploy.yml",
         "dynamic/github-code-scanning/codeql"
-      ]
-    },
-    {
-      "repo": "ai-snippets",
-      "url": "https://github.com/dileepadev/ai-snippets",
-      "runs": 6,
-      "successRate": 100,
-      "medianDurationMs": 82000,
-      "lastRun": {
-        "repo": "ai-snippets",
-        "id": 52231545045,
-        "name": "Checks",
-        "workflow": "ci.yml",
-        "runNumber": 4,
-        "event": "pull_request",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "feat/snippet-library",
-        "sha": "e78e704",
-        "createdAt": "2026-12-28T05:26:26Z",
-        "startedAt": "2026-12-28T05:26:26Z",
-        "updatedAt": "2026-12-28T05:58:56Z",
-        "durationMs": 1950000,
-        "url": "https://github.com/dileepadev/ai-snippets/actions/runs/52231545045"
-      },
-      "workflows": [
-        "ci.yml",
-        "dynamic/agents/copilot-pull-request-reviewer"
-      ]
-    },
-    {
-      "repo": "mender",
-      "url": "https://github.com/dileepadev/mender",
-      "runs": 20,
-      "successRate": 80,
-      "medianDurationMs": 71500,
-      "lastRun": {
-        "repo": "mender",
-        "id": 52234022070,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 19,
-        "event": "pull_request",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "fix/claude-agent-requests",
-        "sha": "54b000d",
-        "createdAt": "2026-12-28T05:45:19Z",
-        "startedAt": "2026-12-28T05:45:19Z",
-        "updatedAt": "2026-12-28T05:54:29Z",
-        "durationMs": 550000,
-        "url": "https://github.com/dileepadev/mender/actions/runs/52234022070"
-      },
-      "workflows": [
-        "ci.yml",
-        "dynamic/pages/pages-build-deployment"
-      ]
-    },
-    {
-      "repo": "mender-experiment",
-      "url": "https://github.com/dileepadev/mender-experiment",
-      "runs": 8,
-      "successRate": 75,
-      "medianDurationMs": 19000,
-      "lastRun": {
-        "repo": "mender-experiment",
-        "id": 52050510723,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 8,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "f6543c3",
-        "createdAt": "2026-12-27T03:26:40Z",
-        "startedAt": "2026-12-27T03:26:40Z",
-        "updatedAt": "2026-12-27T03:26:58Z",
-        "durationMs": 18000,
-        "url": "https://github.com/dileepadev/mender-experiment/actions/runs/52050510723"
-      },
-      "workflows": [
-        "ci.yml"
-      ]
-    },
-    {
-      "repo": "learn-python-ai",
-      "url": "https://github.com/dileepadev/learn-python-ai",
-      "runs": 16,
-      "successRate": 100,
-      "medianDurationMs": 8842017500,
-      "lastRun": {
-        "repo": "learn-python-ai",
-        "id": 34677222840,
-        "name": "Deploy to GitHub Pages",
-        "workflow": "deploy.yml",
-        "runNumber": 4,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "311d964",
-        "createdAt": "2026-09-12T06:05:18Z",
-        "startedAt": "2026-09-12T06:05:18Z",
-        "updatedAt": "2026-12-21T21:44:13Z",
-        "durationMs": 8696335000,
-        "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/34677222840"
-      },
-      "workflows": [
-        "deploy.yml",
-        "ci.yml"
       ]
     },
     {
@@ -5367,33 +5429,6 @@
       "workflows": [
         "sync.yml",
         "validate.yml"
-      ]
-    },
-    {
-      "repo": "learn-ai",
-      "url": "https://github.com/dileepadev/learn-ai",
-      "runs": 20,
-      "successRate": 80,
-      "medianDurationMs": 10823233000,
-      "lastRun": {
-        "repo": "learn-ai",
-        "id": 48118547655,
-        "name": "Deploy to GitHub Pages",
-        "workflow": "deploy.yml",
-        "runNumber": 24,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "02dad04",
-        "createdAt": "2026-12-08T17:27:43Z",
-        "startedAt": "2026-12-08T17:27:43Z",
-        "updatedAt": "2026-12-08T17:32:00Z",
-        "durationMs": 257000,
-        "url": "https://github.com/dileepadev/learn-ai/actions/runs/48118547655"
-      },
-      "workflows": [
-        "deploy.yml"
       ]
     },
     {
@@ -5822,15 +5857,6 @@
       "workflows": []
     },
     {
-      "repo": "learn-typescript",
-      "url": "https://github.com/dileepadev/learn-typescript",
-      "runs": 0,
-      "successRate": null,
-      "medianDurationMs": null,
-      "lastRun": null,
-      "workflows": []
-    },
-    {
       "repo": "mashmart-demo",
       "url": "https://github.com/dileepadev/mashmart-demo",
       "runs": 0,
@@ -5977,6 +6003,61 @@
   ],
   "live": [
     {
+      "repo": "learn-python-ai",
+      "url": "https://dileepadev.github.io/learn-python-ai/",
+      "homepage": "https://dileepadev.github.io/learn-python-ai/",
+      "hasPages": true,
+      "cname": null,
+      "status": null,
+      "buildType": "workflow",
+      "lastDeployedAt": "2026-09-12T06:05:47Z",
+      "pushedAt": "2026-12-29T11:31:58Z"
+    },
+    {
+      "repo": "learn-ai",
+      "url": "https://dileepadev.github.io/learn-ai/",
+      "homepage": "https://dileepadev.github.io/learn-ai/",
+      "hasPages": true,
+      "cname": null,
+      "status": "built",
+      "buildType": "workflow",
+      "lastDeployedAt": "2026-12-08T17:29:09Z",
+      "pushedAt": "2026-12-29T11:17:57Z"
+    },
+    {
+      "repo": "ai-snippets",
+      "url": "https://dileepadev.github.io/ai-snippets/",
+      "homepage": null,
+      "hasPages": true,
+      "cname": null,
+      "status": null,
+      "buildType": "workflow",
+      "lastDeployedAt": null,
+      "pushedAt": "2026-12-29T11:16:30Z"
+    },
+    {
+      "repo": "mender-experiment",
+      "url": "https://github.com/dileepadev/mender",
+      "homepage": "https://github.com/dileepadev/mender",
+      "hasPages": false,
+      "cname": null,
+      "status": null,
+      "buildType": null,
+      "lastDeployedAt": null,
+      "pushedAt": "2026-12-29T11:05:02Z"
+    },
+    {
+      "repo": "mender",
+      "url": "https://dileepadev.github.io/mender/",
+      "homepage": "https://dileepadev.github.io/mender/",
+      "hasPages": true,
+      "cname": null,
+      "status": "built",
+      "buildType": "legacy",
+      "lastDeployedAt": "2026-12-27T03:48:22Z",
+      "pushedAt": "2026-12-29T11:05:01Z"
+    },
+    {
       "repo": "dileepadev.github.io",
       "url": "https://dileepadev.github.io/",
       "homepage": "https://dileepadev.github.io/",
@@ -5984,8 +6065,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-29T00:29:22Z",
-      "pushedAt": "2026-12-29T00:28:52Z"
+      "lastDeployedAt": "2026-12-29T06:16:55Z",
+      "pushedAt": "2026-12-29T06:16:26Z"
     },
     {
       "repo": "verity-rag",
@@ -5999,28 +6080,6 @@
       "pushedAt": "2026-12-28T06:10:12Z"
     },
     {
-      "repo": "mender",
-      "url": "https://dileepadev.github.io/mender/",
-      "homepage": "https://dileepadev.github.io/mender/",
-      "hasPages": true,
-      "cname": null,
-      "status": "built",
-      "buildType": "legacy",
-      "lastDeployedAt": "2026-12-27T03:48:22Z",
-      "pushedAt": "2026-12-28T05:45:14Z"
-    },
-    {
-      "repo": "mender-experiment",
-      "url": "https://github.com/dileepadev/mender",
-      "homepage": "https://github.com/dileepadev/mender",
-      "hasPages": false,
-      "cname": null,
-      "status": null,
-      "buildType": null,
-      "lastDeployedAt": null,
-      "pushedAt": "2026-12-27T03:26:41Z"
-    },
-    {
       "repo": "blog-dileepa-dev",
       "url": "https://dileepa.dev/blog",
       "homepage": "https://dileepa.dev/blog",
@@ -6030,17 +6089,6 @@
       "buildType": null,
       "lastDeployedAt": "2026-08-21T17:17:32Z",
       "pushedAt": "2026-12-09T08:37:30Z"
-    },
-    {
-      "repo": "learn-ai",
-      "url": "https://dileepadev.github.io/learn-ai/",
-      "homepage": "https://dileepadev.github.io/learn-ai/",
-      "hasPages": true,
-      "cname": null,
-      "status": "built",
-      "buildType": "workflow",
-      "lastDeployedAt": "2026-12-08T17:29:09Z",
-      "pushedAt": "2026-12-08T17:27:40Z"
     },
     {
       "repo": "learn-ai-engineering",
@@ -6107,17 +6155,6 @@
       "buildType": "workflow",
       "lastDeployedAt": "2026-10-25T18:48:51Z",
       "pushedAt": "2026-10-25T18:48:17Z"
-    },
-    {
-      "repo": "learn-python-ai",
-      "url": "https://dileepadev.github.io/learn-python-ai/",
-      "homepage": "https://dileepadev.github.io/learn-python-ai/",
-      "hasPages": true,
-      "cname": null,
-      "status": null,
-      "buildType": "workflow",
-      "lastDeployedAt": "2026-09-12T06:05:47Z",
-      "pushedAt": "2026-09-12T06:05:21Z"
     },
     {
       "repo": "microsoft-agent-framework-workshop",
@@ -6862,10 +6899,361 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-29T06:16:14Z",
+      "at": "2026-12-29T12:13:43Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52518145417"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet",
+      "at": "2026-12-29T12:12:53Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet/actions/runs/52517855973"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-python-ai",
+      "at": "2026-12-29T11:33:12Z",
+      "title": "CI",
+      "detail": "feat/stable-release",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/52511482010"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-python-ai",
+      "at": "2026-12-29T11:32:57Z",
+      "title": "CI",
+      "detail": "feat/stable-release",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-python-ai/actions/runs/52511470676"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-ai",
+      "at": "2026-12-29T11:19:00Z",
+      "title": "Checks",
+      "detail": "chore/release-v1.0.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-ai/actions/runs/52509235468"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet",
+      "at": "2026-12-29T11:18:57Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet/actions/runs/52509148169"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet",
+      "at": "2026-12-29T11:18:50Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet/actions/runs/52509175212"
+    },
+    {
+      "kind": "run",
+      "repo": "ai-snippets",
+      "at": "2026-12-29T11:16:59Z",
+      "title": "Checks",
+      "detail": "feat/snippet-library",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/52508969667"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet",
+      "at": "2026-12-29T11:16:39Z",
+      "title": "CI",
+      "detail": "feat/guard-and-full-corpus",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet/actions/runs/52508804389"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T11:10:44Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52507835178"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-typescript",
+      "at": "2026-12-29T11:10:44Z",
+      "title": "CI",
+      "detail": "feat/complete-curriculum",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-typescript/actions/runs/52507872568"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T11:10:43Z",
+      "title": "codeql",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52507867004"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T11:10:30Z",
+      "title": "tests",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52507866916"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T11:10:20Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52507835024"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-29T11:08:15Z",
+      "title": "release",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52506872366"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T11:07:25Z",
+      "title": "tests",
+      "detail": "fix/18-final-checks",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52507308078"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T11:07:24Z",
+      "title": "codeql",
+      "detail": "fix/18-final-checks",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52507307983"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-29T11:06:39Z",
+      "title": "ci",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52506874320"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-29T11:06:20Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender/actions/runs/52507047899"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-29T11:05:25Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/52507052323"
+    },
+    {
+      "kind": "run",
+      "repo": "mender-experiment",
+      "at": "2026-12-29T11:05:22Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/52507038809"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:43:19Z",
+      "title": "codeql",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52493561944"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:42:57Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52493483910"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:42:54Z",
+      "title": "tests",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52493562127"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:42:28Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52493483846"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:40:20Z",
+      "title": "codeql",
+      "detail": "fix/18-rate-limits",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52493108418"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:40:11Z",
+      "title": "tests",
+      "detail": "fix/18-rate-limits",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52493108290"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:03:35Z",
+      "title": "codeql",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52487141158"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:03:25Z",
+      "title": "tests",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52487141244"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:02:58Z",
+      "title": "codeql",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52487015849"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T09:02:42Z",
+      "title": "tests",
+      "detail": "dev",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52487015884"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T08:54:23Z",
+      "title": "codeql",
+      "detail": "fix/18-edit-indentation",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52485659288"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T08:54:04Z",
+      "title": "tests",
+      "detail": "fix/18-edit-indentation",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52485658986"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T08:46:14Z",
+      "title": "codeql",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52484440420"
+    },
+    {
+      "kind": "run",
+      "repo": "devpilot",
+      "at": "2026-12-29T08:46:09Z",
+      "title": "tests",
+      "detail": "chore/5-release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/devpilot/actions/runs/52484440431"
+    },
+    {
+      "kind": "run",
+      "repo": "ai-snippets",
+      "at": "2026-12-29T07:23:48Z",
+      "title": "Checks",
+      "detail": "feat/snippet-library",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/52472323965"
+    },
+    {
+      "kind": "run",
+      "repo": "mender",
+      "at": "2026-12-29T07:20:56Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/mender/actions/runs/52471805475"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-29T06:17:11Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52462978569"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-29T06:16:55Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-29T06:16:31Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52462934032"
     },
     {
@@ -6903,60 +7291,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52417126874"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T18:21:39Z",
-      "title": "codeql",
-      "detail": "chore/5-release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52356903779"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T18:21:22Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52356871417"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T18:21:21Z",
-      "title": "tests",
-      "detail": "chore/5-release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52356903675"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T18:21:10Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52356871486"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T18:19:45Z",
-      "title": "codeql",
-      "detail": "docs/16-readme-image",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52356552433"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T18:19:27Z",
-      "title": "tests",
-      "detail": "docs/16-readme-image",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52356552418"
     },
     {
       "kind": "run",
@@ -7221,15 +7555,6 @@
     },
     {
       "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:43:56Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240648464"
-    },
-    {
-      "kind": "run",
       "repo": "foreman",
       "at": "2026-12-28T06:43:47Z",
       "title": "ci",
@@ -7245,33 +7570,6 @@
       "detail": "chore/release-v0.1.0",
       "state": "success",
       "url": "https://github.com/dileepadev/foreman/actions/runs/52238773638"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:40:06Z",
-      "title": "tests",
-      "detail": "chore/5-release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240787143"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:38:57Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240648541"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:38:40Z",
-      "title": "codeql",
-      "detail": "chore/5-release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52240787122"
     },
     {
       "kind": "run",
@@ -7299,15 +7597,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/foreman/actions/runs/52238790511"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:36:10Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239738178"
     },
     {
       "kind": "run",
@@ -7347,39 +7636,12 @@
     },
     {
       "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:35:01Z",
-      "title": "codeql",
-      "detail": "fix/18-current-deploy-apis",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239803454"
-    },
-    {
-      "kind": "run",
       "repo": "foreman",
       "at": "2026-12-28T06:34:24Z",
       "title": "docker_compose in /. - Update #1828838068",
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/foreman/actions/runs/52238624306"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:34:10Z",
-      "title": "tests",
-      "detail": "fix/18-current-deploy-apis",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239803467"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:32:35Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52239738312"
     },
     {
       "kind": "run",
@@ -7392,30 +7654,12 @@
     },
     {
       "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:28:35Z",
-      "title": "tests",
-      "detail": "fix/18-live-test-findings",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238381855"
-    },
-    {
-      "kind": "run",
       "repo": "foreman",
       "at": "2026-12-28T06:28:30Z",
       "title": "docker in /. - Update #1828838047",
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/foreman/actions/runs/52238623153"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:28:09Z",
-      "title": "codeql",
-      "detail": "fix/18-live-test-findings",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238381839"
     },
     {
       "kind": "run",
@@ -7434,33 +7678,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52238979445"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:27:42Z",
-      "title": "tests",
-      "detail": "fix/18-current-deploy-apis",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238379331"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:27:34Z",
-      "title": "tests",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238263205"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:26:54Z",
-      "title": "codeql",
-      "detail": "fix/18-current-deploy-apis",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238379373"
     },
     {
       "kind": "deployment",
@@ -7518,30 +7735,12 @@
     },
     {
       "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-28T06:19:19Z",
-      "title": "codeql",
-      "detail": "dev",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/52238263207"
-    },
-    {
-      "kind": "run",
       "repo": "verity-rag",
       "at": "2026-12-28T06:18:37Z",
       "title": "ci",
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/52237140160"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:15:26Z",
-      "title": "ci",
-      "detail": "chore/dependencies",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52233247402"
     },
     {
       "kind": "run",
@@ -7689,15 +7888,6 @@
     },
     {
       "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T02:35:05Z",
-      "title": "eval",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52209528268"
-    },
-    {
-      "kind": "run",
       "repo": "dileepadev.github.io",
       "at": "2026-12-28T00:28:37Z",
       "title": "Deploy to Pages",
@@ -7785,159 +7975,6 @@
       "detail": "docs/31-demo-clips",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/52157834937"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T19:12:21Z",
-      "title": "evals",
-      "detail": "docs/31-demo-clips",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52157834940"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-27T18:45:54Z",
-      "title": "deploy",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/52154130772"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-27T18:11:22Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52150284103"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-27T18:11:03Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-27T18:10:39Z",
-      "title": "Refresh snapshot",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52150241936"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:47:02Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124481351"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:43:16Z",
-      "title": "Security",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124481328"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:43:12Z",
-      "title": "Push on main",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124480930"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:42:52Z",
-      "title": "Push on main",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124421958"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:42:36Z",
-      "title": "Configured Graph Update: uv in /. #1826906415",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124486020"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:42:14Z",
-      "title": "Push on main",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124357138"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:42:09Z",
-      "title": "Configured Graph Update: uv in /. #1826904637",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124426314"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:42:07Z",
-      "title": "Security",
-      "detail": "main",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124422115"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:41:56Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124422149"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:41:52Z",
-      "title": "Deploy",
-      "detail": "main",
-      "state": "skipped",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124481284"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:41:46Z",
-      "title": "Configured Graph Update: uv in /. #1826902812",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124367699"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-27T14:41:38Z",
-      "title": "Security",
-      "detail": "main",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/52124358000"
     }
   ]
 }
