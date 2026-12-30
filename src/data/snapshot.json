@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-30T00:24:58.056Z",
+    "fetchedAt": "2026-12-30T06:16:10.550Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7491,
+    "durationMs": 7438,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
       "remaining": 4919,
-      "resetAt": "2026-12-30T01:24:54.000Z"
+      "resetAt": "2026-12-30T07:16:07.000Z"
     }
   },
   "profile": {
@@ -2152,6 +2152,56 @@
   ],
   "repos": [
     {
+      "name": "dileepadev.github.io",
+      "description": "GitHub Pages site for updates.",
+      "url": "https://github.com/dileepadev/dileepadev.github.io",
+      "homepage": "https://dileepadev.github.io/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 36506,
+      "primaryLanguage": "Astro",
+      "languages": [
+        {
+          "name": "Astro",
+          "bytes": 92852
+        },
+        {
+          "name": "CSS",
+          "bytes": 59088
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 24708
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 9521
+        }
+      ],
+      "topics": [
+        "dileepadev"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2025-12-24T15:24:10Z",
+      "pushedAt": "2026-12-30T00:24:59Z",
+      "updatedAt": "2026-11-12T13:15:56Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
+    },
+    {
       "name": "gauntlet-harness",
       "description": "Prove whether your agent setup can actually be exploited",
       "url": "https://github.com/dileepadev/gauntlet-harness",
@@ -2284,56 +2334,6 @@
       "updatedAt": "2026-12-26T13:56:22Z",
       "hasPages": false,
       "pages": null
-    },
-    {
-      "name": "dileepadev.github.io",
-      "description": "GitHub Pages site for updates.",
-      "url": "https://github.com/dileepadev/dileepadev.github.io",
-      "homepage": "https://dileepadev.github.io/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 36503,
-      "primaryLanguage": "Astro",
-      "languages": [
-        {
-          "name": "Astro",
-          "bytes": 92852
-        },
-        {
-          "name": "CSS",
-          "bytes": 59088
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 24708
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 9521
-        }
-      ],
-      "topics": [
-        "dileepadev"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-29T18:11:49Z",
-      "updatedAt": "2026-11-12T13:15:56Z",
-      "hasPages": true,
-      "pages": {
-        "status": "built",
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "main"
-      }
     },
     {
       "name": "ai-snippets",
@@ -4985,27 +4985,57 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 35500,
+      "medianDurationMs": 44000,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 52645416513,
+        "id": 52693193941,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 464,
+        "runNumber": 465,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "82e263b",
-        "createdAt": "2026-12-30T00:24:21Z",
-        "startedAt": "2026-12-30T00:24:21Z",
-        "updatedAt": "2026-12-30T00:24:41Z",
-        "durationMs": 20000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52645416513"
+        "sha": "e42d0ad",
+        "createdAt": "2026-12-30T06:15:52Z",
+        "startedAt": "2026-12-30T06:15:52Z",
+        "updatedAt": "2026-12-30T06:16:00Z",
+        "durationMs": 8000,
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52693193941"
       },
       "workflows": [
         "refresh-data.yml",
         "deploy.yml"
+      ]
+    },
+    {
+      "repo": "foreman",
+      "url": "https://github.com/dileepadev/foreman",
+      "runs": 20,
+      "successRate": 100,
+      "medianDurationMs": 815500,
+      "lastRun": {
+        "repo": "foreman",
+        "id": 52662765538,
+        "name": "eval",
+        "workflow": "eval.yml",
+        "runNumber": 4,
+        "event": "schedule",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "5ebabaf",
+        "createdAt": "2026-12-30T02:26:10Z",
+        "startedAt": "2026-12-30T02:26:10Z",
+        "updatedAt": "2026-12-30T02:31:39Z",
+        "durationMs": 329000,
+        "url": "https://github.com/dileepadev/foreman/actions/runs/52662765538"
+      },
+      "workflows": [
+        "eval.yml",
+        "ci.yml",
+        "release.yml",
+        "dynamic/dependabot/dependabot-updates"
       ]
     },
     {
@@ -5243,7 +5273,7 @@
       "url": "https://github.com/dileepadev/ai-snippets",
       "runs": 8,
       "successRate": 100,
-      "medianDurationMs": 31000,
+      "medianDurationMs": 7901357000,
       "lastRun": {
         "repo": "ai-snippets",
         "id": 52508969667,
@@ -5291,36 +5321,6 @@
       },
       "workflows": [
         "ci.yml"
-      ]
-    },
-    {
-      "repo": "foreman",
-      "url": "https://github.com/dileepadev/foreman",
-      "runs": 20,
-      "successRate": 100,
-      "medianDurationMs": 839000,
-      "lastRun": {
-        "repo": "foreman",
-        "id": 52506874320,
-        "name": "ci",
-        "workflow": "ci.yml",
-        "runNumber": 27,
-        "event": "pull_request",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "chore/release-v0.1.0",
-        "sha": "11337e9",
-        "createdAt": "2026-12-29T11:04:05Z",
-        "startedAt": "2026-12-29T11:04:05Z",
-        "updatedAt": "2026-12-29T11:06:39Z",
-        "durationMs": 154000,
-        "url": "https://github.com/dileepadev/foreman/actions/runs/52506874320"
-      },
-      "workflows": [
-        "ci.yml",
-        "release.yml",
-        "eval.yml",
-        "dynamic/dependabot/dependabot-updates"
       ]
     },
     {
@@ -6034,8 +6034,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2026-12-29T18:12:22Z",
-      "pushedAt": "2026-12-29T18:11:49Z"
+      "lastDeployedAt": "2026-12-30T00:25:52Z",
+      "pushedAt": "2026-12-30T00:24:59Z"
     },
     {
       "repo": "ai-snippets",
@@ -6923,10 +6923,91 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-30T00:24:41Z",
+      "at": "2026-12-30T06:16:00Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52693193941"
+    },
+    {
+      "kind": "run",
+      "repo": "ai-snippets",
+      "at": "2026-12-30T02:53:03Z",
+      "title": "Running Copilot Code Review",
+      "detail": "feat/snippet-library",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/36594451307"
+    },
+    {
+      "kind": "run",
+      "repo": "ai-snippets",
+      "at": "2026-12-30T02:49:36Z",
+      "title": "Running Copilot Code Review",
+      "detail": "docs/community-files",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/36594447962"
+    },
+    {
+      "kind": "run",
+      "repo": "ai-snippets",
+      "at": "2026-12-30T02:48:35Z",
+      "title": "Checks",
+      "detail": "feat/snippet-library",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/36594412531"
+    },
+    {
+      "kind": "run",
+      "repo": "ai-snippets",
+      "at": "2026-12-30T02:44:19Z",
+      "title": "Checks",
+      "detail": "feat/snippet-library",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/36593405400"
+    },
+    {
+      "kind": "run",
+      "repo": "ai-snippets",
+      "at": "2026-12-30T02:42:31Z",
+      "title": "Checks",
+      "detail": "feat/snippet-library",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/36592972287"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2026-12-30T02:31:39Z",
+      "title": "eval",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/52662765538"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-30T00:26:24Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52645516940"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-30T00:25:52Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-30T00:25:06Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52645416513"
     },
     {
@@ -7918,87 +7999,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/context-reader/actions/runs/52245082920"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:08:51Z",
-      "title": "CI",
-      "detail": "dependabot/npm_and_yarn/frontend/types/node-26.6.12",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52245017300"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:07:01Z",
-      "title": "CI",
-      "detail": "docs/18-release-docs",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244647210"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:06:51Z",
-      "title": "npm_and_yarn in /frontend for @types/node - Update #1829058072",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244788503"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:06:26Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244605262"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:05:05Z",
-      "title": "CI",
-      "detail": "dependabot/docker/frontend/node-26-alpine",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244380200"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:04:37Z",
-      "title": "CI",
-      "detail": "dependabot/docker/backend/python-3.15-slim",
-      "state": "failure",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244372210"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:03:36Z",
-      "title": "CI",
-      "detail": "test/17-browser-tests",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244171390"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-28T07:02:17Z",
-      "title": "npm_and_yarn in /frontend - Update #1829038048",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/52244133456"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:44:01Z",
-      "title": "ci",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238735840"
     }
   ]
 }
