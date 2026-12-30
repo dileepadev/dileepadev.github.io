@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-29T18:11:48.352Z",
+    "fetchedAt": "2026-12-30T00:24:58.056Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7083,
+    "durationMs": 7491,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4898,
-      "resetAt": "2026-12-29T18:40:05.000Z"
+      "remaining": 4919,
+      "resetAt": "2026-12-30T01:24:54.000Z"
     }
   },
   "profile": {
@@ -29,13 +29,13 @@
   },
   "contributions": {
     "from": "2025-12-27T18:30:00Z",
-    "to": "2026-12-29T18:29:59Z",
+    "to": "2026-12-30T18:29:59Z",
     "totalCommits": 2832,
-    "totalPullRequests": 329,
-    "totalIssues": 268,
+    "totalPullRequests": 334,
+    "totalIssues": 274,
     "totalRepositories": 48,
     "privateContributions": 224,
-    "calendarTotal": 3777,
+    "calendarTotal": 3788,
     "weeks": [
       [
         {
@@ -1974,8 +1974,13 @@
         },
         {
           "date": "2026-12-29",
-          "count": 23,
+          "count": 30,
           "weekday": 2
+        },
+        {
+          "date": "2026-12-30",
+          "count": 4,
+          "weekday": 3
         }
       ]
     ]
@@ -1988,17 +1993,17 @@
     "stars": 2,
     "languages": 25,
     "releases": 59,
-    "workflowRuns": 332,
+    "workflowRuns": 339,
     "deployments": 111,
     "liveSites": 38,
-    "reposWithCi": 24
+    "reposWithCi": 25
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 6252233,
+      "bytes": 6254149,
       "repos": 22,
-      "share": 41.3
+      "share": 41.4
     },
     {
       "name": "TypeScript",
@@ -2158,7 +2163,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 2,
-      "size": 814,
+      "size": 1261,
       "primaryLanguage": "Python",
       "languages": [
         {
@@ -2170,8 +2175,32 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-08-18T16:46:58Z",
-      "pushedAt": "2026-12-29T17:47:10Z",
+      "pushedAt": "2026-12-29T19:52:06Z",
       "updatedAt": "2026-12-29T17:42:40Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "learn-microsoft-foundry",
+      "description": "Learn about Microsoft Foundry",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 11,
+      "size": 151,
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-02-13T17:34:01Z",
+      "pushedAt": "2026-12-29T18:44:34Z",
+      "updatedAt": "2026-02-28T16:33:46Z",
       "hasPages": false,
       "pages": null
     },
@@ -2192,7 +2221,7 @@
       "languages": [
         {
           "name": "Python",
-          "bytes": 1212696
+          "bytes": 1214612
         },
         {
           "name": "TypeScript",
@@ -2251,10 +2280,60 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-11-08T16:05:05Z",
-      "pushedAt": "2026-12-29T17:22:05Z",
+      "pushedAt": "2026-12-29T18:23:52Z",
       "updatedAt": "2026-12-26T13:56:22Z",
       "hasPages": false,
       "pages": null
+    },
+    {
+      "name": "dileepadev.github.io",
+      "description": "GitHub Pages site for updates.",
+      "url": "https://github.com/dileepadev/dileepadev.github.io",
+      "homepage": "https://dileepadev.github.io/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 36503,
+      "primaryLanguage": "Astro",
+      "languages": [
+        {
+          "name": "Astro",
+          "bytes": 92852
+        },
+        {
+          "name": "CSS",
+          "bytes": 59088
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 24708
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 9521
+        }
+      ],
+      "topics": [
+        "dileepadev"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2025-12-24T15:24:10Z",
+      "pushedAt": "2026-12-29T18:11:49Z",
+      "updatedAt": "2026-11-12T13:15:56Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
     },
     {
       "name": "ai-snippets",
@@ -2440,56 +2519,6 @@
       "updatedAt": "2026-11-04T13:12:33Z",
       "hasPages": false,
       "pages": null
-    },
-    {
-      "name": "dileepadev.github.io",
-      "description": "GitHub Pages site for updates.",
-      "url": "https://github.com/dileepadev/dileepadev.github.io",
-      "homepage": "https://dileepadev.github.io/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 36499,
-      "primaryLanguage": "Astro",
-      "languages": [
-        {
-          "name": "Astro",
-          "bytes": 92852
-        },
-        {
-          "name": "CSS",
-          "bytes": 59088
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 24708
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 9521
-        }
-      ],
-      "topics": [
-        "dileepadev"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2026-12-29T12:13:56Z",
-      "updatedAt": "2026-11-12T13:15:56Z",
-      "hasPages": true,
-      "pages": {
-        "status": "built",
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "main"
-      }
     },
     {
       "name": "learn-python-ai",
@@ -3589,30 +3618,6 @@
       "createdAt": "2026-03-24T17:47:01Z",
       "pushedAt": "2026-03-26T16:34:02Z",
       "updatedAt": "2026-03-26T16:34:15Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "learn-microsoft-foundry",
-      "description": "Learn about Microsoft Foundry",
-      "url": "https://github.com/dileepadev/learn-microsoft-foundry",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 21,
-      "primaryLanguage": null,
-      "languages": [],
-      "topics": [],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-02-13T17:34:01Z",
-      "pushedAt": "2026-02-28T16:33:43Z",
-      "updatedAt": "2026-02-28T16:33:46Z",
       "hasPages": false,
       "pages": null
     },
@@ -4980,23 +4985,23 @@
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
       "successRate": 100,
-      "medianDurationMs": 34500,
+      "medianDurationMs": 35500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 52582818270,
+        "id": 52645416513,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 463,
+        "runNumber": 464,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
-        "sha": "932f3fa",
-        "createdAt": "2026-12-29T18:11:27Z",
-        "startedAt": "2026-12-29T18:11:27Z",
-        "updatedAt": "2026-12-29T18:11:35Z",
-        "durationMs": 8000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52582818270"
+        "sha": "82e263b",
+        "createdAt": "2026-12-30T00:24:21Z",
+        "startedAt": "2026-12-30T00:24:21Z",
+        "updatedAt": "2026-12-30T00:24:41Z",
+        "durationMs": 20000,
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52645416513"
       },
       "workflows": [
         "refresh-data.yml",
@@ -5006,25 +5011,52 @@
     {
       "repo": "gauntlet-harness",
       "url": "https://github.com/dileepadev/gauntlet-harness",
-      "runs": 10,
-      "successRate": 70,
-      "medianDurationMs": 236000,
+      "runs": 11,
+      "successRate": 73,
+      "medianDurationMs": 76000,
       "lastRun": {
         "repo": "gauntlet-harness",
-        "id": 52578450263,
+        "id": 52600797150,
         "name": "CI",
         "workflow": "ci.yml",
-        "runNumber": 10,
+        "runNumber": 11,
         "event": "pull_request",
         "status": "completed",
         "conclusion": "success",
         "branch": "chore/release-v0.1.0",
-        "sha": "97ed7be",
-        "createdAt": "2026-12-29T17:47:15Z",
-        "startedAt": "2026-12-29T17:47:15Z",
-        "updatedAt": "2026-12-29T17:48:26Z",
-        "durationMs": 71000,
-        "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/52578450263"
+        "sha": "5bad41d",
+        "createdAt": "2026-12-29T19:52:10Z",
+        "startedAt": "2026-12-29T19:52:10Z",
+        "updatedAt": "2026-12-29T19:53:18Z",
+        "durationMs": 68000,
+        "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/52600797150"
+      },
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "learn-microsoft-foundry",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry",
+      "runs": 6,
+      "successRate": 100,
+      "medianDurationMs": 27500,
+      "lastRun": {
+        "repo": "learn-microsoft-foundry",
+        "id": 52588846672,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 6,
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "chore/release-v0.1.0",
+        "sha": "d43366b",
+        "createdAt": "2026-12-29T18:44:40Z",
+        "startedAt": "2026-12-29T18:44:40Z",
+        "updatedAt": "2026-12-29T18:45:06Z",
+        "durationMs": 26000,
+        "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/52588846672"
       },
       "workflows": [
         "ci.yml"
@@ -5849,15 +5881,6 @@
       "workflows": []
     },
     {
-      "repo": "learn-microsoft-foundry",
-      "url": "https://github.com/dileepadev/learn-microsoft-foundry",
-      "runs": 0,
-      "successRate": null,
-      "medianDurationMs": null,
-      "lastRun": null,
-      "workflows": []
-    },
-    {
       "repo": "mashmart-demo",
       "url": "https://github.com/dileepadev/mashmart-demo",
       "runs": 0,
@@ -6004,6 +6027,17 @@
   ],
   "live": [
     {
+      "repo": "dileepadev.github.io",
+      "url": "https://dileepadev.github.io/",
+      "homepage": "https://dileepadev.github.io/",
+      "hasPages": true,
+      "cname": null,
+      "status": "built",
+      "buildType": "workflow",
+      "lastDeployedAt": "2026-12-29T18:12:22Z",
+      "pushedAt": "2026-12-29T18:11:49Z"
+    },
+    {
       "repo": "ai-snippets",
       "url": "https://dileepadev.github.io/ai-snippets/",
       "homepage": "https://dileepadev.github.io/ai-snippets/",
@@ -6035,17 +6069,6 @@
       "buildType": null,
       "lastDeployedAt": "2026-08-21T17:17:32Z",
       "pushedAt": "2026-12-29T13:06:15Z"
-    },
-    {
-      "repo": "dileepadev.github.io",
-      "url": "https://dileepadev.github.io/",
-      "homepage": "https://dileepadev.github.io/",
-      "hasPages": true,
-      "cname": null,
-      "status": "built",
-      "buildType": "workflow",
-      "lastDeployedAt": "2026-12-29T12:14:48Z",
-      "pushedAt": "2026-12-29T12:13:56Z"
     },
     {
       "repo": "learn-python-ai",
@@ -6900,10 +6923,100 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2026-12-29T18:11:35Z",
+      "at": "2026-12-30T00:24:41Z",
       "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52645416513"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2026-12-29T19:53:18Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/52600797150"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-microsoft-foundry",
+      "at": "2026-12-29T18:45:07Z",
+      "title": "CI",
+      "detail": "docs/readme",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/52588801981"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-microsoft-foundry",
+      "at": "2026-12-29T18:45:06Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/52588846672"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-microsoft-foundry",
+      "at": "2026-12-29T18:43:10Z",
+      "title": "CI",
+      "detail": "docs/course",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/52588491472"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-microsoft-foundry",
+      "at": "2026-12-29T18:38:02Z",
+      "title": "CI",
+      "detail": "feat/python-samples",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/52587570436"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-microsoft-foundry",
+      "at": "2026-12-29T18:36:40Z",
+      "title": "CI",
+      "detail": "feat/python-samples",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/52587317537"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-microsoft-foundry",
+      "at": "2026-12-29T18:24:12Z",
+      "title": "CI",
+      "detail": "chore/ci-checks",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/52585101984"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-29T18:12:58Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52582899492"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-29T18:12:22Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2026-12-29T18:11:55Z",
+      "title": "Refresh snapshot",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/52582818270"
     },
     {
@@ -7886,96 +7999,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/foreman/actions/runs/52238735840"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:43:47Z",
-      "title": "ci",
-      "detail": "dependabot/docker_compose/services-134cef40ce",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52240499085"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:41:20Z",
-      "title": "release",
-      "detail": "chore/release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238773638"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:38:00Z",
-      "title": "uv in / for duckdb - Update #1828842600",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238797053"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:37:15Z",
-      "title": "uv in / for pyarrow - Update #1828842465",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238791949"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:36:35Z",
-      "title": "uv in / for google-genai - Update #1828842417",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238790511"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:35:45Z",
-      "title": "uv in / for uvicorn[standard] - Update #1828842241",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238785814"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:35:25Z",
-      "title": "ci",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238616666"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:35:21Z",
-      "title": "docker_compose in / for ollama/ollama, clickhouse/clickhouse-server, chainguard/minio - Update #1828838130",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238626054"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:35:11Z",
-      "title": "uv in / for pydantic, pydantic-settings, httpx, typer, pytest, pytest-asyncio, hypothesis, ruff, mypy, import-linter, pre-commit, fastapi, neo4j, openai, ollama, numpy, pdfplumber, pgvector - Update #1828838082",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238625077"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-28T06:34:24Z",
-      "title": "docker_compose in /. - Update #1828838068",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/52238624306"
     }
   ]
 }
