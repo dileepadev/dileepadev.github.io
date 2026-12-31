@@ -13,6 +13,18 @@ Changes are organized into the following categories:
 
 Unreleased changes go here.
 
+## [v2.1.1] - 2026-12-31
+
+> [!NOTE]
+> A security update. No page or data changes. See
+> [issue #10](https://github.com/dileepadev/dileepadev.github.io/issues/10).
+
+### Security
+
+- Astro 7.2.10 → 7.5.5 and Vite 8.4.6, with the affected transitive packages. Five reports remain, in
+  Astro's SVG optimiser. It runs only at build time, on this repository's own files, and has no
+  compatible fix yet.
+
 ## [v2.1.0] - 2026-11-03
 
 ### Changed
@@ -168,6 +180,7 @@ Unreleased changes go here.
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/dileepadev.github.io/branches
+[v2.1.1]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.1
 [v2.1.0]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.0
 [v2.0.1]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.0.1
 [v2.0.0]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.0.0
