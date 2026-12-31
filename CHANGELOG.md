@@ -11,7 +11,7 @@ Changes are organized into the following categories:
 
 ## [Unreleased]
 
-Unreleased changes go here.
+- Changes for the next release are available in development branches.
 
 ## [v2.1.1] - 2026-12-31
 
@@ -19,7 +19,7 @@ Unreleased changes go here.
 > A security update. No page or data changes. See
 > [issue #10](https://github.com/dileepadev/dileepadev.github.io/issues/10).
 
-### Security
+### Changed - v2.1.1
 
 - Astro 7.2.10 → 7.5.5 and Vite 8.4.6, with the affected transitive packages. Five reports remain, in
   Astro's SVG optimiser. It runs only at build time, on this repository's own files, and has no
@@ -27,7 +27,7 @@ Unreleased changes go here.
 
 ## [v2.1.0] - 2026-11-03
 
-### Changed
+### Changed - v2.1.0
 
 - Match the main site's soft Paper panels, Carbon hairlines and Manrope section
   headings, while keeping data in JetBrains Mono.
@@ -43,7 +43,7 @@ Unreleased changes go here.
 - Record the vendored source and font-loading adaptation; update release scope,
   package/lockfile version and repository instructions.
 
-### Fixed
+### Fixed - v2.1.0
 
 - Restore navigation focus after Escape and viewport changes; support arrow,
   Home and End keys in Explore and close menus when focus leaves them.
@@ -173,14 +173,14 @@ Unreleased changes go here.
 
 <!-- e.g., -->
 <!-- Unreleased -->
-<!-- v2.1.0 -->
 <!-- v2.0.0 -->
-<!-- v1.1.0 -->
-<!-- v1.0.0 -->
+<!-- v2.1.1 -->
+<!-- v2.1.0 -->
+<!-- v2.0.1 -->
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/dileepadev.github.io/branches
-[v2.1.1]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.1
-[v2.1.0]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.0
-[v2.0.1]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.0.1
 [v2.0.0]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.0.0
+[v2.0.1]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.0.1
+[v2.1.0]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.0
+[v2.1.1]: https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.1
