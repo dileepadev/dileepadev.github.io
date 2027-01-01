@@ -1,10 +1,12 @@
 name: Refresh snapshot
 
 # Every 6 hours, on demand, and on a push that changes the fetch script itself.
-# A push made with GITHUB_TOKEN never triggers another workflow, so the commit
-# this produces cannot start the deploy through `on: push` - the last step
-# dispatches it instead. The data refresh and the publish stay two separate,
-# individually debuggable workflows.
+#
+# The data is saved on the `snapshot-data` branch, never on `main`: `main` only
+# accepts changes through a pull request, and a push to it is refused. A push
+# made with GITHUB_TOKEN never triggers another workflow either, so the last
+# step dispatches the deploy. The data refresh and the publish stay two
+# separate, individually debuggable workflows.
 on:
   schedule:
     - cron: "0 */6 * * *"
@@ -25,6 +27,9 @@ concurrency:
   group: "refresh"
   cancel-in-progress: false
 
+env:
+  DATA_BRANCH: snapshot-data
+
 jobs:
   refresh:
     name: Fetch public GitHub data
@@ -37,6 +42,30 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: "22"
+
+      # The fetch needs what is already stored: it never rewrites a history file
+      # that exists, and it falls back to the last snapshot when it cannot fetch.
+      # `ls-remote` exits with 2 only when the branch does not exist. That starts
+      # it from the files on `main`; any other failure stops here, so a network
+      # problem can never replace the stored history.
+      - name: Load the stored data
+        run: |
+          data="$RUNNER_TEMP/$DATA_BRANCH"
+          status=0
+          git ls-remote --exit-code --heads origin "refs/heads/$DATA_BRANCH" || status=$?
+          if [ "$status" -eq 0 ]; then
+            git fetch --depth=1 origin "refs/heads/$DATA_BRANCH"
+            git worktree add --detach "$data" FETCH_HEAD
+            cp "$data/src/data/snapshot.json" src/data/snapshot.json
+            cp -R "$data/data/history/." data/history/
+          elif [ "$status" -eq 2 ]; then
+            echo "No $DATA_BRANCH branch yet - starting it from the files on main."
+            git worktree add --orphan -b "$DATA_BRANCH" "$data"
+          else
+            echo "::error::Could not read $DATA_BRANCH (git exited with $status)"
+            exit "$status"
+          fi
+          echo "DATA_DIR=$data" >> "$GITHUB_ENV"
 
       # GITHUB_TOKEN gives 5,000 requests/hour and reads every public endpoint
       # this needs except `/repos/{owner}/{repo}/pages`, which requires admin on
@@ -64,6 +93,10 @@ jobs:
       - name: Commit the snapshot
         id: commit
         run: |
+          mkdir -p "$DATA_DIR/src/data" "$DATA_DIR/data/history"
+          cp src/data/snapshot.json "$DATA_DIR/src/data/snapshot.json"
+          cp -R data/history/. "$DATA_DIR/data/history/"
+          cd "$DATA_DIR"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/snapshot.json data/history/
@@ -72,7 +105,7 @@ jobs:
             exit 0
           fi
           git commit -m "chore(data): refresh snapshot (refs #1)"
-          git push
+          git push origin "HEAD:refs/heads/$DATA_BRANCH"
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       # Only a refresh that committed something publishes. The early `exit 0`

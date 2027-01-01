@@ -64,7 +64,7 @@ Brand provenance is in [docs/brand-source.md](docs/brand-source.md).
 - Astro 7 + Tailwind CSS 4.3, matching `links-dileepa-dev`. Node 22+, npm.
 - `npm run dev` · `npm run build` · `npm run preview` · `npm run check` · `npm run format`
 - `npm run fetch` refreshes `src/data/snapshot.json`. The build never calls the API — it reads
-  the committed snapshot, so a build works offline and a GitHub outage cannot fail a deploy.
+  the snapshot on disk, so a build works offline and an API outage cannot fail a deploy.
 - Deploys to GitHub Pages from `main` via Actions. **Pages must be set to build from GitHub
   Actions, not from a branch** — the legacy branch-root source serves the repository tree rather
   than the Astro build.
@@ -113,14 +113,20 @@ only for runs, deployments, and releases. That is roughly 170 REST calls per ref
 
 ### Refresh
 
-Scheduled every 6 hours, plus `workflow_dispatch`, plus push to `main`. Every page states when
-its data was last fetched — a dashboard that hides its own staleness is lying.
+Scheduled every 6 hours, plus `workflow_dispatch`, plus a push to `main` that changes the fetch
+script or the workflow. Every page states when its data was last fetched — a dashboard that hides
+its own staleness is lying.
+
+The refresh saves to the **`snapshot-data`** branch and `deploy.yml` reads from it. The snapshot
+and history on `main` stop at 2026-12-31: they are the fallback and the starting point for local
+work, so do not commit newer ones there. **Never delete `snapshot-data`** — it holds the only copy
+of the history after that date.
 
 ### History
 
-Each successful fetch commits a dated snapshot to `data/history/`. This is the one thing the
-GitHub API cannot give back: **it has no memory.** Snapshots turn point-in-time numbers into
-trend lines, and they cost a few KB a day.
+Each successful fetch commits a dated snapshot to `data/history/` on `snapshot-data`. This is the
+one thing the GitHub API cannot give back: **it has no memory.** Snapshots turn point-in-time
+numbers into trend lines, and they cost a few KB a day.
 
 Never rewrite a historical snapshot. If a fetch produces bad data, add a correction — do not
 edit the past.
@@ -275,6 +281,8 @@ conventions still apply:
   `GITHUB_TOKEN`, so the refresh commit cannot start `deploy.yml` through `on: push`. The refresh
   dispatches the deploy explicitly instead. Remove that step and the site silently stops updating
   — that is exactly what happened from 2026-09-03 until #6.
+- **The refresh cannot push to `main`.** `main` only accepts pull requests, administrators
+  included. Every refresh failed from 2026-12-31 until #12 moved the data to `snapshot-data`.
 - **A scheduled commit is still a commit.** The refresh will dominate this repo's history and
   will show up in the contribution calendar it renders. Use a consistent commit prefix so it can
   be filtered in the activity view.
