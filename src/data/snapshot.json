@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2027-01-01T14:48:27.757Z",
+    "fetchedAt": "2027-01-01T18:10:42.692Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7560,
+    "durationMs": 7802,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4740,
-      "resetAt": "2027-01-01T15:43:40.000Z"
+      "remaining": 4875,
+      "resetAt": "2027-01-01T18:48:18.000Z"
     }
   },
   "profile": {
@@ -30,12 +30,12 @@
   "contributions": {
     "from": "2025-12-27T18:30:00Z",
     "to": "2027-01-01T18:29:59Z",
-    "totalCommits": 3204,
-    "totalPullRequests": 447,
-    "totalIssues": 396,
+    "totalCommits": 3230,
+    "totalPullRequests": 459,
+    "totalIssues": 406,
     "totalRepositories": 46,
-    "privateContributions": 253,
-    "calendarTotal": 4423,
+    "privateContributions": 257,
+    "calendarTotal": 4475,
     "weeks": [
       [
         {
@@ -1989,7 +1989,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 6,
+          "count": 58,
           "weekday": 5
         }
       ]
@@ -2002,16 +2002,16 @@
     "archived": 0,
     "stars": 2,
     "languages": 26,
-    "releases": 124,
-    "workflowRuns": 587,
-    "deployments": 127,
-    "liveSites": 39,
+    "releases": 134,
+    "workflowRuns": 594,
+    "deployments": 131,
+    "liveSites": 40,
     "reposWithCi": 44
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 6872090,
+      "bytes": 6874368,
       "repos": 27,
       "share": 42.3
     },
@@ -2168,53 +2168,63 @@
   ],
   "repos": [
     {
-      "name": "dileepadev.github.io",
-      "description": "GitHub Pages site for updates.",
-      "url": "https://github.com/dileepadev/dileepadev.github.io",
-      "homepage": "https://dileepadev.github.io/",
+      "name": "learn-ai-901",
+      "description": "Lessons and practice questions for the Microsoft Certified: Azure AI Fundamentals (AI-901) exam.",
+      "url": "https://github.com/dileepadev/learn-ai-901",
+      "homepage": "https://dileepadev.github.io/learn-ai-901/",
       "isFork": false,
       "isArchived": false,
       "isTemplate": false,
       "stars": 0,
       "forks": 0,
       "watchers": null,
-      "openIssues": 0,
-      "size": 36540,
-      "primaryLanguage": "Astro",
+      "openIssues": 1,
+      "size": 1231,
+      "primaryLanguage": "TypeScript",
       "languages": [
         {
-          "name": "Astro",
-          "bytes": 92852
+          "name": "TypeScript",
+          "bytes": 733794
         },
         {
-          "name": "CSS",
-          "bytes": 59088
+          "name": "Svelte",
+          "bytes": 250898
+        },
+        {
+          "name": "Astro",
+          "bytes": 73131
         },
         {
           "name": "JavaScript",
-          "bytes": 24708
+          "bytes": 29295
         },
         {
-          "name": "TypeScript",
-          "bytes": 9521
+          "name": "CSS",
+          "bytes": 23300
         }
       ],
       "topics": [
-        "astro",
-        "dashboard",
+        "ai-901",
+        "ai-901-study-material",
+        "ai-901-test-questions",
+        "azure-901",
+        "azure-ai-fundamentals",
+        "azure-exams",
         "dileepadev",
-        "github-pages"
+        "microsoft-certification",
+        "microsoft-certification-ai-901",
+        "microsoft-foundry"
       ],
       "license": "MIT",
       "defaultBranch": "main",
-      "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2027-01-01T14:48:11Z",
-      "updatedAt": "2026-12-31T18:31:34Z",
+      "createdAt": "2026-05-01T13:43:22Z",
+      "pushedAt": "2027-01-01T18:09:58Z",
+      "updatedAt": "2026-12-31T17:31:42Z",
       "hasPages": true,
       "pages": {
-        "status": "built",
+        "status": null,
         "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/",
+        "htmlUrl": "https://dileepadev.github.io/learn-ai-901/",
         "buildType": "workflow",
         "httpsEnforced": true,
         "sourceBranch": "main"
@@ -2282,369 +2292,13 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-08-12T16:08:20Z",
-      "pushedAt": "2026-12-31T18:47:15Z",
+      "pushedAt": "2027-01-01T18:02:37Z",
       "updatedAt": "2026-08-14T19:01:48Z",
       "hasPages": true,
       "pages": {
         "status": null,
         "cname": null,
         "htmlUrl": "https://dileepadev.github.io/deploying-agentic-ai-apps-workshop/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "main"
-      }
-    },
-    {
-      "name": "gauntlet-harness",
-      "description": "Prove whether your agent setup can actually be exploited",
-      "url": "https://github.com/dileepadev/gauntlet-harness",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 1317,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 849212
-        }
-      ],
-      "topics": [
-        "ai-agents",
-        "ai-security",
-        "cli",
-        "llm-security",
-        "mcp",
-        "prompt-injection",
-        "python",
-        "red-teaming"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-08-18T16:46:58Z",
-      "pushedAt": "2026-12-31T18:36:54Z",
-      "updatedAt": "2026-12-31T18:31:35Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "devpilot",
-      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
-      "url": "https://github.com/dileepadev/devpilot",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 659,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 323649
-        }
-      ],
-      "topics": [
-        "ai-agent",
-        "cli",
-        "code-review",
-        "coding-agent",
-        "developer-tools",
-        "devops",
-        "github-actions",
-        "llm",
-        "python",
-        "supabase",
-        "terminal",
-        "vercel"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-12-13T07:51:27Z",
-      "pushedAt": "2026-12-31T18:35:16Z",
-      "updatedAt": "2026-12-13T15:23:18Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "verity-rag",
-      "description": "Evaluation-driven RAG over messy real-world PDFs: hybrid search (keyword + vectors), reranking, page-level citations, calibrated abstention, LLM-as-judge evals gated in CI, OpenTelemetry tracing. Python · FastAPI · PostgreSQL/pgvector · Next.js",
-      "url": "https://github.com/dileepadev/verity-rag",
-      "homepage": "https://verity-rag-web.vercel.app",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 3,
-      "size": 7329,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 613523
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 102219
-        },
-        {
-          "name": "CSS",
-          "bytes": 9198
-        },
-        {
-          "name": "Shell",
-          "bytes": 5143
-        },
-        {
-          "name": "Makefile",
-          "bytes": 4651
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1209
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 465
-        },
-        {
-          "name": "Mako",
-          "bytes": 415
-        }
-      ],
-      "topics": [
-        "ai-engineering",
-        "docling",
-        "evals",
-        "fastapi",
-        "generative-ai",
-        "hybrid-search",
-        "langfuse",
-        "llm",
-        "llm-evaluation",
-        "nextjs",
-        "opentelemetry",
-        "pgvector",
-        "python",
-        "rag",
-        "reranking",
-        "retrieval-augmented-generation",
-        "typescript"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-11-07T10:36:19Z",
-      "pushedAt": "2026-12-31T18:31:36Z",
-      "updatedAt": "2026-12-24T17:29:23Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "context-reader",
-      "description": "A full-stack app where users upload documents and have a natural language conversation with them.",
-      "url": "https://github.com/dileepadev/context-reader",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 1,
-      "size": 827,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 120848
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 51330
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1947
-        },
-        {
-          "name": "Shell",
-          "bytes": 1854
-        },
-        {
-          "name": "CSS",
-          "bytes": 1692
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 381
-        }
-      ],
-      "topics": [
-        "azure-openai",
-        "chromadb",
-        "docker",
-        "document-qa",
-        "fastapi",
-        "llm",
-        "nextjs",
-        "python",
-        "rag",
-        "typescript"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-03-24T17:44:33Z",
-      "pushedAt": "2026-12-31T18:31:36Z",
-      "updatedAt": "2026-12-31T18:31:35Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "relay-support-agents",
-      "description": "Multi-agent AI customer-support system that takes real actions safely: router, support, actions and escalation agents with separated privileges and typed handoffs, an MCP tool server with per-agent scopes, LangGraph orchestration, human-in-the-loop approvals, a deterministic policy engine, τ-bench-style simulated-user evals and red-teaming",
-      "url": "https://github.com/dileepadev/relay-support-agents",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 1,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 3,
-      "size": 6382,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 1214612
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 106931
-        },
-        {
-          "name": "HCL",
-          "bytes": 79414
-        },
-        {
-          "name": "Makefile",
-          "bytes": 14853
-        },
-        {
-          "name": "PLpgSQL",
-          "bytes": 11146
-        },
-        {
-          "name": "CSS",
-          "bytes": 4414
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 3094
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1995
-        },
-        {
-          "name": "Mako",
-          "bytes": 354
-        }
-      ],
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "aws",
-        "customer-support",
-        "evals",
-        "fastapi",
-        "guardrails",
-        "human-in-the-loop",
-        "langgraph",
-        "llm-security",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent-systems",
-        "nextjs",
-        "opentelemetry",
-        "prompt-injection",
-        "python",
-        "red-teaming",
-        "terraform"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-11-08T16:05:05Z",
-      "pushedAt": "2026-12-31T18:30:57Z",
-      "updatedAt": "2026-12-26T13:56:22Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "ai-snippets",
-      "description": "Official code snippets for AI model APIs, agent SDKs, and frameworks, covering LLMs, SLMs, vision, speech, embeddings, image generation, and more.",
-      "url": "https://github.com/dileepadev/ai-snippets",
-      "homepage": "https://dileepadev.github.io/ai-snippets/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 249,
-      "primaryLanguage": "Astro",
-      "languages": [
-        {
-          "name": "Astro",
-          "bytes": 72940
-        },
-        {
-          "name": "TypeScript",
-          "bytes": 34319
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 32762
-        },
-        {
-          "name": "CSS",
-          "bytes": 25014
-        }
-      ],
-      "topics": [
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "astro",
-        "code-snippets",
-        "gemini",
-        "llm",
-        "mcp",
-        "openai",
-        "python",
-        "typescript"
-      ],
-      "license": "NOASSERTION",
-      "defaultBranch": "main",
-      "createdAt": "2026-09-21T05:55:19Z",
-      "pushedAt": "2026-12-31T18:30:31Z",
-      "updatedAt": "2026-12-31T18:31:34Z",
-      "hasPages": true,
-      "pages": {
-        "status": null,
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/ai-snippets/",
         "buildType": "workflow",
         "httpsEnforced": true,
         "sourceBranch": "main"
@@ -2713,7 +2367,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-05-19T16:08:23Z",
-      "pushedAt": "2026-12-31T18:30:20Z",
+      "pushedAt": "2027-01-01T17:56:42Z",
       "updatedAt": "2026-12-31T18:31:34Z",
       "hasPages": true,
       "pages": {
@@ -2756,10 +2410,542 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2026-08-21T17:43:33Z",
-      "pushedAt": "2026-12-31T18:30:19Z",
+      "pushedAt": "2027-01-01T17:45:44Z",
       "updatedAt": "2026-12-31T18:31:34Z",
       "hasPages": false,
       "pages": null
+    },
+    {
+      "name": "foreman",
+      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
+      "url": "https://github.com/dileepadev/foreman",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 2104,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1486423
+        },
+        {
+          "name": "Shell",
+          "bytes": 5040
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1730
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "erp",
+        "fastapi",
+        "langgraph",
+        "mcp",
+        "opentelemetry",
+        "postgresql",
+        "procurement",
+        "python"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-12T11:11:27Z",
+      "pushedAt": "2027-01-01T16:23:33Z",
+      "updatedAt": "2026-12-31T18:31:34Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "relay-support-agents",
+      "description": "Multi-agent AI customer-support system that takes real actions safely: router, support, actions and escalation agents with separated privileges and typed handoffs, an MCP tool server with per-agent scopes, LangGraph orchestration, human-in-the-loop approvals, a deterministic policy engine, τ-bench-style simulated-user evals and red-teaming",
+      "url": "https://github.com/dileepadev/relay-support-agents",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 1,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 1,
+      "size": 6390,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1214612
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 106931
+        },
+        {
+          "name": "HCL",
+          "bytes": 79414
+        },
+        {
+          "name": "Makefile",
+          "bytes": 14853
+        },
+        {
+          "name": "PLpgSQL",
+          "bytes": 11146
+        },
+        {
+          "name": "CSS",
+          "bytes": 4414
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 3094
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1995
+        },
+        {
+          "name": "Mako",
+          "bytes": 354
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "aws",
+        "customer-support",
+        "evals",
+        "fastapi",
+        "guardrails",
+        "human-in-the-loop",
+        "langgraph",
+        "llm-security",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "nextjs",
+        "opentelemetry",
+        "prompt-injection",
+        "python",
+        "red-teaming",
+        "terraform"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-11-08T16:05:05Z",
+      "pushedAt": "2027-01-01T16:12:08Z",
+      "updatedAt": "2026-12-26T13:56:22Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "verity-rag",
+      "description": "Evaluation-driven RAG over messy real-world PDFs: hybrid search (keyword + vectors), reranking, page-level citations, calibrated abstention, LLM-as-judge evals gated in CI, OpenTelemetry tracing. Python · FastAPI · PostgreSQL/pgvector · Next.js",
+      "url": "https://github.com/dileepadev/verity-rag",
+      "homepage": "https://verity-rag-web.vercel.app",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 1,
+      "size": 7517,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 613523
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 102219
+        },
+        {
+          "name": "CSS",
+          "bytes": 9198
+        },
+        {
+          "name": "Shell",
+          "bytes": 5143
+        },
+        {
+          "name": "Makefile",
+          "bytes": 4651
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1209
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 465
+        },
+        {
+          "name": "Mako",
+          "bytes": 415
+        }
+      ],
+      "topics": [
+        "ai-engineering",
+        "docling",
+        "evals",
+        "fastapi",
+        "generative-ai",
+        "hybrid-search",
+        "langfuse",
+        "llm",
+        "llm-evaluation",
+        "nextjs",
+        "opentelemetry",
+        "pgvector",
+        "python",
+        "rag",
+        "reranking",
+        "retrieval-augmented-generation",
+        "typescript"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-11-07T10:36:19Z",
+      "pushedAt": "2027-01-01T15:49:07Z",
+      "updatedAt": "2026-12-24T17:29:23Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "python-markdown-to-pdf",
+      "description": "Convert Markdown files to styled PDF documents from the command line, with Python and WeasyPrint.",
+      "url": "https://github.com/dileepadev/python-markdown-to-pdf",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 150,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 7667
+        },
+        {
+          "name": "CSS",
+          "bytes": 1149
+        }
+      ],
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "dileepadev",
+        "markdown",
+        "markdown-to-pdf",
+        "pdf",
+        "pdf-generation",
+        "python",
+        "weasyprint"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-02-06T17:33:15Z",
+      "pushedAt": "2027-01-01T15:38:43Z",
+      "updatedAt": "2026-12-31T17:31:42Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "gauntlet-harness",
+      "description": "Prove whether your agent setup can actually be exploited",
+      "url": "https://github.com/dileepadev/gauntlet-harness",
+      "homepage": "https://pypi.org/project/gauntlet-harness/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 1420,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 849760
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cli",
+        "llm-security",
+        "mcp",
+        "prompt-injection",
+        "python",
+        "red-teaming"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-08-18T16:46:58Z",
+      "pushedAt": "2027-01-01T15:31:41Z",
+      "updatedAt": "2027-01-01T15:30:59Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "api-dileepa-dev",
+      "description": "This API provides access to @dileepadev's personal and other related data.",
+      "url": "https://github.com/dileepadev/api-dileepa-dev",
+      "homepage": "https://api.dileepa.dev",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 972,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 475217
+        }
+      ],
+      "topics": [
+        "api-example",
+        "dileepadev",
+        "nestjs"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-01-02T17:22:16Z",
+      "pushedAt": "2027-01-01T15:06:23Z",
+      "updatedAt": "2026-11-02T19:07:24Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "dileepadev.github.io",
+      "description": "GitHub Pages site for updates.",
+      "url": "https://github.com/dileepadev/dileepadev.github.io",
+      "homepage": "https://dileepadev.github.io/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 36608,
+      "primaryLanguage": "Astro",
+      "languages": [
+        {
+          "name": "Astro",
+          "bytes": 92852
+        },
+        {
+          "name": "CSS",
+          "bytes": 59088
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 24708
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 9521
+        }
+      ],
+      "topics": [
+        "astro",
+        "dashboard",
+        "dileepadev",
+        "github-pages"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2025-12-24T15:24:10Z",
+      "pushedAt": "2027-01-01T14:50:17Z",
+      "updatedAt": "2026-12-31T18:31:34Z",
+      "hasPages": true,
+      "pages": {
+        "status": "built",
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
+    },
+    {
+      "name": "devpilot",
+      "description": "A command-line software engineering agent: repo assistant, deploy doctor and code reviewer in one.",
+      "url": "https://github.com/dileepadev/devpilot",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 659,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 323649
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "cli",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "devops",
+        "github-actions",
+        "llm",
+        "python",
+        "supabase",
+        "terminal",
+        "vercel"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-12-13T07:51:27Z",
+      "pushedAt": "2026-12-31T18:35:16Z",
+      "updatedAt": "2026-12-13T15:23:18Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "context-reader",
+      "description": "A full-stack app where users upload documents and have a natural language conversation with them.",
+      "url": "https://github.com/dileepadev/context-reader",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 1,
+      "size": 827,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 120848
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 51330
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1947
+        },
+        {
+          "name": "Shell",
+          "bytes": 1854
+        },
+        {
+          "name": "CSS",
+          "bytes": 1692
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 381
+        }
+      ],
+      "topics": [
+        "azure-openai",
+        "chromadb",
+        "docker",
+        "document-qa",
+        "fastapi",
+        "llm",
+        "nextjs",
+        "python",
+        "rag",
+        "typescript"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-03-24T17:44:33Z",
+      "pushedAt": "2026-12-31T18:31:36Z",
+      "updatedAt": "2026-12-31T18:31:35Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "ai-snippets",
+      "description": "Official code snippets for AI model APIs, agent SDKs, and frameworks, covering LLMs, SLMs, vision, speech, embeddings, image generation, and more.",
+      "url": "https://github.com/dileepadev/ai-snippets",
+      "homepage": "https://dileepadev.github.io/ai-snippets/",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 249,
+      "primaryLanguage": "Astro",
+      "languages": [
+        {
+          "name": "Astro",
+          "bytes": 72940
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 34319
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 32762
+        },
+        {
+          "name": "CSS",
+          "bytes": 25014
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "astro",
+        "code-snippets",
+        "gemini",
+        "llm",
+        "mcp",
+        "openai",
+        "python",
+        "typescript"
+      ],
+      "license": "NOASSERTION",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-21T05:55:19Z",
+      "pushedAt": "2026-12-31T18:30:31Z",
+      "updatedAt": "2026-12-31T18:31:34Z",
+      "hasPages": true,
+      "pages": {
+        "status": null,
+        "cname": null,
+        "htmlUrl": "https://dileepadev.github.io/ai-snippets/",
+        "buildType": "workflow",
+        "httpsEnforced": true,
+        "sourceBranch": "main"
+      }
     },
     {
       "name": "qa-test-pilot",
@@ -2843,39 +3029,6 @@
       "createdAt": "2026-01-02T17:24:46Z",
       "pushedAt": "2026-12-31T18:30:19Z",
       "updatedAt": "2026-11-02T08:59:42Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "api-dileepa-dev",
-      "description": "This API provides access to @dileepadev's personal and other related data.",
-      "url": "https://github.com/dileepadev/api-dileepa-dev",
-      "homepage": "https://api.dileepa.dev",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 871,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 475217
-        }
-      ],
-      "topics": [
-        "api-example",
-        "dileepadev",
-        "nestjs"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-01-02T17:22:16Z",
-      "pushedAt": "2026-12-31T18:30:19Z",
-      "updatedAt": "2026-11-02T19:07:24Z",
       "hasPages": false,
       "pages": null
     },
@@ -3292,53 +3445,6 @@
       "pages": null
     },
     {
-      "name": "foreman",
-      "description": "Enterprise agent platform with deterministic business rules, idempotent writes, and full audit traces.",
-      "url": "https://github.com/dileepadev/foreman",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 1904,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 1484693
-        },
-        {
-          "name": "Shell",
-          "bytes": 5040
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 1730
-        }
-      ],
-      "topics": [
-        "ai-agents",
-        "erp",
-        "fastapi",
-        "langgraph",
-        "mcp",
-        "opentelemetry",
-        "postgresql",
-        "procurement",
-        "python"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-09-12T11:11:27Z",
-      "pushedAt": "2026-12-31T18:23:26Z",
-      "updatedAt": "2026-12-31T18:31:34Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
       "name": "mender-experiment",
       "description": "A small Python invoicing library that exists to be broken, so Mender can prove its fixes on a real GitHub repository",
       "url": "https://github.com/dileepadev/mender-experiment",
@@ -3460,49 +3566,6 @@
       "defaultBranch": "main",
       "createdAt": "2026-02-05T17:40:40Z",
       "pushedAt": "2026-12-31T17:41:10Z",
-      "updatedAt": "2026-12-31T17:31:42Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
-      "name": "python-markdown-to-pdf",
-      "description": "Convert Markdown files to styled PDF documents from the command line, with Python and WeasyPrint.",
-      "url": "https://github.com/dileepadev/python-markdown-to-pdf",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 104,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 7667
-        },
-        {
-          "name": "CSS",
-          "bytes": 1149
-        }
-      ],
-      "topics": [
-        "cli",
-        "command-line-tool",
-        "dileepadev",
-        "markdown",
-        "markdown-to-pdf",
-        "pdf",
-        "pdf-generation",
-        "python",
-        "weasyprint"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-02-06T17:33:15Z",
-      "pushedAt": "2026-12-31T17:40:28Z",
       "updatedAt": "2026-12-31T17:31:42Z",
       "hasPages": false,
       "pages": null
@@ -3906,69 +3969,6 @@
       "updatedAt": "2026-12-31T17:33:41Z",
       "hasPages": false,
       "pages": null
-    },
-    {
-      "name": "learn-ai-901",
-      "description": "Lessons and practice questions for the Microsoft Certified: Azure AI Fundamentals (AI-901) exam.",
-      "url": "https://github.com/dileepadev/learn-ai-901",
-      "homepage": "https://dileepadev.github.io/learn-ai-901/",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 1231,
-      "primaryLanguage": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "bytes": 733794
-        },
-        {
-          "name": "Svelte",
-          "bytes": 250898
-        },
-        {
-          "name": "Astro",
-          "bytes": 73131
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 29295
-        },
-        {
-          "name": "CSS",
-          "bytes": 23300
-        }
-      ],
-      "topics": [
-        "ai-901",
-        "ai-901-study-material",
-        "ai-901-test-questions",
-        "azure-901",
-        "azure-ai-fundamentals",
-        "azure-exams",
-        "dileepadev",
-        "microsoft-certification",
-        "microsoft-certification-ai-901",
-        "microsoft-foundry"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-05-01T13:43:22Z",
-      "pushedAt": "2026-12-31T17:34:12Z",
-      "updatedAt": "2026-12-31T17:31:42Z",
-      "hasPages": true,
-      "pages": {
-        "status": null,
-        "cname": null,
-        "htmlUrl": "https://dileepadev.github.io/learn-ai-901/",
-        "buildType": "workflow",
-        "httpsEnforced": true,
-        "sourceBranch": "main"
-      }
     },
     {
       "name": "learn-microsoft-foundry",
@@ -5351,28 +5351,321 @@
       "repo": "dileepadev.github.io",
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
-      "successRate": 67,
-      "medianDurationMs": 25500,
+      "successRate": 68,
+      "medianDurationMs": 27500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 53154131545,
-        "name": "Deploy to Pages",
-        "workflow": "deploy.yml",
-        "runNumber": 271,
-        "event": "push",
+        "id": 53178403499,
+        "name": "Refresh snapshot",
+        "workflow": "refresh-data.yml",
+        "runNumber": 477,
+        "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
         "sha": "b6ece11",
-        "createdAt": "2027-01-01T14:48:14Z",
-        "startedAt": "2027-01-01T14:48:14Z",
-        "updatedAt": "2027-01-01T14:48:17Z",
+        "createdAt": "2027-01-01T18:10:26Z",
+        "startedAt": "2027-01-01T18:10:26Z",
+        "updatedAt": "2027-01-01T18:10:29Z",
         "durationMs": 3000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53154131545"
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53178403499"
+      },
+      "workflows": [
+        "refresh-data.yml",
+        "deploy.yml"
+      ]
+    },
+    {
+      "repo": "learn-ai-901",
+      "url": "https://github.com/dileepadev/learn-ai-901",
+      "runs": 20,
+      "successRate": 58,
+      "medianDurationMs": 74500,
+      "lastRun": {
+        "repo": "learn-ai-901",
+        "id": 53178344993,
+        "name": "Deploy to GitHub Pages",
+        "workflow": "deploy.yml",
+        "runNumber": 9,
+        "event": "push",
+        "status": "in_progress",
+        "conclusion": null,
+        "branch": "main",
+        "sha": "5219aba",
+        "createdAt": "2027-01-01T18:10:01Z",
+        "startedAt": "2027-01-01T18:10:01Z",
+        "updatedAt": "2027-01-01T18:10:15Z",
+        "durationMs": 14000,
+        "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/53178344993"
       },
       "workflows": [
         "deploy.yml",
-        "refresh-data.yml"
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "deploying-agentic-ai-apps-workshop",
+      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop",
+      "runs": 20,
+      "successRate": 85,
+      "medianDurationMs": 53000,
+      "lastRun": {
+        "repo": "deploying-agentic-ai-apps-workshop",
+        "id": 53177199375,
+        "name": "Deploy workshop site to GitHub Pages",
+        "workflow": "deploy-pages.yml",
+        "runNumber": 17,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "3146d5e",
+        "createdAt": "2027-01-01T18:00:42Z",
+        "startedAt": "2027-01-01T18:00:42Z",
+        "updatedAt": "2027-01-01T18:01:39Z",
+        "durationMs": 57000,
+        "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53177199375"
+      },
+      "workflows": [
+        "deploy-pages.yml",
+        "ci.yml",
+        "deploy-vercel.yml",
+        "deploy-fastapi-cloud.yml",
+        "dynamic/copilot-swe-agent/copilot"
+      ]
+    },
+    {
+      "repo": "microsoft-agent-framework-workshop",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop",
+      "runs": 20,
+      "successRate": 90,
+      "medianDurationMs": 46500,
+      "lastRun": {
+        "repo": "microsoft-agent-framework-workshop",
+        "id": 53176472857,
+        "name": "Deploy Docs to GitHub Pages",
+        "workflow": "docs.yml",
+        "runNumber": 9,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "3596768",
+        "createdAt": "2027-01-01T17:54:32Z",
+        "startedAt": "2027-01-01T17:54:32Z",
+        "updatedAt": "2027-01-01T17:55:27Z",
+        "durationMs": 55000,
+        "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/53176472857"
+      },
+      "workflows": [
+        "docs.yml",
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "ml-dataset-health-api",
+      "url": "https://github.com/dileepadev/ml-dataset-health-api",
+      "runs": 13,
+      "successRate": 100,
+      "medianDurationMs": 27000,
+      "lastRun": {
+        "repo": "ml-dataset-health-api",
+        "id": 53175222649,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 13,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "6305f6c",
+        "createdAt": "2027-01-01T17:44:03Z",
+        "startedAt": "2027-01-01T17:44:03Z",
+        "updatedAt": "2027-01-01T17:44:23Z",
+        "durationMs": 20000,
+        "url": "https://github.com/dileepadev/ml-dataset-health-api/actions/runs/53175222649"
+      },
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "foreman",
+      "url": "https://github.com/dileepadev/foreman",
+      "runs": 20,
+      "successRate": 90,
+      "medianDurationMs": 476500,
+      "lastRun": {
+        "repo": "foreman",
+        "id": 53165438057,
+        "name": "release",
+        "workflow": "release.yml",
+        "runNumber": 5,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "v0.1.1",
+        "sha": "428ce2c",
+        "createdAt": "2027-01-01T16:23:35Z",
+        "startedAt": "2027-01-01T16:23:35Z",
+        "updatedAt": "2027-01-01T17:36:01Z",
+        "durationMs": 4346000,
+        "url": "https://github.com/dileepadev/foreman/actions/runs/53165438057"
+      },
+      "workflows": [
+        "release.yml",
+        "ci.yml",
+        "eval.yml",
+        "dynamic/dependabot/dependabot-updates"
+      ]
+    },
+    {
+      "repo": "relay-support-agents",
+      "url": "https://github.com/dileepadev/relay-support-agents",
+      "runs": 20,
+      "successRate": 90,
+      "medianDurationMs": 61000,
+      "lastRun": {
+        "repo": "relay-support-agents",
+        "id": 53164079726,
+        "name": "Release SBOM",
+        "workflow": "sbom.yml",
+        "runNumber": 4,
+        "event": "release",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "v1.0.1",
+        "sha": "cf2c1f1",
+        "createdAt": "2027-01-01T16:12:33Z",
+        "startedAt": "2027-01-01T16:12:33Z",
+        "updatedAt": "2027-01-01T16:13:30Z",
+        "durationMs": 57000,
+        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53164079726"
+      },
+      "workflows": [
+        "sbom.yml",
+        "dynamic/dependabot/update-graph",
+        "deploy.yml",
+        "security.yml",
+        "ci.yml",
+        "dynamic/github-code-scanning/codeql",
+        "dynamic/dependabot/dependabot-updates"
+      ]
+    },
+    {
+      "repo": "verity-rag",
+      "url": "https://github.com/dileepadev/verity-rag",
+      "runs": 20,
+      "successRate": 100,
+      "medianDurationMs": 61500,
+      "lastRun": {
+        "repo": "verity-rag",
+        "id": 53161159614,
+        "name": "deploy",
+        "workflow": "deploy.yml",
+        "runNumber": 38,
+        "event": "workflow_run",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "52dc528",
+        "createdAt": "2027-01-01T15:48:10Z",
+        "startedAt": "2027-01-01T15:48:10Z",
+        "updatedAt": "2027-01-01T15:53:28Z",
+        "durationMs": 318000,
+        "url": "https://github.com/dileepadev/verity-rag/actions/runs/53161159614"
+      },
+      "workflows": [
+        "deploy.yml",
+        "dynamic/dependabot/update-graph",
+        "security.yml",
+        "ci.yml",
+        "codeql.yml",
+        "evals.yml",
+        "dynamic/dependabot/dependabot-updates"
+      ]
+    },
+    {
+      "repo": "python-markdown-to-pdf",
+      "url": "https://github.com/dileepadev/python-markdown-to-pdf",
+      "runs": 11,
+      "successRate": 100,
+      "medianDurationMs": 29000,
+      "lastRun": {
+        "repo": "python-markdown-to-pdf",
+        "id": 53159943911,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 11,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "58f8b74",
+        "createdAt": "2027-01-01T15:37:50Z",
+        "startedAt": "2027-01-01T15:37:50Z",
+        "updatedAt": "2027-01-01T15:38:10Z",
+        "durationMs": 20000,
+        "url": "https://github.com/dileepadev/python-markdown-to-pdf/actions/runs/53159943911"
+      },
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "gauntlet-harness",
+      "url": "https://github.com/dileepadev/gauntlet-harness",
+      "runs": 20,
+      "successRate": 90,
+      "medianDurationMs": 72500,
+      "lastRun": {
+        "repo": "gauntlet-harness",
+        "id": 53159188401,
+        "name": "CI",
+        "workflow": "ci.yml",
+        "runNumber": 24,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "0a3490a",
+        "createdAt": "2027-01-01T15:31:29Z",
+        "startedAt": "2027-01-01T15:31:29Z",
+        "updatedAt": "2027-01-01T15:32:42Z",
+        "durationMs": 73000,
+        "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53159188401"
+      },
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ]
+    },
+    {
+      "repo": "api-dileepa-dev",
+      "url": "https://github.com/dileepadev/api-dileepa-dev",
+      "runs": 20,
+      "successRate": 100,
+      "medianDurationMs": 79500,
+      "lastRun": {
+        "repo": "api-dileepa-dev",
+        "id": 53155890712,
+        "name": "Deploy",
+        "workflow": "deploy.yml",
+        "runNumber": 10,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "63d0e65",
+        "createdAt": "2027-01-01T15:03:45Z",
+        "startedAt": "2027-01-01T15:03:45Z",
+        "updatedAt": "2027-01-01T15:05:05Z",
+        "durationMs": 80000,
+        "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53155890712"
+      },
+      "workflows": [
+        "deploy.yml",
+        "ci.yml"
       ]
     },
     {
@@ -5406,36 +5699,6 @@
       ]
     },
     {
-      "repo": "foreman",
-      "url": "https://github.com/dileepadev/foreman",
-      "runs": 20,
-      "successRate": 90,
-      "medianDurationMs": 685500,
-      "lastRun": {
-        "repo": "foreman",
-        "id": 53075688471,
-        "name": "eval",
-        "workflow": "eval.yml",
-        "runNumber": 6,
-        "event": "schedule",
-        "status": "completed",
-        "conclusion": "failure",
-        "branch": "main",
-        "sha": "3113190",
-        "createdAt": "2027-01-01T02:26:03Z",
-        "startedAt": "2027-01-01T02:26:03Z",
-        "updatedAt": "2027-01-01T02:35:00Z",
-        "durationMs": 537000,
-        "url": "https://github.com/dileepadev/foreman/actions/runs/53075688471"
-      },
-      "workflows": [
-        "eval.yml",
-        "release.yml",
-        "ci.yml",
-        "dynamic/dependabot/dependabot-updates"
-      ]
-    },
-    {
       "repo": "cinewave-demo-agent-cli",
       "url": "https://github.com/dileepadev/cinewave-demo-agent-cli",
       "runs": 18,
@@ -5465,33 +5728,6 @@
       ]
     },
     {
-      "repo": "gauntlet-harness",
-      "url": "https://github.com/dileepadev/gauntlet-harness",
-      "runs": 18,
-      "successRate": 72,
-      "medianDurationMs": 76000,
-      "lastRun": {
-        "repo": "gauntlet-harness",
-        "id": 53018291497,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 18,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "b0cec81",
-        "createdAt": "2026-12-31T18:36:55Z",
-        "startedAt": "2026-12-31T18:36:55Z",
-        "updatedAt": "2026-12-31T18:38:11Z",
-        "durationMs": 76000,
-        "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53018291497"
-      },
-      "workflows": [
-        "ci.yml"
-      ]
-    },
-    {
       "repo": "devpilot",
       "url": "https://github.com/dileepadev/devpilot",
       "runs": 20,
@@ -5517,73 +5753,6 @@
       "workflows": [
         "codeql.yml",
         "tests.yml"
-      ]
-    },
-    {
-      "repo": "relay-support-agents",
-      "url": "https://github.com/dileepadev/relay-support-agents",
-      "runs": 20,
-      "successRate": 85,
-      "medianDurationMs": 99000,
-      "lastRun": {
-        "repo": "relay-support-agents",
-        "id": 53017459804,
-        "name": "Security",
-        "workflow": "security.yml",
-        "runNumber": 60,
-        "event": "pull_request",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "dependabot/npm_and_yarn/web/isaacs/nonrecursive-glob-match-1.1.14",
-        "sha": "5c29f73",
-        "createdAt": "2026-12-31T18:31:03Z",
-        "startedAt": "2026-12-31T18:31:03Z",
-        "updatedAt": "2026-12-31T18:32:03Z",
-        "durationMs": 60000,
-        "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53017459804"
-      },
-      "workflows": [
-        "security.yml",
-        "ci.yml",
-        "dynamic/dependabot/dependabot-updates",
-        "sbom.yml",
-        "dynamic/dependabot/update-graph",
-        "deploy.yml",
-        "dynamic/github-code-scanning/codeql",
-        "evals.yml"
-      ]
-    },
-    {
-      "repo": "verity-rag",
-      "url": "https://github.com/dileepadev/verity-rag",
-      "runs": 20,
-      "successRate": 100,
-      "medianDurationMs": 92000,
-      "lastRun": {
-        "repo": "verity-rag",
-        "id": 53016942232,
-        "name": "ci",
-        "workflow": "ci.yml",
-        "runNumber": 228,
-        "event": "pull_request",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "dependabot/npm_and_yarn/web/isaacs/nonrecursive-glob-match-1.1.14",
-        "sha": "8aea064",
-        "createdAt": "2026-12-31T18:27:24Z",
-        "startedAt": "2026-12-31T18:27:24Z",
-        "updatedAt": "2026-12-31T18:29:07Z",
-        "durationMs": 103000,
-        "url": "https://github.com/dileepadev/verity-rag/actions/runs/53016942232"
-      },
-      "workflows": [
-        "ci.yml",
-        "security.yml",
-        "codeql.yml",
-        "evals.yml",
-        "dynamic/dependabot/dependabot-updates",
-        "deploy.yml",
-        "dynamic/dependabot/update-graph"
       ]
     },
     {
@@ -5700,34 +5869,6 @@
       ]
     },
     {
-      "repo": "microsoft-agent-framework-workshop",
-      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop",
-      "runs": 20,
-      "successRate": 90,
-      "medianDurationMs": 51000,
-      "lastRun": {
-        "repo": "microsoft-agent-framework-workshop",
-        "id": 53015935397,
-        "name": "Deploy Docs to GitHub Pages",
-        "workflow": "docs.yml",
-        "runNumber": 8,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "31be2e6",
-        "createdAt": "2026-12-31T18:20:21Z",
-        "startedAt": "2026-12-31T18:20:21Z",
-        "updatedAt": "2026-12-31T18:23:05Z",
-        "durationMs": 164000,
-        "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/53015935397"
-      },
-      "workflows": [
-        "docs.yml",
-        "ci.yml"
-      ]
-    },
-    {
       "repo": "qa-test-pilot",
       "url": "https://github.com/dileepadev/qa-test-pilot",
       "runs": 20,
@@ -5810,34 +5951,6 @@
       ]
     },
     {
-      "repo": "api-dileepa-dev",
-      "url": "https://github.com/dileepadev/api-dileepa-dev",
-      "runs": 20,
-      "successRate": 100,
-      "medianDurationMs": 4763042500,
-      "lastRun": {
-        "repo": "api-dileepa-dev",
-        "id": 53015940117,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 66,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "0c62a88",
-        "createdAt": "2026-12-31T18:20:23Z",
-        "startedAt": "2026-12-31T18:20:23Z",
-        "updatedAt": "2026-12-31T18:21:49Z",
-        "durationMs": 86000,
-        "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53015940117"
-      },
-      "workflows": [
-        "ci.yml",
-        "deploy.yml"
-      ]
-    },
-    {
       "repo": "links-dileepa-dev",
       "url": "https://github.com/dileepadev/links-dileepa-dev",
       "runs": 5,
@@ -5890,64 +6003,6 @@
       "workflows": [
         "dynamic/dependabot/dependabot-updates",
         "codeql.yml",
-        "ci.yml"
-      ]
-    },
-    {
-      "repo": "deploying-agentic-ai-apps-workshop",
-      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop",
-      "runs": 20,
-      "successRate": 85,
-      "medianDurationMs": 5370768000,
-      "lastRun": {
-        "repo": "deploying-agentic-ai-apps-workshop",
-        "id": 53015914035,
-        "name": "Deploy workshop site to GitHub Pages",
-        "workflow": "deploy-pages.yml",
-        "runNumber": 16,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "0149391",
-        "createdAt": "2026-12-31T18:20:13Z",
-        "startedAt": "2026-12-31T18:20:13Z",
-        "updatedAt": "2026-12-31T18:21:40Z",
-        "durationMs": 87000,
-        "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53015914035"
-      },
-      "workflows": [
-        "deploy-pages.yml",
-        "deploy-vercel.yml",
-        "deploy-fastapi-cloud.yml",
-        "ci.yml",
-        "dynamic/copilot-swe-agent/copilot"
-      ]
-    },
-    {
-      "repo": "ml-dataset-health-api",
-      "url": "https://github.com/dileepadev/ml-dataset-health-api",
-      "runs": 11,
-      "successRate": 100,
-      "medianDurationMs": 27000,
-      "lastRun": {
-        "repo": "ml-dataset-health-api",
-        "id": 53015941023,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 11,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "0c84cda",
-        "createdAt": "2026-12-31T18:20:23Z",
-        "startedAt": "2026-12-31T18:20:23Z",
-        "updatedAt": "2026-12-31T18:21:23Z",
-        "durationMs": 60000,
-        "url": "https://github.com/dileepadev/ml-dataset-health-api/actions/runs/53015941023"
-      },
-      "workflows": [
         "ci.yml"
       ]
     },
@@ -6032,33 +6087,6 @@
         "updatedAt": "2026-12-31T17:41:17Z",
         "durationMs": 32000,
         "url": "https://github.com/dileepadev/python-certificate-generator/actions/runs/53010269760"
-      },
-      "workflows": [
-        "ci.yml"
-      ]
-    },
-    {
-      "repo": "python-markdown-to-pdf",
-      "url": "https://github.com/dileepadev/python-markdown-to-pdf",
-      "runs": 9,
-      "successRate": 100,
-      "medianDurationMs": 29000,
-      "lastRun": {
-        "repo": "python-markdown-to-pdf",
-        "id": 53010172895,
-        "name": "CI",
-        "workflow": "ci.yml",
-        "runNumber": 9,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "6e8bb76",
-        "createdAt": "2026-12-31T17:40:05Z",
-        "startedAt": "2026-12-31T17:40:05Z",
-        "updatedAt": "2026-12-31T17:40:47Z",
-        "durationMs": 42000,
-        "url": "https://github.com/dileepadev/python-markdown-to-pdf/actions/runs/53010172895"
       },
       "workflows": [
         "ci.yml"
@@ -6310,34 +6338,6 @@
       "workflows": [
         "ci.yml",
         "copilot-setup-steps.yml"
-      ]
-    },
-    {
-      "repo": "learn-ai-901",
-      "url": "https://github.com/dileepadev/learn-ai-901",
-      "runs": 19,
-      "successRate": 53,
-      "medianDurationMs": 76000,
-      "lastRun": {
-        "repo": "learn-ai-901",
-        "id": 53008949322,
-        "name": "Deploy to GitHub Pages",
-        "workflow": "deploy.yml",
-        "runNumber": 8,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "fb47106",
-        "createdAt": "2026-12-31T17:31:31Z",
-        "startedAt": "2026-12-31T17:31:31Z",
-        "updatedAt": "2026-12-31T17:32:22Z",
-        "durationMs": 51000,
-        "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/53008949322"
-      },
-      "workflows": [
-        "deploy.yml",
-        "ci.yml"
       ]
     },
     {
@@ -6741,15 +6741,15 @@
   ],
   "live": [
     {
-      "repo": "dileepadev.github.io",
-      "url": "https://dileepadev.github.io/",
-      "homepage": "https://dileepadev.github.io/",
+      "repo": "learn-ai-901",
+      "url": "https://dileepadev.github.io/learn-ai-901/",
+      "homepage": "https://dileepadev.github.io/learn-ai-901/",
       "hasPages": true,
       "cname": null,
-      "status": "built",
+      "status": null,
       "buildType": "workflow",
-      "lastDeployedAt": "2027-01-01T14:47:45Z",
-      "pushedAt": "2027-01-01T14:48:11Z"
+      "lastDeployedAt": "2026-12-31T17:32:08Z",
+      "pushedAt": "2027-01-01T18:09:58Z"
     },
     {
       "repo": "deploying-agentic-ai-apps-workshop",
@@ -6760,7 +6760,18 @@
       "status": null,
       "buildType": "workflow",
       "lastDeployedAt": "2026-12-31T18:20:13Z",
-      "pushedAt": "2026-12-31T18:47:15Z"
+      "pushedAt": "2027-01-01T18:02:37Z"
+    },
+    {
+      "repo": "microsoft-agent-framework-workshop",
+      "url": "https://dileepadev.github.io/microsoft-agent-framework-workshop/",
+      "homepage": "https://dileepadev.github.io/microsoft-agent-framework-workshop/",
+      "hasPages": true,
+      "cname": null,
+      "status": "built",
+      "buildType": "workflow",
+      "lastDeployedAt": "2027-01-01T17:55:16Z",
+      "pushedAt": "2027-01-01T17:56:42Z"
     },
     {
       "repo": "verity-rag",
@@ -6771,7 +6782,40 @@
       "status": null,
       "buildType": null,
       "lastDeployedAt": null,
-      "pushedAt": "2026-12-31T18:31:36Z"
+      "pushedAt": "2027-01-01T15:49:07Z"
+    },
+    {
+      "repo": "gauntlet-harness",
+      "url": "https://pypi.org/project/gauntlet-harness/",
+      "homepage": "https://pypi.org/project/gauntlet-harness/",
+      "hasPages": false,
+      "cname": null,
+      "status": null,
+      "buildType": null,
+      "lastDeployedAt": "2027-01-01T15:27:26Z",
+      "pushedAt": "2027-01-01T15:31:41Z"
+    },
+    {
+      "repo": "api-dileepa-dev",
+      "url": "https://api.dileepa.dev",
+      "homepage": "https://api.dileepa.dev",
+      "hasPages": false,
+      "cname": null,
+      "status": null,
+      "buildType": null,
+      "lastDeployedAt": "2027-01-01T15:03:46Z",
+      "pushedAt": "2027-01-01T15:06:23Z"
+    },
+    {
+      "repo": "dileepadev.github.io",
+      "url": "https://dileepadev.github.io/",
+      "homepage": "https://dileepadev.github.io/",
+      "hasPages": true,
+      "cname": null,
+      "status": "built",
+      "buildType": "workflow",
+      "lastDeployedAt": "2027-01-01T14:49:04Z",
+      "pushedAt": "2027-01-01T14:50:17Z"
     },
     {
       "repo": "ai-snippets",
@@ -6785,17 +6829,6 @@
       "pushedAt": "2026-12-31T18:30:31Z"
     },
     {
-      "repo": "microsoft-agent-framework-workshop",
-      "url": "https://dileepadev.github.io/microsoft-agent-framework-workshop/",
-      "homepage": "https://dileepadev.github.io/microsoft-agent-framework-workshop/",
-      "hasPages": true,
-      "cname": null,
-      "status": "built",
-      "buildType": "workflow",
-      "lastDeployedAt": "2026-12-31T18:21:07Z",
-      "pushedAt": "2026-12-31T18:30:20Z"
-    },
-    {
       "repo": "dileepa-dev",
       "url": "https://dileepa.dev",
       "homepage": "https://dileepa.dev",
@@ -6804,17 +6837,6 @@
       "status": null,
       "buildType": null,
       "lastDeployedAt": "2026-12-31T18:21:36Z",
-      "pushedAt": "2026-12-31T18:30:19Z"
-    },
-    {
-      "repo": "api-dileepa-dev",
-      "url": "https://api.dileepa.dev",
-      "homepage": "https://api.dileepa.dev",
-      "hasPages": false,
-      "cname": null,
-      "status": null,
-      "buildType": null,
-      "lastDeployedAt": "2026-12-31T18:20:24Z",
       "pushedAt": "2026-12-31T18:30:19Z"
     },
     {
@@ -6926,17 +6948,6 @@
       "buildType": "workflow",
       "lastDeployedAt": "2026-12-31T17:35:47Z",
       "pushedAt": "2026-12-31T17:35:30Z"
-    },
-    {
-      "repo": "learn-ai-901",
-      "url": "https://dileepadev.github.io/learn-ai-901/",
-      "homepage": "https://dileepadev.github.io/learn-ai-901/",
-      "hasPages": true,
-      "cname": null,
-      "status": null,
-      "buildType": "workflow",
-      "lastDeployedAt": "2026-12-31T17:32:08Z",
-      "pushedAt": "2026-12-31T17:34:12Z"
     },
     {
       "repo": "learn-az-900",
@@ -7172,6 +7183,86 @@
   ],
   "releases": [
     {
+      "repo": "deploying-agentic-ai-apps-workshop",
+      "tag": "v1.0.2",
+      "name": "v1.0.2",
+      "publishedAt": "2027-01-01T18:02:15Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/releases/tag/v1.0.2"
+    },
+    {
+      "repo": "microsoft-agent-framework-workshop",
+      "tag": "v2.1",
+      "name": "v2.1",
+      "publishedAt": "2027-01-01T17:55:55Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/releases/tag/v2.1"
+    },
+    {
+      "repo": "ml-dataset-health-api",
+      "tag": "v0.1.1",
+      "name": "v0.1.1",
+      "publishedAt": "2027-01-01T17:44:47Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/ml-dataset-health-api/releases/tag/v0.1.1"
+    },
+    {
+      "repo": "foreman",
+      "tag": "v0.1.1",
+      "name": "v0.1.1",
+      "publishedAt": "2027-01-01T17:35:48Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/foreman/releases/tag/v0.1.1"
+    },
+    {
+      "repo": "relay-support-agents",
+      "tag": "v1.0.1",
+      "name": "v1.0.1",
+      "publishedAt": "2027-01-01T16:12:31Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/relay-support-agents/releases/tag/v1.0.1"
+    },
+    {
+      "repo": "verity-rag",
+      "tag": "v1.0.1",
+      "name": "v1.0.1",
+      "publishedAt": "2027-01-01T15:48:36Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/verity-rag/releases/tag/v1.0.1"
+    },
+    {
+      "repo": "python-markdown-to-pdf",
+      "tag": "v0.1.1",
+      "name": "v0.1.1",
+      "publishedAt": "2027-01-01T15:38:27Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/python-markdown-to-pdf/releases/tag/v0.1.1"
+    },
+    {
+      "repo": "gauntlet-harness",
+      "tag": "v0.1.0",
+      "name": "v0.1.0",
+      "publishedAt": "2027-01-01T15:27:13Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/gauntlet-harness/releases/tag/v0.1.0"
+    },
+    {
+      "repo": "api-dileepa-dev",
+      "tag": "v2.1.2",
+      "name": "v2.1.2",
+      "publishedAt": "2027-01-01T15:06:05Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/api-dileepa-dev/releases/tag/v2.1.2"
+    },
+    {
+      "repo": "dileepadev.github.io",
+      "tag": "v2.1.2",
+      "name": "v2.1.2",
+      "publishedAt": "2027-01-01T14:49:56Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.2"
+    },
+    {
       "repo": "relay-support-agents",
       "tag": "v1.0.0",
       "name": "v1.0.0",
@@ -7181,11 +7272,11 @@
     },
     {
       "repo": "gauntlet-harness",
-      "tag": "v0.1.0",
-      "name": "v0.1.0",
+      "tag": "v0.1.0-beta.1",
+      "name": "v0.1.0-beta.1",
       "publishedAt": "2026-12-31T18:27:46Z",
-      "prerelease": false,
-      "url": "https://github.com/dileepadev/gauntlet-harness/releases/tag/v0.1.0"
+      "prerelease": true,
+      "url": "https://github.com/dileepadev/gauntlet-harness/releases/tag/v0.1.0-beta.1"
     },
     {
       "repo": "foreman",
@@ -7284,20 +7375,20 @@
       "url": "https://github.com/dileepadev/ml-dataset-health-api/releases/tag/v0.1.0"
     },
     {
-      "repo": "dileepa-dev",
-      "tag": "v2.1.1",
-      "name": "v2.1.1",
-      "publishedAt": "2026-12-31T18:20:37Z",
-      "prerelease": false,
-      "url": "https://github.com/dileepadev/dileepa-dev/releases/tag/v2.1.1"
-    },
-    {
       "repo": "api-dileepa-dev",
       "tag": "v2.1.1",
       "name": "v2.1.1",
       "publishedAt": "2026-12-31T18:20:37Z",
       "prerelease": false,
       "url": "https://github.com/dileepadev/api-dileepa-dev/releases/tag/v2.1.1"
+    },
+    {
+      "repo": "dileepa-dev",
+      "tag": "v2.1.1",
+      "name": "v2.1.1",
+      "publishedAt": "2026-12-31T18:20:37Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/dileepa-dev/releases/tag/v2.1.1"
     },
     {
       "repo": "cinewave-demo-agent-cli",
@@ -8168,19 +8259,667 @@
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2027-01-01T14:48:17Z",
-      "title": "Deploy to Pages",
+      "at": "2027-01-01T18:10:29Z",
+      "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53154131545"
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53178403499"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-ai-901",
+      "at": "2027-01-01T18:10:15Z",
+      "title": "Deploy to GitHub Pages",
+      "detail": "main",
+      "state": "in_progress",
+      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/53178344993"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-ai-901",
+      "at": "2027-01-01T18:09:38Z",
+      "title": "Checks",
+      "detail": "docs/contents-links",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-ai-901/actions/runs/53178139876"
+    },
+    {
+      "kind": "release",
+      "repo": "deploying-agentic-ai-apps-workshop",
+      "at": "2027-01-01T18:02:15Z",
+      "title": "v1.0.2",
+      "detail": "v1.0.2",
+      "state": "released",
+      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/releases/tag/v1.0.2"
+    },
+    {
+      "kind": "run",
+      "repo": "deploying-agentic-ai-apps-workshop",
+      "at": "2027-01-01T18:01:39Z",
+      "title": "Deploy workshop site to GitHub Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53177199375"
+    },
+    {
+      "kind": "run",
+      "repo": "deploying-agentic-ai-apps-workshop",
+      "at": "2027-01-01T18:01:19Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53177199158"
+    },
+    {
+      "kind": "run",
+      "repo": "deploying-agentic-ai-apps-workshop",
+      "at": "2027-01-01T18:00:21Z",
+      "title": "CI",
+      "detail": "fix/manual-deploys",
+      "state": "success",
+      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53177084585"
+    },
+    {
+      "kind": "release",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2027-01-01T17:55:55Z",
+      "title": "v2.1",
+      "detail": "v2.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/releases/tag/v2.1"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2027-01-01T17:55:27Z",
+      "title": "Deploy Docs to GitHub Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/53176472857"
+    },
+    {
+      "kind": "deployment",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2027-01-01T17:55:16Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2027-01-01T17:55:08Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/53176472754"
+    },
+    {
+      "kind": "run",
+      "repo": "microsoft-agent-framework-workshop",
+      "at": "2027-01-01T17:54:02Z",
+      "title": "CI",
+      "detail": "fix/v2.1-security-updates",
+      "state": "success",
+      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/53176324602"
+    },
+    {
+      "kind": "release",
+      "repo": "ml-dataset-health-api",
+      "at": "2027-01-01T17:44:47Z",
+      "title": "v0.1.1",
+      "detail": "v0.1.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/ml-dataset-health-api/releases/tag/v0.1.1"
+    },
+    {
+      "kind": "run",
+      "repo": "ml-dataset-health-api",
+      "at": "2027-01-01T17:44:23Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ml-dataset-health-api/actions/runs/53175222649"
+    },
+    {
+      "kind": "run",
+      "repo": "ml-dataset-health-api",
+      "at": "2027-01-01T17:43:51Z",
+      "title": "CI",
+      "detail": "fix/v0.1.1-security-updates",
+      "state": "success",
+      "url": "https://github.com/dileepadev/ml-dataset-health-api/actions/runs/53175156763"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2027-01-01T17:36:01Z",
+      "title": "release",
+      "detail": "v0.1.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/53165438057"
+    },
+    {
+      "kind": "release",
+      "repo": "foreman",
+      "at": "2027-01-01T17:35:48Z",
+      "title": "v0.1.1",
+      "detail": "v0.1.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/foreman/releases/tag/v0.1.1"
+    },
+    {
+      "kind": "deployment",
+      "repo": "foreman",
+      "at": "2027-01-01T16:26:16Z",
+      "title": "release",
+      "detail": "v0.1.1",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2027-01-01T16:26:15Z",
+      "title": "ci",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/53165409006"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2027-01-01T16:22:41Z",
+      "title": "release",
+      "detail": "fix/release-workflow",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/53164845581"
+    },
+    {
+      "kind": "run",
+      "repo": "foreman",
+      "at": "2027-01-01T16:21:31Z",
+      "title": "ci",
+      "detail": "fix/release-workflow",
+      "state": "success",
+      "url": "https://github.com/dileepadev/foreman/actions/runs/53164826171"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:13:30Z",
+      "title": "Release SBOM",
+      "detail": "v1.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53164079726"
+    },
+    {
+      "kind": "release",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:12:31Z",
+      "title": "v1.0.1",
+      "detail": "v1.0.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/relay-support-agents/releases/tag/v1.0.1"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:11:37Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53163165730"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:06:31Z",
+      "title": "Push on main",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53163164577"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:06:10Z",
+      "title": "Security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53163165745"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:05:47Z",
+      "title": "Configured Graph Update: uv in /. #1846456513",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53163169918"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:05:05Z",
+      "title": "Deploy",
+      "detail": "main",
+      "state": "skipped",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53163165791"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:04:31Z",
+      "title": "CI",
+      "detail": "chore/167-release-v1.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53162453823"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:02:38Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53162109551"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:00:20Z",
+      "title": "PR #168",
+      "detail": "refs/pull/168/head",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53162452503"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T16:00:11Z",
+      "title": "Security",
+      "detail": "chore/167-release-v1.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53162453824"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T15:58:21Z",
+      "title": "npm_and_yarn in /web for @isaacs/nonrecursive-glob-match - Update #1846434413",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53162261024"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T15:57:41Z",
+      "title": "Push on main",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53162108705"
+    },
+    {
+      "kind": "run",
+      "repo": "relay-support-agents",
+      "at": "2027-01-01T15:57:13Z",
+      "title": "Security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53162109764"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:53:28Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53161159614"
+    },
+    {
+      "kind": "release",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:48:36Z",
+      "title": "v1.0.1",
+      "detail": "v1.0.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/verity-rag/releases/tag/v1.0.1"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:48:08Z",
+      "title": "ci",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160945262"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:48:02Z",
+      "title": "deploy",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160668510"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:47:21Z",
+      "title": "codeql",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160945235"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:47:00Z",
+      "title": "Configured Graph Update: uv in /. #1846407128",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160949884"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:46:37Z",
+      "title": "security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160945288"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:46:01Z",
+      "title": "ci",
+      "detail": "chore/179-release-v1.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160745903"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:45:40Z",
+      "title": "codeql",
+      "detail": "chore/179-release-v1.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160745854"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:45:05Z",
+      "title": "security",
+      "detail": "chore/179-release-v1.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160745893"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:44:53Z",
+      "title": "evals",
+      "detail": "chore/179-release-v1.0.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160745940"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:44:49Z",
+      "title": "npm_and_yarn in /web for @isaacs/nonrecursive-glob-match - Update #1846399975",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160683051"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:44:08Z",
+      "title": "codeql",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160526261"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:44:04Z",
+      "title": "ci",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160526284"
+    },
+    {
+      "kind": "run",
+      "repo": "verity-rag",
+      "at": "2027-01-01T15:43:09Z",
+      "title": "security",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160526175"
+    },
+    {
+      "kind": "release",
+      "repo": "python-markdown-to-pdf",
+      "at": "2027-01-01T15:38:27Z",
+      "title": "v0.1.1",
+      "detail": "v0.1.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/python-markdown-to-pdf/releases/tag/v0.1.1"
+    },
+    {
+      "kind": "run",
+      "repo": "python-markdown-to-pdf",
+      "at": "2027-01-01T15:38:10Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/python-markdown-to-pdf/actions/runs/53159943911"
+    },
+    {
+      "kind": "run",
+      "repo": "python-markdown-to-pdf",
+      "at": "2027-01-01T15:37:27Z",
+      "title": "CI",
+      "detail": "fix/v0.1.1-security-updates",
+      "state": "success",
+      "url": "https://github.com/dileepadev/python-markdown-to-pdf/actions/runs/53159769972"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:32:42Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53159188401"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:30:59Z",
+      "title": "CI",
+      "detail": "docs/pypi-published",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53158972261"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:27:59Z",
+      "title": "Publish",
+      "detail": "v0.1.0",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53158690351"
+    },
+    {
+      "kind": "deployment",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:27:26Z",
+      "title": "pypi",
+      "detail": "v0.1.0",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "release",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:27:13Z",
+      "title": "v0.1.0",
+      "detail": "v0.1.0",
+      "state": "released",
+      "url": "https://github.com/dileepadev/gauntlet-harness/releases/tag/v0.1.0"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:26:44Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53158492534"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:25:00Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.0-pypi",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53158279102"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:17:42Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53157414775"
+    },
+    {
+      "kind": "run",
+      "repo": "gauntlet-harness",
+      "at": "2027-01-01T15:16:10Z",
+      "title": "CI",
+      "detail": "chore/release-v0.1.1",
+      "state": "success",
+      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53157215243"
+    },
+    {
+      "kind": "release",
+      "repo": "api-dileepa-dev",
+      "at": "2027-01-01T15:06:05Z",
+      "title": "v2.1.2",
+      "detail": "v2.1.2",
+      "state": "released",
+      "url": "https://github.com/dileepadev/api-dileepa-dev/releases/tag/v2.1.2"
+    },
+    {
+      "kind": "run",
+      "repo": "api-dileepa-dev",
+      "at": "2027-01-01T15:05:05Z",
+      "title": "Deploy",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53155890712"
+    },
+    {
+      "kind": "run",
+      "repo": "api-dileepa-dev",
+      "at": "2027-01-01T15:04:38Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53155890582"
+    },
+    {
+      "kind": "deployment",
+      "repo": "api-dileepa-dev",
+      "at": "2027-01-01T15:03:46Z",
+      "title": "production",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "api-dileepa-dev",
+      "at": "2027-01-01T15:03:23Z",
+      "title": "CI",
+      "detail": "fix/v2.1.2-security-updates",
+      "state": "success",
+      "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53155723405"
+    },
+    {
+      "kind": "run",
+      "repo": "api-dileepa-dev",
+      "at": "2027-01-01T15:03:20Z",
+      "title": "CI",
+      "detail": "fix/v2.1.2-security-updates",
+      "state": "success",
+      "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53155717368"
+    },
+    {
+      "kind": "release",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-01T14:49:56Z",
+      "title": "v2.1.2",
+      "detail": "v2.1.2",
+      "state": "released",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/releases/tag/v2.1.2"
     },
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2027-01-01T14:48:17Z",
+      "at": "2027-01-01T14:49:17Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53154161611"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-01T14:49:04Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-01T14:48:49Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53154131545"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-01T14:48:34Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-01T14:48:33Z",
       "title": "Refresh snapshot",
       "detail": "main",
-      "state": "in_progress",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53154131538"
     },
     {
@@ -8409,24 +9148,6 @@
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/53016672816"
     },
     {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-31T18:30:07Z",
-      "title": "Push on main",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53017023025"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-31T18:29:50Z",
-      "title": "Security",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53017023801"
-    },
-    {
       "kind": "deployment",
       "repo": "foreman",
       "at": "2026-12-31T18:29:17Z",
@@ -8538,19 +9259,10 @@
       "kind": "release",
       "repo": "gauntlet-harness",
       "at": "2026-12-31T18:27:46Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/gauntlet-harness/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-31T18:27:33Z",
-      "title": "CI",
-      "detail": "chore/56-release-v1.0.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53015646286"
+      "title": "v0.1.0-beta.1",
+      "detail": "v0.1.0-beta.1",
+      "state": "prerelease",
+      "url": "https://github.com/dileepadev/gauntlet-harness/releases/tag/v0.1.0-beta.1"
     },
     {
       "kind": "run",
@@ -8590,15 +9302,6 @@
     },
     {
       "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:26:20Z",
-      "title": "codeql",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53016334196"
-    },
-    {
-      "kind": "run",
       "repo": "cinewave-demo-core-api",
       "at": "2026-12-31T18:26:05Z",
       "title": "CodeQL",
@@ -8632,618 +9335,6 @@
       "detail": "main",
       "state": "success",
       "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53016421903"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:25:52Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53016421800"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:25:51Z",
-      "title": "docker in /. - Update #1842695315",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53016428800"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:25:48Z",
-      "title": "github_actions in /. - Update #1842695277",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53016426512"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-agent-api",
-      "at": "2026-12-31T18:25:44Z",
-      "title": "github_actions in /. - Update #1842682681",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-api/actions/runs/53015945035"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-portal",
-      "at": "2026-12-31T18:25:30Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-portal/actions/runs/53016165275"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:25:27Z",
-      "title": "Configured Graph Update: uv in /. #1842691914",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53016339732"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:25:27Z",
-      "title": "ci",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53016334187"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:25:25Z",
-      "title": "CI",
-      "detail": "dependabot/uv/python-80e909c9f7",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53016310346"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-agent-api",
-      "at": "2026-12-31T18:25:01Z",
-      "title": "uv in /. - Update #1842682672",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-api/actions/runs/53015944998"
-    },
-    {
-      "kind": "run",
-      "repo": "microsoft-agent-framework-workshop",
-      "at": "2026-12-31T18:24:57Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/53015935360"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-portal",
-      "at": "2026-12-31T18:24:53Z",
-      "title": "CodeQL",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-portal/actions/runs/53016165373"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:24:38Z",
-      "title": "security",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53016334148"
-    },
-    {
-      "kind": "run",
-      "repo": "context-reader",
-      "at": "2026-12-31T18:24:27Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/context-reader/actions/runs/53015954831"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:24:21Z",
-      "title": "CodeQL",
-      "detail": "dependabot/uv/python-80e909c9f7",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53016310427"
-    },
-    {
-      "kind": "release",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:23:55Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-agent-api",
-      "at": "2026-12-31T18:23:55Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-api/actions/runs/53015936919"
-    },
-    {
-      "kind": "run",
-      "repo": "mender",
-      "at": "2026-12-31T18:23:48Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/mender/actions/runs/53016187922"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-agent-api",
-      "at": "2026-12-31T18:23:43Z",
-      "title": "CodeQL",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-api/actions/runs/53015936936"
-    },
-    {
-      "kind": "run",
-      "repo": "blog-dileepa-dev",
-      "at": "2026-12-31T18:23:38Z",
-      "title": "Sync blog posts to API",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/blog-dileepa-dev/actions/runs/53016018302"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-31T18:23:30Z",
-      "title": "tests",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/53016007926"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:23:27Z",
-      "title": "CodeQL",
-      "detail": "chore/release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53015964084"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:23:22Z",
-      "title": "CI",
-      "detail": "chore/release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53015963898"
-    },
-    {
-      "kind": "release",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:23:20Z",
-      "title": "v1.0.0",
-      "detail": "v1.0.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/verity-rag/releases/tag/v1.0.0"
-    },
-    {
-      "kind": "run",
-      "repo": "microsoft-agent-framework-workshop",
-      "at": "2026-12-31T18:23:05Z",
-      "title": "Deploy Docs to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/microsoft-agent-framework-workshop/actions/runs/53015935397"
-    },
-    {
-      "kind": "run",
-      "repo": "qa-test-pilot",
-      "at": "2026-12-31T18:23:05Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/qa-test-pilot/actions/runs/53015973337"
-    },
-    {
-      "kind": "release",
-      "repo": "context-reader",
-      "at": "2026-12-31T18:23:02Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/context-reader/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-31T18:23:01Z",
-      "title": "Security",
-      "detail": "chore/56-release-v1.0.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53015646279"
-    },
-    {
-      "kind": "run",
-      "repo": "foreman",
-      "at": "2026-12-31T18:23:00Z",
-      "title": "ci",
-      "detail": "chore/release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/foreman/actions/runs/53015645747"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-core-api",
-      "at": "2026-12-31T18:22:49Z",
-      "title": "docker in /. - Update #1842682577",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-core-api/actions/runs/53015933848"
-    },
-    {
-      "kind": "run",
-      "repo": "devpilot",
-      "at": "2026-12-31T18:22:48Z",
-      "title": "codeql",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/devpilot/actions/runs/53016007818"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-agent-cli",
-      "at": "2026-12-31T18:22:43Z",
-      "title": "CodeQL",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-cli/actions/runs/53015937957"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:22:39Z",
-      "title": "evals",
-      "detail": "chore/24-release-v1.0.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53016087424"
-    },
-    {
-      "kind": "run",
-      "repo": "gauntlet-harness",
-      "at": "2026-12-31T18:22:28Z",
-      "title": "CI",
-      "detail": "chore/release-v0.1.0",
-      "state": "cancelled",
-      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53015789719"
-    },
-    {
-      "kind": "release",
-      "repo": "mender",
-      "at": "2026-12-31T18:22:18Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/mender/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "run",
-      "repo": "api-dileepa-dev",
-      "at": "2026-12-31T18:22:17Z",
-      "title": "Deploy",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53015940034"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev-npm",
-      "at": "2026-12-31T18:22:17Z",
-      "title": "Publish Package",
-      "detail": "v0.1.1",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev-npm/actions/runs/53015963264"
-    },
-    {
-      "kind": "release",
-      "repo": "cinewave-demo-portal",
-      "at": "2026-12-31T18:22:09Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/cinewave-demo-portal/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-agent-cli",
-      "at": "2026-12-31T18:22:00Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-cli/actions/runs/53015938035"
-    },
-    {
-      "kind": "run",
-      "repo": "mender-experiment",
-      "at": "2026-12-31T18:21:59Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/mender-experiment/actions/runs/53015941271"
-    },
-    {
-      "kind": "run",
-      "repo": "api-dileepa-dev",
-      "at": "2026-12-31T18:21:49Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/api-dileepa-dev/actions/runs/53015940117"
-    },
-    {
-      "kind": "run",
-      "repo": "links-dileepa-dev",
-      "at": "2026-12-31T18:21:49Z",
-      "title": "Deploy Astro site to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/links-dileepa-dev/actions/runs/53015934987"
-    },
-    {
-      "kind": "run",
-      "repo": "deploying-agentic-ai-apps-workshop",
-      "at": "2026-12-31T18:21:47Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53015913882"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:21:46Z",
-      "title": "ci",
-      "detail": "chore/24-release-v1.0.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53015654619"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-agent-api",
-      "at": "2026-12-31T18:21:42Z",
-      "title": "docker in /. - Update #1842682698",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-api/actions/runs/53015945187"
-    },
-    {
-      "kind": "run",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-31T18:21:40Z",
-      "title": "Deploy to Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53015937026"
-    },
-    {
-      "kind": "run",
-      "repo": "deploying-agentic-ai-apps-workshop",
-      "at": "2026-12-31T18:21:40Z",
-      "title": "Deploy workshop site to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53015914035"
-    },
-    {
-      "kind": "run",
-      "repo": "ai-snippets",
-      "at": "2026-12-31T18:21:39Z",
-      "title": "Deploy to GitHub Pages",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/53015943672"
-    },
-    {
-      "kind": "run",
-      "repo": "cinewave-demo-portal",
-      "at": "2026-12-31T18:21:36Z",
-      "title": "CI",
-      "detail": "chore/release-v0.1.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/cinewave-demo-portal/actions/runs/53015627300"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepa-dev",
-      "at": "2026-12-31T18:21:36Z",
-      "title": "Production",
-      "detail": "d4bb857fa7cce8d894dc98386dd926dcad82a5fe",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "release",
-      "repo": "dileepadev",
-      "at": "2026-12-31T18:21:34Z",
-      "title": "v2.1.1",
-      "detail": "v2.1.1",
-      "state": "released",
-      "url": "https://github.com/dileepadev/dileepadev/releases/tag/v2.1.1"
-    },
-    {
-      "kind": "run",
-      "repo": "ml-dataset-health-api",
-      "at": "2026-12-31T18:21:23Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/ml-dataset-health-api/actions/runs/53015941023"
-    },
-    {
-      "kind": "run",
-      "repo": "ai-snippets",
-      "at": "2026-12-31T18:21:15Z",
-      "title": "Checks",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/ai-snippets/actions/runs/53015943749"
-    },
-    {
-      "kind": "deployment",
-      "repo": "microsoft-agent-framework-workshop",
-      "at": "2026-12-31T18:21:07Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "release",
-      "repo": "blog-dileepa-dev",
-      "at": "2026-12-31T18:21:06Z",
-      "title": "v2.1.0",
-      "detail": "v2.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/blog-dileepa-dev/releases/tag/v2.1.0"
-    },
-    {
-      "kind": "deployment",
-      "repo": "dileepadev.github.io",
-      "at": "2026-12-31T18:21:05Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "deployment",
-      "repo": "ai-snippets",
-      "at": "2026-12-31T18:21:05Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "release",
-      "repo": "devpilot",
-      "at": "2026-12-31T18:21:03Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/devpilot/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "run",
-      "repo": "relay-support-agents",
-      "at": "2026-12-31T18:21:03Z",
-      "title": "PR #163",
-      "detail": "refs/pull/163/head",
-      "state": "success",
-      "url": "https://github.com/dileepadev/relay-support-agents/actions/runs/53015640784"
-    },
-    {
-      "kind": "deployment",
-      "repo": "links-dileepa-dev",
-      "at": "2026-12-31T18:20:59Z",
-      "title": "github-pages",
-      "detail": "main",
-      "state": "deployed",
-      "url": null
-    },
-    {
-      "kind": "run",
-      "repo": "deploying-agentic-ai-apps-workshop",
-      "at": "2026-12-31T18:20:58Z",
-      "title": "Deploy agent to FastAPI Cloud",
-      "detail": "main",
-      "state": "failure",
-      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53015913945"
-    },
-    {
-      "kind": "run",
-      "repo": "deploying-agentic-ai-apps-workshop",
-      "at": "2026-12-31T18:20:52Z",
-      "title": "Deploy client to Vercel",
-      "detail": "main",
-      "state": "failure",
-      "url": "https://github.com/dileepadev/deploying-agentic-ai-apps-workshop/actions/runs/53015913961"
-    },
-    {
-      "kind": "release",
-      "repo": "qa-test-pilot",
-      "at": "2026-12-31T18:20:50Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/qa-test-pilot/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2026-12-31T18:20:41Z",
-      "title": "codeql",
-      "detail": "chore/24-release-v1.0.0",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53015654927"
-    },
-    {
-      "kind": "release",
-      "repo": "ai-snippets",
-      "at": "2026-12-31T18:20:39Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/ai-snippets/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "release",
-      "repo": "ml-dataset-health-api",
-      "at": "2026-12-31T18:20:37Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/ml-dataset-health-api/releases/tag/v0.1.0"
-    },
-    {
-      "kind": "release",
-      "repo": "dileepa-dev",
-      "at": "2026-12-31T18:20:37Z",
-      "title": "v2.1.1",
-      "detail": "v2.1.1",
-      "state": "released",
-      "url": "https://github.com/dileepadev/dileepa-dev/releases/tag/v2.1.1"
-    },
-    {
-      "kind": "release",
-      "repo": "api-dileepa-dev",
-      "at": "2026-12-31T18:20:37Z",
-      "title": "v2.1.1",
-      "detail": "v2.1.1",
-      "state": "released",
-      "url": "https://github.com/dileepadev/api-dileepa-dev/releases/tag/v2.1.1"
-    },
-    {
-      "kind": "release",
-      "repo": "cinewave-demo-agent-cli",
-      "at": "2026-12-31T18:20:37Z",
-      "title": "v0.1.0",
-      "detail": "v0.1.0",
-      "state": "released",
-      "url": "https://github.com/dileepadev/cinewave-demo-agent-cli/releases/tag/v0.1.0"
     }
   ]
 }
