@@ -13,6 +13,20 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v2.1.2] - 2027-01-01
+
+### Changed - v2.1.2
+
+- The scheduled refresh saves the snapshot and the history on a new `snapshot-data` branch, and every
+  deploy builds from it. The copies on `main` stay at 2026-12-31, as a fallback and for local work.
+
+### Fixed - v2.1.2
+
+- **The dashboard updates every 6 hours again**
+  ([#12](https://github.com/dileepadev/dileepadev.github.io/issues/12)). It had shown data from
+  2026-12-31 00:24 UTC, because the refresh pushed to `main`, which now only accepts changes through
+  a pull request.
+
 ## [v2.1.1] - 2026-12-31
 
 > [!NOTE]
