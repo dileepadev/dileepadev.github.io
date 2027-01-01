@@ -90,8 +90,10 @@ ones leave it alone.
 ### Refresh
 
 `.github/workflows/refresh-data.yml` runs every 6 hours, on `workflow_dispatch`, and when the
-fetch script itself changes. It commits as `chore(data): refresh snapshot` so the scheduled
-commits stay filterable from human ones. When the snapshot changed, it then dispatches
+fetch script itself changes. It commits to the **`snapshot-data`** branch as
+`chore(data): refresh snapshot`, because `main` only accepts changes through a pull request. That
+branch holds nothing but `src/data/snapshot.json` and `data/history/`, and `deploy.yml` reads both
+from it before every build. When the snapshot changed, the refresh then dispatches
 `deploy.yml` — the commit alone cannot, because GitHub never triggers a workflow from a push made
 with `GITHUB_TOKEN`. A refresh that changed nothing commits nothing and deploys nothing.
 
@@ -109,7 +111,15 @@ npm run check    # astro check
 npm run format   # prettier
 ```
 
-The build reads the committed snapshot and never calls the API, so it works offline.
+The build reads the snapshot on disk and never calls the API, so it works offline. The copy on
+`main` stays at 2026-12-31 and is only a starting point. To work with the published data:
+
+```bash
+git fetch origin snapshot-data
+git restore --source=FETCH_HEAD -- src/data/snapshot.json data/history
+```
+
+Leave those files out of your commits.
 
 To exercise the degraded path in a temporary copy, keeping the working snapshot and history:
 
