@@ -1,16 +1,16 @@
 {
   "meta": {
-    "fetchedAt": "2027-01-02T06:14:21.784Z",
+    "fetchedAt": "2027-01-02T12:12:09.773Z",
     "login": "dileepadev",
     "source": "GitHub REST + GraphQL, public data only",
-    "durationMs": 7784,
+    "durationMs": 7264,
     "authenticated": true,
     "partial": false,
     "warnings": [],
     "rateLimit": {
       "limit": 5000,
-      "remaining": 4921,
-      "resetAt": "2027-01-02T07:14:18.000Z"
+      "remaining": 4733,
+      "resetAt": "2027-01-02T12:23:58.000Z"
     }
   },
   "profile": {
@@ -30,12 +30,12 @@
   "contributions": {
     "from": "2025-12-27T18:30:00Z",
     "to": "2027-01-02T18:29:59Z",
-    "totalCommits": 3239,
-    "totalPullRequests": 465,
-    "totalIssues": 412,
+    "totalCommits": 3241,
+    "totalPullRequests": 467,
+    "totalIssues": 414,
     "totalRepositories": 46,
     "privateContributions": 259,
-    "calendarTotal": 4498,
+    "calendarTotal": 4504,
     "weeks": [
       [
         {
@@ -1994,7 +1994,7 @@
         },
         {
           "date": "2027-01-02",
-          "count": 6,
+          "count": 12,
           "weekday": 6
         }
       ]
@@ -2007,8 +2007,8 @@
     "archived": 0,
     "stars": 2,
     "languages": 26,
-    "releases": 135,
-    "workflowRuns": 613,
+    "releases": 137,
+    "workflowRuns": 618,
     "deployments": 133,
     "liveSites": 40,
     "reposWithCi": 45
@@ -2173,6 +2173,129 @@
   ],
   "repos": [
     {
+      "name": "studentprofiler-demo",
+      "description": "Demo of an AI/ML system that profiles student behavior and learning styles with the VARK model. Flask web app, Flutter mobile app, and sample behavior, emotion and sentiment detectors.",
+      "url": "https://github.com/dileepadev/studentprofiler-demo",
+      "homepage": "https://youtu.be/Wkh7fDfpOmU",
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 14950,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 160839
+        },
+        {
+          "name": "Dart",
+          "bytes": 112786
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 56750
+        },
+        {
+          "name": "HTML",
+          "bytes": 34134
+        },
+        {
+          "name": "C++",
+          "bytes": 23926
+        },
+        {
+          "name": "CMake",
+          "bytes": 18893
+        },
+        {
+          "name": "Swift",
+          "bytes": 2329
+        },
+        {
+          "name": "C",
+          "bytes": 1425
+        },
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 1151
+        },
+        {
+          "name": "CSS",
+          "bytes": 1077
+        }
+      ],
+      "topics": [
+        "ai-ml",
+        "ai-ml-beginner-projects",
+        "ai-project",
+        "computer-vision",
+        "dileepadev",
+        "firebase",
+        "flask",
+        "flutter",
+        "keras",
+        "machine-learning",
+        "opencv",
+        "python",
+        "scikit-learn",
+        "sentiment-analysis",
+        "student-behavior",
+        "tensorflow",
+        "vark",
+        "vark-learning"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-01-04T16:50:13Z",
+      "pushedAt": "2027-01-02T11:49:15Z",
+      "updatedAt": "2026-12-31T16:25:12Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
+      "name": "python-certificate-generator",
+      "description": "Generate certificates as PDF files from a Word template, using MS Word or LibreOffice.",
+      "url": "https://github.com/dileepadev/python-certificate-generator",
+      "homepage": null,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "openIssues": 0,
+      "size": 215,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 9980
+        }
+      ],
+      "topics": [
+        "certificate-generator",
+        "certificates",
+        "cli",
+        "dileepadev",
+        "docx",
+        "libreoffice",
+        "pdf",
+        "python",
+        "word-template"
+      ],
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-02-05T17:40:40Z",
+      "pushedAt": "2027-01-02T11:42:07Z",
+      "updatedAt": "2026-12-31T17:31:42Z",
+      "hasPages": false,
+      "pages": null
+    },
+    {
       "name": "dileepadev.github.io",
       "description": "GitHub Pages site for updates.",
       "url": "https://github.com/dileepadev/dileepadev.github.io",
@@ -2184,7 +2307,7 @@
       "forks": 0,
       "watchers": null,
       "openIssues": 0,
-      "size": 36618,
+      "size": 36611,
       "primaryLanguage": "Astro",
       "languages": [
         {
@@ -2213,7 +2336,7 @@
       "license": "MIT",
       "defaultBranch": "main",
       "createdAt": "2025-12-24T15:24:10Z",
-      "pushedAt": "2027-01-02T00:23:04Z",
+      "pushedAt": "2027-01-02T06:14:23Z",
       "updatedAt": "2026-12-31T18:31:34Z",
       "hasPages": true,
       "pages": {
@@ -3746,45 +3869,6 @@
       "pages": null
     },
     {
-      "name": "python-certificate-generator",
-      "description": "Generate certificates as PDF files from a Word template, using MS Word or LibreOffice.",
-      "url": "https://github.com/dileepadev/python-certificate-generator",
-      "homepage": null,
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 215,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 9980
-        }
-      ],
-      "topics": [
-        "certificate-generator",
-        "certificates",
-        "cli",
-        "dileepadev",
-        "docx",
-        "libreoffice",
-        "pdf",
-        "python",
-        "word-template"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-02-05T17:40:40Z",
-      "pushedAt": "2026-12-31T17:41:10Z",
-      "updatedAt": "2026-12-31T17:31:42Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
       "name": "gnome-resource-monitor",
       "description": "GNOME Shell extension that shows live CPU, RAM, and network usage in the top bar, with top processes, history graphs, and encrypted data-usage statistics with a calendar and monthly limit.",
       "url": "https://github.com/dileepadev/gnome-resource-monitor",
@@ -4724,90 +4808,6 @@
       "pages": null
     },
     {
-      "name": "studentprofiler-demo",
-      "description": "Demo of an AI/ML system that profiles student behavior and learning styles with the VARK model. Flask web app, Flutter mobile app, and sample behavior, emotion and sentiment detectors.",
-      "url": "https://github.com/dileepadev/studentprofiler-demo",
-      "homepage": "https://youtu.be/Wkh7fDfpOmU",
-      "isFork": false,
-      "isArchived": false,
-      "isTemplate": false,
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "openIssues": 0,
-      "size": 14950,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 160839
-        },
-        {
-          "name": "Dart",
-          "bytes": 112786
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 56750
-        },
-        {
-          "name": "HTML",
-          "bytes": 34134
-        },
-        {
-          "name": "C++",
-          "bytes": 23926
-        },
-        {
-          "name": "CMake",
-          "bytes": 18893
-        },
-        {
-          "name": "Swift",
-          "bytes": 2329
-        },
-        {
-          "name": "C",
-          "bytes": 1425
-        },
-        {
-          "name": "Jupyter Notebook",
-          "bytes": 1151
-        },
-        {
-          "name": "CSS",
-          "bytes": 1077
-        }
-      ],
-      "topics": [
-        "ai-ml",
-        "ai-ml-beginner-projects",
-        "ai-project",
-        "computer-vision",
-        "dileepadev",
-        "firebase",
-        "flask",
-        "flutter",
-        "keras",
-        "machine-learning",
-        "opencv",
-        "python",
-        "scikit-learn",
-        "sentiment-analysis",
-        "student-behavior",
-        "tensorflow",
-        "vark",
-        "vark-learning"
-      ],
-      "license": "MIT",
-      "defaultBranch": "main",
-      "createdAt": "2026-01-04T16:50:13Z",
-      "pushedAt": "2026-12-31T15:55:43Z",
-      "updatedAt": "2026-12-31T16:25:12Z",
-      "hasPages": false,
-      "pages": null
-    },
-    {
       "name": "trashpick",
       "description": "Flutter app that connects people who have trash with collectors, with pick-up requests, recycling centers and articles on waste disposal. Built with Firebase and Google Maps.",
       "url": "https://github.com/dileepadev/trashpick",
@@ -5353,35 +5353,6 @@
   ],
   "ci": [
     {
-      "repo": "learn-az-900",
-      "url": "https://github.com/dileepadev/learn-az-900",
-      "runs": 6,
-      "successRate": 100,
-      "medianDurationMs": 19500,
-      "lastRun": {
-        "repo": "learn-az-900",
-        "id": 53258768933,
-        "name": "External links",
-        "workflow": "links.yml",
-        "runNumber": 1,
-        "event": "schedule",
-        "status": "in_progress",
-        "conclusion": null,
-        "branch": "main",
-        "sha": "339bb2b",
-        "createdAt": "2027-01-02T06:14:13Z",
-        "startedAt": "2027-01-02T06:14:13Z",
-        "updatedAt": "2027-01-02T06:14:16Z",
-        "durationMs": 3000,
-        "url": "https://github.com/dileepadev/learn-az-900/actions/runs/53258768933"
-      },
-      "workflows": [
-        "links.yml",
-        "ci.yml",
-        "dynamic/pages/pages-build-deployment"
-      ]
-    },
-    {
       "repo": "dileepadev.github.io",
       "url": "https://github.com/dileepadev/dileepadev.github.io",
       "runs": 20,
@@ -5389,24 +5360,137 @@
       "medianDurationMs": 27500,
       "lastRun": {
         "repo": "dileepadev.github.io",
-        "id": 53258757943,
+        "id": 53295589788,
         "name": "Refresh snapshot",
         "workflow": "refresh-data.yml",
-        "runNumber": 479,
+        "runNumber": 480,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
         "branch": "main",
         "sha": "b6ece11",
-        "createdAt": "2027-01-02T06:14:07Z",
-        "startedAt": "2027-01-02T06:14:07Z",
-        "updatedAt": "2027-01-02T06:14:10Z",
+        "createdAt": "2027-01-02T12:11:56Z",
+        "startedAt": "2027-01-02T12:11:56Z",
+        "updatedAt": "2027-01-02T12:11:59Z",
         "durationMs": 3000,
-        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53258757943"
+        "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53295589788"
       },
       "workflows": [
         "refresh-data.yml",
         "deploy.yml"
+      ]
+    },
+    {
+      "repo": "studentprofiler-demo",
+      "url": "https://github.com/dileepadev/studentprofiler-demo",
+      "runs": 2,
+      "successRate": 100,
+      "medianDurationMs": 56500,
+      "lastRun": {
+        "repo": "studentprofiler-demo",
+        "id": 53293127166,
+        "name": "Graph Update: pip in /studentprofiler-demo-web-app, /studentprofiler-demo-web-app/models/ferd #1848402646",
+        "workflow": "dynamic/dependabot/update-graph",
+        "runNumber": 2,
+        "event": "dynamic",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "9b48183",
+        "createdAt": "2027-01-02T11:48:50Z",
+        "startedAt": "2027-01-02T11:48:50Z",
+        "updatedAt": "2027-01-02T11:49:34Z",
+        "durationMs": 44000,
+        "url": "https://github.com/dileepadev/studentprofiler-demo/actions/runs/53293127166"
+      },
+      "workflows": [
+        "dynamic/dependabot/update-graph"
+      ]
+    },
+    {
+      "repo": "python-certificate-generator",
+      "url": "https://github.com/dileepadev/python-certificate-generator",
+      "runs": 11,
+      "successRate": 100,
+      "medianDurationMs": 38000,
+      "lastRun": {
+        "repo": "python-certificate-generator",
+        "id": 53292240731,
+        "name": "Graph Update: uv in /. #1848392725",
+        "workflow": "dynamic/dependabot/update-graph",
+        "runNumber": 2,
+        "event": "dynamic",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "449ffd2",
+        "createdAt": "2027-01-02T11:40:28Z",
+        "startedAt": "2027-01-02T11:40:28Z",
+        "updatedAt": "2027-01-02T11:41:01Z",
+        "durationMs": 33000,
+        "url": "https://github.com/dileepadev/python-certificate-generator/actions/runs/53292240731"
+      },
+      "workflows": [
+        "dynamic/dependabot/update-graph",
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "learn-microsoft-foundry",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry",
+      "runs": 14,
+      "successRate": 79,
+      "medianDurationMs": 28000,
+      "lastRun": {
+        "repo": "learn-microsoft-foundry",
+        "id": 53258936909,
+        "name": "External links",
+        "workflow": "links.yml",
+        "runNumber": 1,
+        "event": "schedule",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "2e3dab3",
+        "createdAt": "2027-01-02T06:15:49Z",
+        "startedAt": "2027-01-02T06:15:49Z",
+        "updatedAt": "2027-01-02T06:16:17Z",
+        "durationMs": 28000,
+        "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/53258936909"
+      },
+      "workflows": [
+        "links.yml",
+        "dynamic/dependabot/update-graph",
+        "ci.yml"
+      ]
+    },
+    {
+      "repo": "learn-az-900",
+      "url": "https://github.com/dileepadev/learn-az-900",
+      "runs": 6,
+      "successRate": 100,
+      "medianDurationMs": 24000,
+      "lastRun": {
+        "repo": "learn-az-900",
+        "id": 53258768933,
+        "name": "External links",
+        "workflow": "links.yml",
+        "runNumber": 1,
+        "event": "schedule",
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "339bb2b",
+        "createdAt": "2027-01-02T06:14:13Z",
+        "startedAt": "2027-01-02T06:14:13Z",
+        "updatedAt": "2027-01-02T06:14:41Z",
+        "durationMs": 28000,
+        "url": "https://github.com/dileepadev/learn-az-900/actions/runs/53258768933"
+      },
+      "workflows": [
+        "links.yml",
+        "ci.yml",
+        "dynamic/pages/pages-build-deployment"
       ]
     },
     {
@@ -5591,33 +5675,6 @@
       ]
     },
     {
-      "repo": "studentprofiler-demo",
-      "url": "https://github.com/dileepadev/studentprofiler-demo",
-      "runs": 1,
-      "successRate": 100,
-      "medianDurationMs": 69000,
-      "lastRun": {
-        "repo": "studentprofiler-demo",
-        "id": 53185871305,
-        "name": "Graph Update: pip in /studentprofiler-demo-bp-detector, /studentprofiler-demo-fer-detector, /studentprofiler-demo-sa-detector, /studentprofiler-demo-web-app, /studentprofiler-demo-web-app/models/ferd, /studentprofiler-demo-web-app/models/sad #1846922513",
-        "workflow": "dynamic/dependabot/update-graph",
-        "runNumber": 1,
-        "event": "dynamic",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "5b21caf",
-        "createdAt": "2027-01-01T19:11:21Z",
-        "startedAt": "2027-01-01T19:11:21Z",
-        "updatedAt": "2027-01-01T19:12:30Z",
-        "durationMs": 69000,
-        "url": "https://github.com/dileepadev/studentprofiler-demo/actions/runs/53185871305"
-      },
-      "workflows": [
-        "dynamic/dependabot/update-graph"
-      ]
-    },
-    {
       "repo": "qa-test-pilot",
       "url": "https://github.com/dileepadev/qa-test-pilot",
       "runs": 20,
@@ -5667,34 +5724,6 @@
         "updatedAt": "2027-01-01T19:12:13Z",
         "durationMs": 56000,
         "url": "https://github.com/dileepadev/python-markdown-to-pdf/actions/runs/53185862970"
-      },
-      "workflows": [
-        "dynamic/dependabot/update-graph",
-        "ci.yml"
-      ]
-    },
-    {
-      "repo": "learn-microsoft-foundry",
-      "url": "https://github.com/dileepadev/learn-microsoft-foundry",
-      "runs": 13,
-      "successRate": 77,
-      "medianDurationMs": 28000,
-      "lastRun": {
-        "repo": "learn-microsoft-foundry",
-        "id": 53185855834,
-        "name": "Graph Update: uv in /samples/python #1846921929",
-        "workflow": "dynamic/dependabot/update-graph",
-        "runNumber": 1,
-        "event": "dynamic",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "2e3dab3",
-        "createdAt": "2027-01-01T19:11:14Z",
-        "startedAt": "2027-01-01T19:11:14Z",
-        "updatedAt": "2027-01-01T19:12:07Z",
-        "durationMs": 53000,
-        "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/53185855834"
       },
       "workflows": [
         "dynamic/dependabot/update-graph",
@@ -5872,34 +5901,6 @@
         "dynamic/dependabot/update-graph",
         "codeql.yml",
         "tests.yml"
-      ]
-    },
-    {
-      "repo": "python-certificate-generator",
-      "url": "https://github.com/dileepadev/python-certificate-generator",
-      "runs": 8,
-      "successRate": 100,
-      "medianDurationMs": 40500,
-      "lastRun": {
-        "repo": "python-certificate-generator",
-        "id": 53185858918,
-        "name": "Graph Update: uv in /. #1846922097",
-        "workflow": "dynamic/dependabot/update-graph",
-        "runNumber": 1,
-        "event": "dynamic",
-        "status": "completed",
-        "conclusion": "success",
-        "branch": "main",
-        "sha": "a67cef5",
-        "createdAt": "2027-01-01T19:11:15Z",
-        "startedAt": "2027-01-01T19:11:15Z",
-        "updatedAt": "2027-01-01T19:11:52Z",
-        "durationMs": 37000,
-        "url": "https://github.com/dileepadev/python-certificate-generator/actions/runs/53185858918"
-      },
-      "workflows": [
-        "dynamic/dependabot/update-graph",
-        "ci.yml"
       ]
     },
     {
@@ -6785,6 +6786,17 @@
   ],
   "live": [
     {
+      "repo": "studentprofiler-demo",
+      "url": "https://youtu.be/Wkh7fDfpOmU",
+      "homepage": "https://youtu.be/Wkh7fDfpOmU",
+      "hasPages": false,
+      "cname": null,
+      "status": null,
+      "buildType": null,
+      "lastDeployedAt": null,
+      "pushedAt": "2027-01-02T11:49:15Z"
+    },
+    {
       "repo": "dileepadev.github.io",
       "url": "https://dileepadev.github.io/",
       "homepage": "https://dileepadev.github.io/",
@@ -6792,8 +6804,8 @@
       "cname": null,
       "status": "built",
       "buildType": "workflow",
-      "lastDeployedAt": "2027-01-02T00:23:28Z",
-      "pushedAt": "2027-01-02T00:23:04Z"
+      "lastDeployedAt": "2027-01-02T06:14:42Z",
+      "pushedAt": "2027-01-02T06:14:23Z"
     },
     {
       "repo": "learn-python-ai",
@@ -7093,17 +7105,6 @@
       "pushedAt": "2026-12-31T15:58:56Z"
     },
     {
-      "repo": "studentprofiler-demo",
-      "url": "https://youtu.be/Wkh7fDfpOmU",
-      "homepage": "https://youtu.be/Wkh7fDfpOmU",
-      "hasPages": false,
-      "cname": null,
-      "status": null,
-      "buildType": null,
-      "lastDeployedAt": null,
-      "pushedAt": "2026-12-31T15:55:43Z"
-    },
-    {
       "repo": "trashpick",
       "url": "https://youtu.be/lwqs8Z3Aw50",
       "homepage": "https://youtu.be/lwqs8Z3Aw50",
@@ -7226,6 +7227,22 @@
     }
   ],
   "releases": [
+    {
+      "repo": "studentprofiler-demo",
+      "tag": "v0.1.1",
+      "name": "v0.1.1",
+      "publishedAt": "2027-01-02T11:49:09Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/studentprofiler-demo/releases/tag/v0.1.1"
+    },
+    {
+      "repo": "python-certificate-generator",
+      "tag": "v0.1.1",
+      "name": "v0.1.1",
+      "publishedAt": "2027-01-02T11:41:33Z",
+      "prerelease": false,
+      "url": "https://github.com/dileepadev/python-certificate-generator/releases/tag/v0.1.1"
+    },
     {
       "repo": "learn-ai-901",
       "tag": "v0.1.1",
@@ -8310,20 +8327,110 @@
   "activity": [
     {
       "kind": "run",
-      "repo": "learn-az-900",
-      "at": "2027-01-02T06:14:16Z",
-      "title": "External links",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-02T12:11:59Z",
+      "title": "Refresh snapshot",
       "detail": "main",
       "state": "in_progress",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53295589788"
+    },
+    {
+      "kind": "run",
+      "repo": "studentprofiler-demo",
+      "at": "2027-01-02T11:49:34Z",
+      "title": "Graph Update: pip in /studentprofiler-demo-web-app, /studentprofiler-demo-web-app/models/ferd #1848402646",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/studentprofiler-demo/actions/runs/53293127166"
+    },
+    {
+      "kind": "release",
+      "repo": "studentprofiler-demo",
+      "at": "2027-01-02T11:49:09Z",
+      "title": "v0.1.1",
+      "detail": "v0.1.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/studentprofiler-demo/releases/tag/v0.1.1"
+    },
+    {
+      "kind": "release",
+      "repo": "python-certificate-generator",
+      "at": "2027-01-02T11:41:33Z",
+      "title": "v0.1.1",
+      "detail": "v0.1.1",
+      "state": "released",
+      "url": "https://github.com/dileepadev/python-certificate-generator/releases/tag/v0.1.1"
+    },
+    {
+      "kind": "run",
+      "repo": "python-certificate-generator",
+      "at": "2027-01-02T11:41:02Z",
+      "title": "CI",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/python-certificate-generator/actions/runs/53292237134"
+    },
+    {
+      "kind": "run",
+      "repo": "python-certificate-generator",
+      "at": "2027-01-02T11:41:01Z",
+      "title": "Graph Update: uv in /. #1848392725",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/python-certificate-generator/actions/runs/53292240731"
+    },
+    {
+      "kind": "run",
+      "repo": "python-certificate-generator",
+      "at": "2027-01-02T11:38:59Z",
+      "title": "CI",
+      "detail": "fix/v0.1.1-requirements",
+      "state": "success",
+      "url": "https://github.com/dileepadev/python-certificate-generator/actions/runs/53292011757"
+    },
+    {
+      "kind": "run",
+      "repo": "learn-microsoft-foundry",
+      "at": "2027-01-02T06:16:17Z",
+      "title": "External links",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/learn-microsoft-foundry/actions/runs/53258936909"
+    },
+    {
+      "kind": "run",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-02T06:14:56Z",
+      "title": "Deploy to Pages",
+      "detail": "main",
+      "state": "success",
+      "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53258786612"
+    },
+    {
+      "kind": "deployment",
+      "repo": "dileepadev.github.io",
+      "at": "2027-01-02T06:14:42Z",
+      "title": "github-pages",
+      "detail": "main",
+      "state": "deployed",
+      "url": null
+    },
+    {
+      "kind": "run",
+      "repo": "learn-az-900",
+      "at": "2027-01-02T06:14:41Z",
+      "title": "External links",
+      "detail": "main",
+      "state": "success",
       "url": "https://github.com/dileepadev/learn-az-900/actions/runs/53258768933"
     },
     {
       "kind": "run",
       "repo": "dileepadev.github.io",
-      "at": "2027-01-02T06:14:10Z",
+      "at": "2027-01-02T06:14:27Z",
       "title": "Refresh snapshot",
       "detail": "main",
-      "state": "in_progress",
+      "state": "success",
       "url": "https://github.com/dileepadev/dileepadev.github.io/actions/runs/53258757943"
     },
     {
@@ -9297,96 +9404,6 @@
       "detail": "chore/179-release-v1.0.1",
       "state": "success",
       "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160745854"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2027-01-01T15:45:05Z",
-      "title": "security",
-      "detail": "chore/179-release-v1.0.1",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160745893"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2027-01-01T15:44:53Z",
-      "title": "evals",
-      "detail": "chore/179-release-v1.0.1",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160745940"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2027-01-01T15:44:49Z",
-      "title": "npm_and_yarn in /web for @isaacs/nonrecursive-glob-match - Update #1846399975",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160683051"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2027-01-01T15:44:08Z",
-      "title": "codeql",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160526261"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2027-01-01T15:44:04Z",
-      "title": "ci",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160526284"
-    },
-    {
-      "kind": "run",
-      "repo": "verity-rag",
-      "at": "2027-01-01T15:43:09Z",
-      "title": "security",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/verity-rag/actions/runs/53160526175"
-    },
-    {
-      "kind": "release",
-      "repo": "python-markdown-to-pdf",
-      "at": "2027-01-01T15:38:27Z",
-      "title": "v0.1.1",
-      "detail": "v0.1.1",
-      "state": "released",
-      "url": "https://github.com/dileepadev/python-markdown-to-pdf/releases/tag/v0.1.1"
-    },
-    {
-      "kind": "run",
-      "repo": "python-markdown-to-pdf",
-      "at": "2027-01-01T15:38:10Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/python-markdown-to-pdf/actions/runs/53159943911"
-    },
-    {
-      "kind": "run",
-      "repo": "python-markdown-to-pdf",
-      "at": "2027-01-01T15:37:27Z",
-      "title": "CI",
-      "detail": "fix/v0.1.1-security-updates",
-      "state": "success",
-      "url": "https://github.com/dileepadev/python-markdown-to-pdf/actions/runs/53159769972"
-    },
-    {
-      "kind": "run",
-      "repo": "gauntlet-harness",
-      "at": "2027-01-01T15:32:42Z",
-      "title": "CI",
-      "detail": "main",
-      "state": "success",
-      "url": "https://github.com/dileepadev/gauntlet-harness/actions/runs/53159188401"
     }
   ]
 }
